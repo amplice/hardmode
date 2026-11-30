@@ -1210,7 +1210,35 @@
         "name": "Quaggy Morris public dance diary",
         "url": "https://www.quaggymorris.co.uk/events.html",
         "checkFor": ["Dated weekend orchard wassails and daytime traditional dance events within reach of Surbiton."]
-      }
+      },
+                         {
+                             "name":  "Teddington Choral Society",
+                             "url":  "https://www.teddingtonchoral.co.uk/next-concert/",
+                             "checkFor":  [
+                                              "Concerts in Kingston and Teddington, public booking and under-16 concessions"
+                                          ]
+                         },
+                         {
+                             "name":  "The Molesey Nugget",
+                             "url":  "https://the-molesey-nugget.beehiiv.com/",
+                             "checkFor":  [
+                                              "Follow neighbourhood listings to organiser booking pages for family events"
+                                          ]
+                         },
+                         {
+                             "name":  "HRP Festivals bandstand",
+                             "url":  "https://www.hrpfestivals.com/festive-fayre/whats-on-festive-fayre/entertainment",
+                             "checkFor":  [
+                                              "Read each dated timetable column on both Festive Fayre weekends"
+                                          ]
+                         },
+                         {
+                             "name":  "London Barndance Company",
+                             "url":  "https://www.barndance.org/programme.html",
+                             "checkFor":  [
+                                              "Dated live contra dances and callers at Cecil Sharp House"
+                                          ]
+                         }
                      ],
     "searchQueries":  [
         "Kingston Music Service public open rehearsals 2026 2027 All Saints",
@@ -1381,6 +1409,9 @@
         "Kingston Christmas Market Pyramid Bar stage schedule daytime choir jazz brass 2026 2027",
         "Wimbledon Village Stables carols stable yard family December current year ticket times",
         "Love Walton Festival of Light stage parade Giving Grotto programme times",
-        "Quaggy Morris orchard wassail Penge weekend dancing 2027"
+        "Quaggy Morris orchard wassail Penge weekend dancing 2027",
+                      "Molesey Nugget family weekend scout grotto Imber Court tickets",
+                      "Teddington Choral Society next concerts All Saints Kingston under 16",
+                      "Hampton Court Festive Fayre East Front bandstand timetable choir swing"
                      ]
 }

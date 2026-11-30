@@ -38,13 +38,13 @@ window.GIG_DATA = {
       "balfolk",
       "roots jazz"
     ],
-    "dateBasis": "2026-11-28",
+    "dateBasis": "2026-11-30",
     "counts": {
       "total": 331,
-      "upcoming": 331,
+      "upcoming": 317,
       "watchlist": 81
     },
-    "generated": "2026-11-28T06:46:09.764Z",
+    "generated": "2026-11-30T07:20:44.972Z",
     "genres": [
       "Afro-roots",
       "Americana",
@@ -108,7 +108,7 @@ window.GIG_DATA = {
       "sortKey": "2026-11-28 12:30",
       "travel": "Central London",
       "genresLabel": "hot jazz · New Orleans / trad jazz",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -135,7 +135,7 @@ window.GIG_DATA = {
       "sortKey": "2026-11-28 14:00",
       "travel": "Central London",
       "genresLabel": "Balkan / klezmer",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -163,7 +163,7 @@ window.GIG_DATA = {
       "sortKey": "2026-11-28 15:00",
       "travel": "Central London",
       "genresLabel": "honky tonk · blues",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -191,7 +191,7 @@ window.GIG_DATA = {
       "sortKey": "2026-11-28 19:30",
       "travel": "Central London",
       "genresLabel": "Scottish folk · folk dance / ceilidh",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -219,7 +219,7 @@ window.GIG_DATA = {
       "sortKey": "2026-11-28 20:00",
       "travel": "Local (SW London)",
       "genresLabel": "blues · Americana",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -246,7 +246,7 @@ window.GIG_DATA = {
       "sortKey": "2026-11-28 21:00",
       "travel": "Central London",
       "genresLabel": "swing",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -274,7 +274,7 @@ window.GIG_DATA = {
       "sortKey": "2026-11-28 21:00",
       "travel": "Local (SW London)",
       "genresLabel": "blues · rhythm and blues",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -301,7 +301,7 @@ window.GIG_DATA = {
       "sortKey": "2026-11-28 99:99",
       "travel": "Central London",
       "genresLabel": "swing",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -328,7 +328,7 @@ window.GIG_DATA = {
       "sortKey": "2026-11-29 13:00",
       "travel": "Local (SW London)",
       "genresLabel": "New Orleans / trad jazz",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -355,7 +355,7 @@ window.GIG_DATA = {
       "sortKey": "2026-11-29 14:00",
       "travel": "Local (SW London)",
       "genresLabel": "English folk",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -383,7 +383,7 @@ window.GIG_DATA = {
       "sortKey": "2026-11-29 15:00",
       "travel": "Central London",
       "genresLabel": "swing · hot jazz",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -410,7 +410,7 @@ window.GIG_DATA = {
       "sortKey": "2026-11-29 15:00",
       "travel": "Central London",
       "genresLabel": "folk",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -438,7 +438,7 @@ window.GIG_DATA = {
       "sortKey": "2026-11-29 15:00",
       "travel": "Day-trip",
       "genresLabel": "old-time · folk dance / ceilidh",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -465,7 +465,7 @@ window.GIG_DATA = {
       "sortKey": "2026-11-29 20:00",
       "travel": "Central London",
       "genresLabel": "gypsy jazz",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
