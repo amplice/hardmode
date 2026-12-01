@@ -315,6 +315,17 @@
   ],
   "keyVenues": [
     {
+      "name": "Dorking Folk Club",
+      "area": "Dorking, Surrey",
+      "genres": [
+        "English folk",
+        "British folk",
+        "Americana"
+      ],
+      "url": "https://dorkingfolkclub.org.uk/",
+      "note": "Dated guest-night programme with admission and music times. Check the named artist and allow for the transfer from Dorking station to the golf club."
+    },
+    {
       "name": "Quaggy Morris",
       "area": "South East London",
       "genres": [
@@ -632,6 +643,8 @@
     }
   ],
   "searchQueries": [
+    "site:dorkingfolkclub.org.uk traditional concertina guitar guest nights",
+    "site:wegottickets.com Harry Diplock Sessions Green Note",
     "site:barndance.org/programme.html London contra caller band Cecil Sharp House",
     "Lewes Saturday Folk Club Sussex traditional concert programme venue",
     "London barrelhouse boogie woogie live piano blues club",

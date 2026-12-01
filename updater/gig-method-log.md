@@ -1696,3 +1696,18 @@ Three discovery routes:
 Added the London Barndance and Lewes organisers and three reusable searches. Next check the Lewes wassail venue, December Caf? Boh?me roster, new Lamb event cards and any change to TwickFolk ticket availability.
 
 Both npm run gig:generate and npm run gig:validate passed on a temporary copy of the final data and repository scripts. Final counts were 331 upcoming gigs, 81 watchlist entries, 29 genres, zero past-finished gigs and zero duplicate keys. Latest date is 4 December 2027.
+
+
+## 2026-12-01
+
+Removed 16 finished gigs, added 22 and moved two Jamboree sessions to the watchlist. The venue explicitly closes 22–30 December while its Irish session and TJ Johnson listings still advertise 22 and 23 December. See https://www.jamboreevenue.co.uk/events/closed-for-the-festive-break/.
+
+Checked the ten priority acts, priority venue and key-venue URLs, secondary listings, and today's authenticated exports (nine Instagram profiles, 108 posts and 14 Lamb upcoming Facebook cards). Ewan's official homepage and Doolally Tap's calendar confirmed existing dates. No additional public, in-scope priority-act date was verified. The FoBo May date in Harlow and the Shirt Tail Stompers' December dance were already present. Tuba Skinny's forthcoming shows located this run were in the US. Coin Street yielded no new festival bill. Family-calendar candidates already on the radar include Ewan's 6 and 20 December Jamboree orchestra lunches; check admission for small children.
+
+Four new Lamb rows came from the venue's own event descriptions, including the Jazz Cannibals, Kirris Riviere, Manos Puestas with Franc Cinelli, and Kaspar and Mia. They retain social-only confidence. Updated the Les Boum! source to the event card. Green Note's organiser tickets exposed three individually dated Harry Diplock sessions, the Thumping Tommys, Porch Swing Blues, Blue Lou's Revue and Errol Linton. Jamboree's tickets and indexed official pages confirmed Gnawa Blues All Stars and a separate Errol Linton band show. Epsom's Monday calendar added Tony Scriven on 8 February; the Irish Cultural Centre added its dated free session and the North of Here album launch.
+
+Tried Northumbrian smallpipe players' concert diaries, Yiddish song and synagogue concert programmes, and Irish fiddle festival rosters. Following the smallpipes search to Bob Wood's diary and then the Dorking club programme produced two Bob Wood dates and four other named Dorking guests. The London Klezmer Quartet's January concert was in Somerset, the JW3 result was post-punk, and the Irish festival results pointed back to the autumn programme. Added Dorking Folk Club and programme/ticket searches to the source file.
+
+Jamboree direct requests returned 406, so checked indexed venue pages, the artist roster and organiser tickets. Café Bohème still showed November. Riverhouse /music returned 202 with an empty body; The Harrison's listings displayed no events. Checked Nightjar JSON, Ram Jam month feeds and individual Flaming Alligators details (advertised as fusion), Magic Garden's Tribe feed, TwickFolk/Eel Pie, Cecil Sharp House/Spektrix, Spice of Life, Old Barn Bookham, South London Irish Centre and Half Moon. Next check Café Bohème's December roster, the Jamboree holiday conflict and new Lamb cards.
+
+Both npm gig commands passed on a temporary copy of the final dataset and repository scripts. Final counts: 335 upcoming gigs, 83 watchlist entries, 29 genres, zero past-finished gigs and zero duplicate keys.
