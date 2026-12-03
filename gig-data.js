@@ -38,13 +38,13 @@ window.GIG_DATA = {
       "balfolk",
       "roots jazz"
     ],
-    "dateBasis": "2026-12-01",
+    "dateBasis": "2026-12-03",
     "counts": {
       "total": 335,
-      "upcoming": 335,
+      "upcoming": 329,
       "watchlist": 83
     },
-    "generated": "2026-12-01T06:50:33.802Z",
+    "generated": "2026-12-03T07:22:20.267Z",
     "genres": [
       "Afro-roots",
       "Americana",
@@ -135,7 +135,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-01 20:30",
       "travel": "Central London",
       "genresLabel": "Irish trad",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -192,7 +192,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-02 15:00",
       "travel": "Central London",
       "genresLabel": "swing · old-school country · blues · gospel",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -219,7 +219,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-02 19:00",
       "travel": "Central London",
       "genresLabel": "English folk",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -247,7 +247,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-02 19:30",
       "travel": "Central London",
       "genresLabel": "English folk · folk dance / ceilidh",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -276,7 +276,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-02 20:30",
       "travel": "Central London",
       "genresLabel": "country blues · Americana · rhythm and blues",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -303,7 +303,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-02 21:00",
       "travel": "Central London",
       "genresLabel": "blues",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {

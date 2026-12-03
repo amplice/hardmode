@@ -1238,6 +1238,27 @@
                              "checkFor":  [
                                               "Dated live contra dances and callers at Cecil Sharp House"
                                           ]
+                         },
+                         {
+                             "name":  "Hampton Village Traders’ Association",
+                             "url":  "https://www.hamptonvillage.org.uk/",
+                             "checkFor":  [
+                                              "Christmas Triangle programme, venues, sticker trail and published attraction times"
+                                          ]
+                         },
+                         {
+                             "name":  "Grey Court School ebulletins",
+                             "url":  "https://www.greycourt.richmond.sch.uk/news/?nid=1&pid=7",
+                             "checkFor":  [
+                                              "Public community posters in bulletin appendices, especially Kingston Rotary sleigh routes"
+                                          ]
+                         },
+                         {
+                             "name":  "Euphonix Community Choir public performances",
+                             "url":  "https://www.euphonix.org.uk/about-us/forthcoming-choir-events/",
+                             "checkFor":  [
+                                              "Confirmed daytime concerts and seasonal performances at the Rose Café and in Kingston"
+                                          ]
                          }
                      ],
     "searchQueries":  [
@@ -1412,6 +1433,9 @@
         "Quaggy Morris orchard wassail Penge weekend dancing 2027",
                       "Molesey Nugget family weekend scout grotto Imber Court tickets",
                       "Teddington Choral Society next concerts All Saints Kingston under 16",
-                      "Hampton Court Festive Fayre East Front bandstand timetable choir swing"
+                      "Hampton Court Festive Fayre East Front bandstand timetable choir swing",
+                      "Hampton Village Traders Christmas Triangle Hampton Inspired Hub Curves programme times",
+                      "Grey Court ebulletin Kingston Rotary Santa sleigh routes December public concerts",
+                      "Euphonix forthcoming choir events Rose Cafe end of term concert Kingston carols"
                      ]
 }
