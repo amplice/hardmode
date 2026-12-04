@@ -3,7 +3,7 @@
     "title": "Gig Radar",
     "description": "Curated radar of traditional jazz, folk, Americana and related roots music around London and reachable from Surbiton.",
     "timezone": "Europe/London",
-    "updated": "2026-12-01",
+    "updated": "2026-12-04",
     "scope": "Greater London plus places easily reached by train from Surbiton (SW London hub + central London via Waterloo); occasional day-trips flagged with travel notes.",
     "genresTracked": [
       "hot jazz",
@@ -37,9 +37,9 @@
       "balfolk",
       "roots jazz"
     ],
-    "dateBasis": "2026-12-01",
+    "dateBasis": "2026-12-04",
     "counts": {
-      "upcoming": 335
+      "upcoming": 358
     }
   },
   "gigs": [
@@ -79,25 +79,6 @@
       "source": "Ronnie Scott's listings (Chrome-UA crawl)",
       "confidence": "verify",
       "note": "Lunchtime 13:30 shows Wed 2 – Wed 23 Dec; swing-era Christmas songbook, borderline cabaret."
-    },
-    {
-      "id": "g20261203-winningpost",
-      "date": "2026-12-03",
-      "endDate": null,
-      "time": "12:00",
-      "title": "Harlem Orchestra",
-      "artist": "Harlem Orchestra",
-      "venue": "The Winning Post",
-      "area": "Twickenham, SW London",
-      "genres": [
-        "hot jazz",
-        "swing"
-      ],
-      "cost": "",
-      "url": "https://www.thejazzguide.co.uk/venues/listing/winning-post/",
-      "source": "The Jazz Guide",
-      "confidence": "verify",
-      "note": "1920s–40s Harlem hot-jazz/swing. Lunchtime session (doors 11:30, 12–3pm). Year not printed but Dec 3 is a Thursday in 2026 — confirm with venue."
     },
     {
       "id": "g20261205-viellefon",
@@ -666,43 +647,6 @@
       "source": "Bishopsgate Institute",
       "confidence": "verify",
       "note": "Confirmed live-band Lindy night, 19:00–23:00, with beginner taster and vintage DJs; band name not yet announced."
-    },
-    {
-      "id": "g20261201-celticsession",
-      "date": "2026-12-01",
-      "endDate": null,
-      "time": "20:30",
-      "title": "Traditional Irish & Celtic Session",
-      "artist": "Jamboree Celtic session musicians",
-      "venue": "Jamboree",
-      "area": "King's Cross, London",
-      "genres": [
-        "Irish trad"
-      ],
-      "cost": "Free",
-      "url": "https://www.jamboreevenue.co.uk/events/live-irish-and-celtic-folk-music-in-london-36/",
-      "source": "Jamboree",
-      "confidence": "confirmed",
-      "note": "Free weekly traditional Irish and Celtic session;"
-    },
-    {
-      "id": "g20261203-cablestreet",
-      "date": "2026-12-03",
-      "endDate": null,
-      "time": "20:30",
-      "title": "Limehouse de Reverie with The Cable Street Rag Band",
-      "artist": "Ewan Bleach & The Cable Street Rag Band",
-      "venue": "Jamboree",
-      "area": "King's Cross, London",
-      "genres": [
-        "hot jazz",
-        "swing"
-      ],
-      "cost": "?9??22 advance / class option",
-      "url": "https://www.jamboreevenue.co.uk/events/live-jazz-and-swing-in-london-9/",
-      "source": "Jamboree",
-      "confidence": "confirmed",
-      "note": "Weekly dance night of live 1920s and 1930s jazz and swing; optional taster class from 19:00."
     },
     {
       "id": "g20261208-celticsession",
@@ -1295,25 +1239,6 @@
       "note": "Gabrielle Macrae and Barry Southern: Appalachian fiddle, clawhammer banjo, harmony singing and classic country. Mixed repertoire includes bluegrass, but the venue explicitly identifies them as leading old-time interpreters. Doors 19:00."
     },
     {
-      "id": "g20261202-andyturner",
-      "date": "2026-12-02",
-      "endDate": null,
-      "time": "19:30",
-      "title": "Trad Night: Andy Turner",
-      "artist": "Andy Turner",
-      "venue": "Cecil Sharp House",
-      "area": "Camden, London",
-      "genres": [
-        "English folk",
-        "folk dance / ceilidh"
-      ],
-      "cost": "£12.50; under 30 £10.50",
-      "url": "https://www.efdss.org/whats-on/26-gigs/16018-trad-night-andy-turner",
-      "source": "EFDSS / Cecil Sharp House",
-      "confidence": "confirmed",
-      "note": "Unamplified Trad Night: traditional songs, Anglo-concertina and dance tunes, including lesser-known Kent repertoire. Doors 19:00."
-    },
-    {
       "id": "g20261210-hankwangford",
       "date": "2026-12-10",
       "endDate": null,
@@ -1468,27 +1393,6 @@
       "note": "Free afternoon band playing vintage jazz and swing, 15:00-17:00. Individually listed date, cross-checked against the official artist index; not an inferred weekly recurrence."
     },
     {
-      "id": "g20261202-tjjohnson-jamboree",
-      "date": "2026-12-02",
-      "endDate": null,
-      "time": "15:00",
-      "title": "TJ Johnson's Peak of the Week",
-      "artist": "TJ Johnson",
-      "venue": "Jamboree",
-      "area": "King's Cross, London",
-      "genres": [
-        "swing",
-        "old-school country",
-        "blues",
-        "gospel"
-      ],
-      "cost": "Free / donations",
-      "url": "https://www.jamboreevenue.co.uk/events/page/2/",
-      "source": "Jamboree official dated listings",
-      "confidence": "confirmed",
-      "note": "Afternoon piano and vocals across vintage jazz, country, gospel and blues, 15:00-17:00. Explicit individual date in the venue programme; consistent with the existing residency rows."
-    },
-    {
       "id": "g20261209-tjjohnson-jamboree",
       "date": "2026-12-09",
       "endDate": null,
@@ -1508,25 +1412,6 @@
       "source": "Jamboree official dated listings",
       "confidence": "confirmed",
       "note": "Afternoon piano and vocals across vintage jazz, country, gospel and blues, 15:00-17:00. Explicit individual date in the venue programme; consistent with the existing residency rows."
-    },
-    {
-      "id": "g20261203-elsiefranklin-islingtonfolk",
-      "date": "2026-12-03",
-      "endDate": null,
-      "time": "20:00",
-      "title": "Elsie Franklin and the Rockettes at Islington Folk Club",
-      "artist": "Elsie Franklin and the Rockettes",
-      "venue": "Islington Folk Club at Brewhouse & Kitchen",
-      "area": "Highbury, London",
-      "genres": [
-        "country blues",
-        "ragtime"
-      ],
-      "cost": "£10 / £8 concessions; member discounts",
-      "url": "https://www.islingtonfolkclub.co.uk/programme.html",
-      "source": "Islington Folk Club official dated programme and admission page",
-      "confidence": "confirmed",
-      "note": "Acoustic country blues on resonator guitar, double bass, drums and washboard; pre-war roots rather than electric blues-rock. Doors 19:30; club 20:00-22:30."
     },
     {
       "id": "g20261231-brownboots-nye-cecilsharp",
@@ -1605,24 +1490,6 @@
       "source": "Oriole official event and live-music feed",
       "confidence": "confirmed",
       "note": "Venue explicitly bills live swing and blues with 1940s/50s American roots repertoire, vintage jazz vocals and rhythm-and-blues. Convenient central date-night option via Waterloo. Main performance 20:00-22:00; separate late-set charge published."
-    },
-    {
-      "id": "g20261203-fiddleparadiddle-bedford",
-      "date": "2026-12-03",
-      "endDate": null,
-      "time": "19:30",
-      "title": "Fiddle Paradiddle Pop-up Ceilidh",
-      "artist": "Fiddle Paradiddle",
-      "venue": "The Bedford Ballroom",
-      "area": "Balham, London",
-      "genres": [
-        "folk dance / ceilidh"
-      ],
-      "cost": "From ?20.35; check selected date",
-      "url": "https://popupceilidh.co.uk/dates/pop-up-ceilidh-the-bedford-29/",
-      "source": "Fiddle Paradiddle / DesignMyNight",
-      "confidence": "confirmed",
-      "note": "Live house ceilidh band and caller teach traditional dances with energetic contemporary folk arrangements. Doors 19:00, dancing about 19:30, finish 22:15; 18+. Each date is individually published. Reach Balham via Clapham Junction, then walk to 77 Bedford Hill."
     },
     {
       "id": "g20261217-islington-singaround",
@@ -2854,9 +2721,9 @@
       "id": "g20270430-artfuldodgers-runnymede",
       "date": "2027-04-30",
       "endDate": null,
-      "time": "",
-      "title": "Geoff Hiscott Artful Dodgers Jazz Band",
-      "artist": "Geoff Hiscott Artful Dodgers Jazz Band",
+      "time": "19:30",
+      "title": "Tom 'Spats' Langham’s Hot Fingers",
+      "artist": "Tom 'Spats' Langham’s Hot Fingers",
       "venue": "The Addlestone Centre",
       "area": "Addlestone, Surrey",
       "genres": [
@@ -2864,10 +2731,10 @@
         "swing"
       ],
       "cost": "",
-      "url": "https://runnymedejazzclub.chessck.co.uk/ForthcomingBands",
-      "source": "Runnymede Jazz Club official forthcoming bands",
+      "url": "https://runnymedejazzclub.chessck.co.uk/Programme",
+      "source": "Runnymede Jazz Club programme",
       "confidence": "confirmed",
-      "note": "Runnymede Jazz Club explicitly announces this 2027 booking; times and prices still to follow. Strong traditional-jazz club programme. Rail trip via Weybridge to Addlestone, then walk; check the evening return connection."
+      "note": "The club names Hot Fingers on its 2027/28 programme. Change at Weybridge for Addlestone and walk to the centre."
     },
     {
       "id": "g20270528-harrystrutters-runnymede",
@@ -2963,26 +2830,6 @@
       "note": "Song workshop followed by an acoustic traditional-music jam drawing on several folk traditions. Listeners welcome. Dated calendar and event header agree; recycled seasonal copy is not used as programme evidence."
     },
     {
-      "id": "g20261202-roscoshakes-nothinginrambling",
-      "date": "2026-12-02",
-      "endDate": null,
-      "time": "20:30",
-      "title": "Rosco Shakes album launch + Nothing In Rambling",
-      "artist": "Rosco Shakes; Nothing In Rambling",
-      "venue": "Jamboree",
-      "area": "King’s Cross, London",
-      "genres": [
-        "country blues",
-        "Americana",
-        "rhythm and blues"
-      ],
-      "cost": "£15 advance",
-      "url": "https://www.jamboreevenue.co.uk/events/live-blues-and-americana-music-in-london/",
-      "source": "Official venue programme",
-      "confidence": "confirmed",
-      "note": "Mixed roots bill: jump-blues band Rosco Shakes now also draws on country, soul and psychedelia. Selected especially for Nothing In Rambling’s early Mississippi/Louisiana country blues support."
-    },
-    {
       "id": "g20261205-dompipkintrio-nightjar",
       "date": "2026-12-05",
       "endDate": null,
@@ -3074,24 +2921,6 @@
       "source": "Nightjar official live Squarespace calendar",
       "confidence": "confirmed",
       "note": "Live speakeasy swing, including classic repertoire and swing revival material. Main set 21:00; optional midnight late set costs extra. Cocktail-bar setting; drinks are additional."
-    },
-    {
-      "id": "g20261202-galleryquire-dulwich",
-      "date": "2026-12-02",
-      "endDate": null,
-      "time": "19:00",
-      "title": "London Gallery Quire Christmas Concert",
-      "artist": "London Gallery Quire",
-      "venue": "St Clement with St Peter",
-      "area": "East Dulwich, London",
-      "genres": [
-        "English folk"
-      ],
-      "cost": "",
-      "url": "https://lgq.org.uk/diary-of-events",
-      "source": "London Gallery Quire official diary and homepage",
-      "confidence": "confirmed",
-      "note": "West Gallery hymns, psalmody and village-carol tradition of Georgian England, performed by voices and acoustic instruments. Artist homepage confirms 19:00; admission price not yet published. Cross-London journey via Waterloo and onward rail/bus; allow extra travel time."
     },
     {
       "id": "g20261209-galleryquire-stgeorges",
@@ -5105,24 +4934,6 @@
       "note": "Monday afternoon trad jazz. The event card lists 13:00 and the club gives 13:30 as its usual music start. From Epsom station continue to St Margaret Drive."
     },
     {
-      "id": "g20261202-ranzoni",
-      "date": "2026-12-02",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Boogie blues and rhythm piano",
-      "artist": "Eric Ranzoni",
-      "venue": "Nightjar Shoreditch",
-      "area": "Shoreditch, London",
-      "genres": [
-        "blues"
-      ],
-      "cost": "£6 cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/eric-ranzoni-solo",
-      "source": "Nightjar Shoreditch",
-      "confidence": "confirmed",
-      "note": "Blues piano and vocals from Mud Morganfield’s pianist."
-    },
-    {
       "id": "g20270106-ranzoni",
       "date": "2027-01-06",
       "endDate": null,
@@ -5381,24 +5192,6 @@
       "source": "Cut A Shine event programme",
       "confidence": "confirmed",
       "note": "Scottish ceilidh with a live band and caller. Doors at 19:00 and first dances at 19:45."
-    },
-    {
-      "id": "g20261203-lesboum-lamb",
-      "date": "2026-12-03",
-      "endDate": null,
-      "time": "19:30",
-      "title": "Les Boum!",
-      "artist": "Les Boum!",
-      "venue": "The Lamb",
-      "area": "Surbiton",
-      "genres": [
-        "French chanson"
-      ],
-      "cost": "",
-      "url": "https://www.facebook.com/events/1846845963319131/",
-      "source": "The Lamb Facebook event and Instagram programme",
-      "confidence": "verify",
-      "note": "The pub’s flyer lists French chanson from the 1950s and 1960s."
     },
     {
       "id": "g20270223-martinharley",
@@ -6292,6 +6085,628 @@
       "source": "Irish Cultural Centre",
       "confidence": "confirmed",
       "note": "Ulster songs and tunes arranged for voice, fiddle, harmonium and cello. Doors 19:30."
+    },
+    {
+      "id": "g20261204-lesboum-boheme",
+      "date": "2026-12-04",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Les Boum!",
+      "artist": "Les Boum!",
+      "venue": "Café Bohème",
+      "area": "Soho, London",
+      "genres": [
+        "French chanson"
+      ],
+      "cost": "",
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "source": "Café Bohème December 2026 programme",
+      "confidence": "confirmed",
+      "note": "Chansons and songs from classic French films."
+    },
+    {
+      "id": "g20261207-honeyboulton-boheme",
+      "date": "2026-12-07",
+      "endDate": null,
+      "time": "16:00",
+      "title": "Honey Bunny Boulton",
+      "artist": "Honey Bunny Boulton",
+      "venue": "Café Bohème",
+      "area": "Soho, London",
+      "genres": [
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "",
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "source": "Café Bohème December 2026 programme",
+      "confidence": "confirmed",
+      "note": "The venue bills this as a set of early jazz."
+    },
+    {
+      "id": "g20261208-domglynn-boheme",
+      "date": "2026-12-08",
+      "endDate": null,
+      "time": "16:00",
+      "title": "Dom Glynn",
+      "artist": "Dom Glynn",
+      "venue": "Café Bohème",
+      "area": "Soho, London",
+      "genres": [
+        "old-school country",
+        "honky tonk"
+      ],
+      "cost": "",
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "source": "Café Bohème December 2026 programme",
+      "confidence": "confirmed",
+      "note": "Solo billing for the country singer, with two-step and rockabilly on the programme."
+    },
+    {
+      "id": "g20261210-errollinton-boheme",
+      "date": "2026-12-10",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Errol Linton duo",
+      "artist": "Errol Linton duo",
+      "venue": "Café Bohème",
+      "area": "Soho, London",
+      "genres": [
+        "blues",
+        "roots jazz"
+      ],
+      "cost": "",
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "source": "Café Bohème December 2026 programme",
+      "confidence": "confirmed",
+      "note": "British blues duo with Caribbean rhythms."
+    },
+    {
+      "id": "g20261211-katabel-boheme",
+      "date": "2026-12-11",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Kat Abel’s Tea Pot Travellers",
+      "artist": "Kat Abel’s Tea Pot Travellers",
+      "venue": "Café Bohème",
+      "area": "Soho, London",
+      "genres": [
+        "swing"
+      ],
+      "cost": "",
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "source": "Café Bohème December 2026 programme",
+      "confidence": "confirmed",
+      "note": "Vintage swing with flamenco influences."
+    },
+    {
+      "id": "g20261214-ewanbleach-boheme",
+      "date": "2026-12-14",
+      "endDate": null,
+      "time": "16:00",
+      "title": "Ewan Bleach",
+      "artist": "Ewan Bleach",
+      "venue": "Café Bohème",
+      "area": "Soho, London",
+      "genres": [
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "",
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "source": "Café Bohème December 2026 programme",
+      "confidence": "confirmed",
+      "note": "Foxtrots and dance-hall swing from the early jazz era."
+    },
+    {
+      "id": "g20261216-savannahgardner-boheme",
+      "date": "2026-12-16",
+      "endDate": null,
+      "time": "16:00",
+      "title": "Savannah Gardner",
+      "artist": "Savannah Gardner",
+      "venue": "Café Bohème",
+      "area": "Soho, London",
+      "genres": [
+        "Americana"
+      ],
+      "cost": "",
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "source": "Café Bohème December 2026 programme",
+      "confidence": "confirmed",
+      "note": "Country, Americana and blues afternoon set."
+    },
+    {
+      "id": "g20261217-bellbird-boheme",
+      "date": "2026-12-17",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Caroline and the Bellbird Boy (Laurence Corns)",
+      "artist": "Caroline and the Bellbird Boy (Laurence Corns)",
+      "venue": "Café Bohème",
+      "area": "Soho, London",
+      "genres": [
+        "swing",
+        "blues"
+      ],
+      "cost": "",
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "source": "Café Bohème December 2026 programme",
+      "confidence": "confirmed",
+      "note": "Festive swing and blues with Laurence Corns."
+    },
+    {
+      "id": "g20261218-grahamhughes-boheme",
+      "date": "2026-12-18",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Graham Hughes",
+      "artist": "Graham Hughes",
+      "venue": "Café Bohème",
+      "area": "Soho, London",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "",
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "source": "Café Bohème December 2026 programme",
+      "confidence": "confirmed",
+      "note": "Trombone-led traditional jazz Christmas set."
+    },
+    {
+      "id": "g20261219-twobadpennies-boheme",
+      "date": "2026-12-19",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Two Bad Pennies",
+      "artist": "Two Bad Pennies",
+      "venue": "Café Bohème",
+      "area": "Soho, London",
+      "genres": [
+        "blues"
+      ],
+      "cost": "",
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "source": "Café Bohème December 2026 programme",
+      "confidence": "confirmed",
+      "note": "Bandini and Roni play washboard blues and boogie."
+    },
+    {
+      "id": "g20261221-tjjohnson-boheme",
+      "date": "2026-12-21",
+      "endDate": null,
+      "time": "16:00",
+      "title": "TJ Johnson",
+      "artist": "TJ Johnson",
+      "venue": "Café Bohème",
+      "area": "Soho, London",
+      "genres": [
+        "swing",
+        "rhythm and blues"
+      ],
+      "cost": "",
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "source": "Café Bohème December 2026 programme",
+      "confidence": "confirmed",
+      "note": "Backroom swing and rhythm and blues."
+    },
+    {
+      "id": "g20261222-louisebalkwill-boheme",
+      "date": "2026-12-22",
+      "endDate": null,
+      "time": "16:00",
+      "title": "Louise Balkwill",
+      "artist": "Louise Balkwill",
+      "venue": "Café Bohème",
+      "area": "Soho, London",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "",
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "source": "Café Bohème December 2026 programme",
+      "confidence": "confirmed",
+      "note": "Vocal jazz drawing on the French Quarter in New Orleans."
+    },
+    {
+      "id": "g20261223-remibanklyn-boheme",
+      "date": "2026-12-23",
+      "endDate": null,
+      "time": "16:00",
+      "title": "Remi Bankyln",
+      "artist": "Remi Bankyln",
+      "venue": "Café Bohème",
+      "area": "Soho, London",
+      "genres": [
+        "roots jazz",
+        "blues"
+      ],
+      "cost": "",
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "source": "Café Bohème December 2026 programme",
+      "confidence": "confirmed",
+      "note": "Chicago blues, southern soul and vintage jazz."
+    },
+    {
+      "id": "g20261228-johndrain-boheme",
+      "date": "2026-12-28",
+      "endDate": null,
+      "time": "16:00",
+      "title": "John Drain",
+      "artist": "John Drain",
+      "venue": "Café Bohème",
+      "area": "Soho, London",
+      "genres": [
+        "blues",
+        "swing"
+      ],
+      "cost": "",
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "source": "Café Bohème December 2026 programme",
+      "confidence": "confirmed",
+      "note": "Chicago blues and Delta swing."
+    },
+    {
+      "id": "g20261229-laurencecorns-boheme",
+      "date": "2026-12-29",
+      "endDate": null,
+      "time": "16:00",
+      "title": "Laurence Corns",
+      "artist": "Laurence Corns",
+      "venue": "Café Bohème",
+      "area": "Soho, London",
+      "genres": [
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "",
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "source": "Café Bohème December 2026 programme",
+      "confidence": "confirmed",
+      "note": "A set of Prohibition-era swing."
+    },
+    {
+      "id": "g20261230-celebratingdjango-boheme",
+      "date": "2026-12-30",
+      "endDate": null,
+      "time": "16:00",
+      "title": "Celebrating Django",
+      "artist": "",
+      "venue": "Café Bohème",
+      "area": "Soho, London",
+      "genres": [
+        "gypsy jazz"
+      ],
+      "cost": "",
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "source": "Café Bohème December 2026 programme",
+      "confidence": "confirmed",
+      "note": "Django Reinhardt repertoire in the style of 1930s Paris. Players unannounced."
+    },
+    {
+      "id": "g20261231-fifilamer-boheme",
+      "date": "2026-12-31",
+      "endDate": null,
+      "time": "15:00",
+      "title": "FiFi La Mer",
+      "artist": "FiFi La Mer",
+      "venue": "Café Bohème",
+      "area": "Soho, London",
+      "genres": [
+        "gypsy jazz"
+      ],
+      "cost": "",
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "source": "Café Bohème December 2026 programme",
+      "confidence": "confirmed",
+      "note": "French musette and Parisian jazz manouche on New Year’s Eve."
+    },
+    {
+      "id": "g20261204-daiprice-plaquemine",
+      "date": "2026-12-04",
+      "endDate": null,
+      "time": "20:30",
+      "title": "Dai Price & Al Dunn",
+      "artist": "Dai Price & Al Dunn",
+      "venue": "Plaquemine Lock",
+      "area": "Islington, London",
+      "genres": [
+        "roots jazz",
+        "blues"
+      ],
+      "cost": "",
+      "url": "https://plaqlock.com/live-music-islington/",
+      "source": "Plaquemine Lock dated programme",
+      "confidence": "confirmed",
+      "note": "Double bass and piano duo playing New Orleans roots music. The pub gives an approximate dinner music start."
+    },
+    {
+      "id": "g20261205-jackjules-plaquemine",
+      "date": "2026-12-05",
+      "endDate": null,
+      "time": "20:30",
+      "title": "Jack Jules and the Plaquemine Four",
+      "artist": "Jack Jules and the Plaquemine Four",
+      "venue": "Plaquemine Lock",
+      "area": "Islington, London",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "",
+      "url": "https://plaqlock.com/live-music-islington/",
+      "source": "Plaquemine Lock dated programme",
+      "confidence": "confirmed",
+      "note": "Saturday dinner set mixing traditional New Orleans standards and brass grooves. The pub gives an approximate dinner music start."
+    },
+    {
+      "id": "g20270625-excelsior-runnymede",
+      "date": "2027-06-25",
+      "endDate": null,
+      "time": "19:30",
+      "title": "The Excelsior Vintage Jazz Band",
+      "artist": "The Excelsior Vintage Jazz Band",
+      "venue": "The Addlestone Centre",
+      "area": "Addlestone, Surrey",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "",
+      "url": "https://runnymedejazzclub.chessck.co.uk/Programme",
+      "source": "Runnymede Jazz Club programme",
+      "confidence": "confirmed",
+      "note": "Traditional jazz club concert. Change at Weybridge for Addlestone and walk to the centre. Check return trains after the 21:45 finish."
+    },
+    {
+      "id": "g20270730-sarahspencer-runnymede",
+      "date": "2027-07-30",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Sarah Spencer’s Transatlantic Band",
+      "artist": "Sarah Spencer’s Transatlantic Band",
+      "venue": "The Addlestone Centre",
+      "area": "Addlestone, Surrey",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "",
+      "url": "https://runnymedejazzclub.chessck.co.uk/Programme",
+      "source": "Runnymede Jazz Club programme",
+      "confidence": "confirmed",
+      "note": "Traditional jazz club concert. Change at Weybridge for Addlestone and walk to the centre. Check return trains after the 21:45 finish."
+    },
+    {
+      "id": "g20270924-storyville-runnymede",
+      "date": "2027-09-24",
+      "endDate": null,
+      "time": "19:30",
+      "title": "The Storyville Jassband",
+      "artist": "The Storyville Jassband",
+      "venue": "The Addlestone Centre",
+      "area": "Addlestone, Surrey",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "",
+      "url": "https://runnymedejazzclub.chessck.co.uk/Programme",
+      "source": "Runnymede Jazz Club programme",
+      "confidence": "confirmed",
+      "note": "Traditional jazz club concert. Change at Weybridge for Addlestone and walk to the centre. Check return trains after the 21:45 finish."
+    },
+    {
+      "id": "g20271029-alnichols-runnymede",
+      "date": "2027-10-29",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Al Nichols Band",
+      "artist": "Al Nichols Band",
+      "venue": "The Addlestone Centre",
+      "area": "Addlestone, Surrey",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "",
+      "url": "https://runnymedejazzclub.chessck.co.uk/Programme",
+      "source": "Runnymede Jazz Club programme",
+      "confidence": "confirmed",
+      "note": "Traditional jazz club concert. Change at Weybridge for Addlestone and walk to the centre. Check return trains after the 21:45 finish."
+    },
+    {
+      "id": "g20271126-foresthillowls-runnymede",
+      "date": "2027-11-26",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Forest Hill Owls",
+      "artist": "Forest Hill Owls",
+      "venue": "The Addlestone Centre",
+      "area": "Addlestone, Surrey",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "",
+      "url": "https://runnymedejazzclub.chessck.co.uk/Programme",
+      "source": "Runnymede Jazz Club programme",
+      "confidence": "confirmed",
+      "note": "Traditional jazz club concert. Change at Weybridge for Addlestone and walk to the centre. Check return trains after the 21:45 finish."
+    },
+    {
+      "id": "g20271217-kevingrenfell-runnymede",
+      "date": "2027-12-17",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Kevin Grenfell’s Jazz Giants",
+      "artist": "Kevin Grenfell’s Jazz Giants",
+      "venue": "The Addlestone Centre",
+      "area": "Addlestone, Surrey",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "",
+      "url": "https://runnymedejazzclub.chessck.co.uk/Programme",
+      "source": "Runnymede Jazz Club programme",
+      "confidence": "confirmed",
+      "note": "Traditional jazz club concert. Change at Weybridge for Addlestone and walk to the centre. Check return trains after the 21:45 finish."
+    },
+    {
+      "id": "g20270213-hotfootspecials",
+      "date": "2027-02-13",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Hotfoot Specials",
+      "artist": "The Hotfoot Specials",
+      "venue": "Lewes Con Club",
+      "area": "Lewes, East Sussex",
+      "genres": [
+        "cajun"
+      ],
+      "cost": "£10",
+      "url": "https://www.eventbrite.co.uk/e/the-hotfoot-specials-tickets-2005143438000",
+      "source": "Cajunbarn / Eventbrite",
+      "confidence": "confirmed",
+      "note": "Fiddle and accordion-led Louisiana dance music. Change at Clapham Junction for Lewes, then walk uphill to the club. Check the return train after the 22:30 finish."
+    },
+    {
+      "id": "g20270110-familybarndance",
+      "date": "2027-01-10",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Family Barn Dance",
+      "artist": "Lewis Wood & Mitch Keely with caller Steph West",
+      "venue": "Cecil Sharp House",
+      "area": "Camden, London",
+      "genres": [
+        "folk dance / ceilidh"
+      ],
+      "cost": "£11 adults, £9 under 18, £2.50 under 2",
+      "url": "https://www.folkengland.org/whats-on/27-dances/16305-10-01-27-familybarndance",
+      "source": "Folk England",
+      "confidence": "confirmed",
+      "note": "Family groups only. Children under five dance with an adult."
+    },
+    {
+      "id": "g20270228-familybarndance",
+      "date": "2027-02-28",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Family Barn Dance",
+      "artist": "Tina Morris (caller) with live musicians",
+      "venue": "Cecil Sharp House",
+      "area": "Camden, London",
+      "genres": [
+        "folk dance / ceilidh"
+      ],
+      "cost": "£11 adults, £9 under 18, £2.50 under 2",
+      "url": "https://www.folkengland.org/whats-on/27-dances/16306-28-02-27-familybarndance",
+      "source": "Folk England",
+      "confidence": "confirmed",
+      "note": "Family groups only. Children under five dance with an adult."
+    },
+    {
+      "id": "g20270314-familybarndance",
+      "date": "2027-03-14",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Family Barn Dance",
+      "artist": "",
+      "venue": "Cecil Sharp House",
+      "area": "Camden, London",
+      "genres": [
+        "folk dance / ceilidh"
+      ],
+      "cost": "£11 adults, £9 under 18, £2.50 under 2",
+      "url": "https://www.folkengland.org/whats-on/27-dances/16307-14-03-27-familybarndance",
+      "source": "Folk England",
+      "confidence": "confirmed",
+      "note": "Live band and caller. Family groups only. Children under five dance with an adult."
+    },
+    {
+      "id": "g20270509-maypole",
+      "date": "2027-05-09",
+      "endDate": null,
+      "time": "13:30",
+      "title": "Family Barn Dance: Maypole Special",
+      "artist": "Deb Chalmers & Will Allen with caller Alison Rowley",
+      "venue": "Cecil Sharp House",
+      "area": "Camden, London",
+      "genres": [
+        "folk dance / ceilidh"
+      ],
+      "cost": "£12 adults, £10 under 18, £3 under 2",
+      "url": "https://www.folkengland.org/whats-on/27-dances/16308-09-05-27-maypole-special",
+      "source": "Folk England",
+      "confidence": "confirmed",
+      "note": "Family groups only. Children under five dance with an adult."
+    },
+    {
+      "id": "g20270220-queerfolk",
+      "date": "2027-02-20",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Queer Ceilidh Dance Party",
+      "artist": "Queer Folk",
+      "venue": "Cecil Sharp House",
+      "area": "Camden, London",
+      "genres": [
+        "folk dance / ceilidh"
+      ],
+      "cost": "£18.75, £12.75 under 30",
+      "url": "https://www.folkengland.org/whats-on/27-dances/16391-queer-ceilidh-dance-party-feb-2027",
+      "source": "Folk England",
+      "confidence": "confirmed",
+      "note": "Live-band ceilidh with gender-free calling and drag. Doors 19:30."
+    },
+    {
+      "id": "g20270417-queerfolk",
+      "date": "2027-04-17",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Queer Ceilidh Dance Party",
+      "artist": "Queer Folk",
+      "venue": "Cecil Sharp House",
+      "area": "Camden, London",
+      "genres": [
+        "folk dance / ceilidh"
+      ],
+      "cost": "£18.75, £12.75 under 30",
+      "url": "https://www.folkengland.org/whats-on/27-dances/16393-queer-ceilidh-dance-party-apr-2027",
+      "source": "Folk England",
+      "confidence": "confirmed",
+      "note": "Live-band ceilidh with gender-free calling and drag. Doors 19:30."
+    },
+    {
+      "id": "g20270417-chilledceilidh",
+      "date": "2027-04-17",
+      "endDate": null,
+      "time": "16:30",
+      "title": "Chilled Queer Ceilidh",
+      "artist": "Queer Folk",
+      "venue": "Cecil Sharp House",
+      "area": "Camden, London",
+      "genres": [
+        "folk dance / ceilidh"
+      ],
+      "cost": "£18.75, £12.75 under 30",
+      "url": "https://www.folkengland.org/whats-on/27-dances/16395-chilled-queer-ceilidh-apr-2027",
+      "source": "Folk England",
+      "confidence": "confirmed",
+      "note": "Relaxed live-band dance with quiet-room access. Accompanied children welcome. Separate afternoon ticket."
+    },
+    {
+      "id": "g20270124-twickfolkbirthday",
+      "date": "2027-01-24",
+      "endDate": null,
+      "time": "19:45",
+      "title": "TwickFolk 44th birthday concert",
+      "artist": "TwickFolk performers past and present",
+      "venue": "The Cabbage Patch",
+      "area": "Twickenham, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Donation",
+      "url": "https://www.twickfolk.co.uk/events/twickfolk-birthday-concert-2/",
+      "source": "TwickFolk",
+      "confidence": "confirmed",
+      "note": "Anniversary folk-club night with returning performers. The advertised time is doors."
     }
   ],
   "watchlist": [
@@ -6792,6 +7207,18 @@
       "venue": "Jamboree",
       "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-96/",
       "note": "The individual listing conflicts with the venue closure from 22 to 30 December. Check for an explicit exception or rescheduled date. https://www.jamboreevenue.co.uk/events/closed-for-the-festive-break/"
+    },
+    {
+      "name": "Louise Messenger and the Christmas bandit",
+      "venue": "Café Bohème, Soho",
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "note": "The December 2026 programme gives Wednesday 24 at 13:30. The 24th is Thursday and Wednesday 23 already has a different bill. Verify before listing."
+    },
+    {
+      "name": "Runnymede winter programme: TJ Johnson, Jake Leg Jug Band and Rico’s Hot Five",
+      "venue": "The Addlestone Centre, Addlestone",
+      "url": "https://runnymedejazzclub.chessck.co.uk/Programme",
+      "note": "The 2027/28 programme prints January to March 2027 after December 2027. Its dates and Fridays disagree. Check each show against a corrected programme or ticket."
     }
   ]
 }

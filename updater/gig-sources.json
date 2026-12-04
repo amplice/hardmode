@@ -314,6 +314,7 @@
     }
   ],
   "keyVenues": [
+    { "name": "Cajunbarn at Lewes Con Club", "area": "Lewes, East Sussex", "genres": ["cajun", "zydeco"], "url": "https://www.eventbrite.co.uk/o/17087941099", "note": "The promoter's current tickets give the band start and price. Its standalone website still displays older concerts." },
     {
       "name": "Dorking Folk Club",
       "area": "Dorking, Surrey",
@@ -401,7 +402,7 @@
     { "name": "Ron's Honky Tonk (promoter)", "area": "Bermondsey, London (Fabal Beerhall; formerly Water Rats)", "genres": ["honky tonk", "old-school country"], "url": "https://hiverbeers.com/pages/rons-honky-tonk", "note": "Current official home is Hiver/Fabal Beerhall. Cross-check the venue page with Southwark's event listing for exact monthly dates, but ignore the council page's automated long-range recurrence and hold unnamed line-ups until the country style is clear." },
     { "name": "Jamboree", "area": "King's Cross, London", "genres": ["swing", "hot jazz", "cajun", "jug band"], "url": "https://www.jamboreevenue.co.uk/upcoming-events/", "note": "TOP source: weekly free swing afternoons, Tuesday Celtic sessions, Thursday Cable Street Rag Band dance nights, monthly 2nd-Sat Cajun Après-Midi, Ewan Bleach lunches and strong one-offs. REFRESHED 2026-09-08: crawl both /events/page/N/ and /upcoming-events/?pno=N; pagination reached pno=9 and exposed exact Celtic/Cable Street dates through 8 Dec. Cable Street and TJ Johnson are published into Jan 2027. Keep a rolling main-list window to avoid flooding. WeGotTickets /JamboreeVenue is a useful cross-check." },
     { "name": "Epsom Hot Jazz Club", "area": "Epsom, Surrey", "genres": ["hot jazz", "New Orleans / trad jazz", "jug band"], "url": "https://www.thejazzguide.co.uk/venues/listing/epsom-hot-jazz-club-new-venue", "note": "LOCAL day-trip — Monday-afternoon hot-jazz club at St Joseph's Church Hall (doors 13:00, £15/£20); short direct train from Surbiton. Dated diary via The Jazz Guide (year unprinted — weekday-check)." },
-    { "name": "Runnymede Jazz Club", "area": "Addlestone, Surrey", "genres": ["New Orleans / trad jazz", "hot jazz", "swing"], "url": "https://runnymedejazzclub.chessck.co.uk/ForthcomingBands", "note": "NEW 2026-08-18: productive monthly traditional-jazz programme at The Addlestone Centre, 19:30–21:45; full named diary published through Mar 2027. Booking essential by phone. Roughly 45–55 minutes from Surbiton by rail/walk, normally changing at Weybridge." },
+    { "name": "Runnymede Jazz Club", "area": "Addlestone, Surrey", "genres": ["New Orleans / trad jazz", "hot jazz", "swing"], "url": "https://runnymedejazzclub.chessck.co.uk/ForthcomingBands", "secondaryUrls": ["https://runnymedejazzclub.chessck.co.uk/Programme"], "note": "Check both the band profiles and the full season table for replacements and dates. Concerts run 19:30–21:45 at The Addlestone Centre. Booking essential by phone. Change at Weybridge for Addlestone." },
     { "name": "Old Barn Hall trad jazz Sundays", "area": "Great Bookham, Surrey", "genres": ["New Orleans / trad jazz"], "url": "https://www.thejazzguide.co.uk/venues/listing/old-barn-hall", "note": "Weekly Sunday-lunch trad club (13:00, £15 cash, dancing, light lunches) — very reachable from Surbiton. Dated diary via The Jazz Guide." },
     { "name": "Spice of Life jazz and Americana", "area": "Soho, London", "genres": ["New Orleans / trad jazz", "swing", "jug band", "Americana", "old-school country", "English folk", "Irish trad"], "url": "https://www.spiceoflifesoho.com/events/", "note": "Check the official programme plus The Jazz Guide every run. Include relevant daytime jazz and explicit Americana/roots/country/folk/skiffle bills; exclude comedy, indie, generic open jams and unsuitable modern/fusion." },
     { "name": "Ronnie Scott's", "area": "Soho, London", "genres": ["New Orleans / trad jazz", "swing"], "url": "https://www.ronniescotts.co.uk/find-a-show", "note": "Mostly modern, but carries trad/swing strands (Tuba Skinny, TJ Johnson, Giacomo Smith, Nora Germain, Ray Gelato Christmas run). Plain fetch 403s — curl with a Chrome UA works; the full find-a-show listing (~20 pages) is crawlable and per-show JSON-LD carries dates (empty array = not on sale yet). TRAP (2026-07-19): show pages can exist before tickets go on sale, and the 'you may also like' sidebar dates look like the show's own date in scraped text — trust only the page's own JSON-LD startDate." },
@@ -643,6 +644,8 @@
     }
   ],
   "searchQueries": [
+    "Cajunbarn Lewes Con Club Eventbrite fiddle accordion dance",
+    "site:folkengland.org/whats-on/27-dances live band caller family barn dance",
     "site:dorkingfolkclub.org.uk traditional concertina guitar guest nights",
     "site:wegottickets.com Harry Diplock Sessions Green Note",
     "site:barndance.org/programme.html London contra caller band Cecil Sharp House",
