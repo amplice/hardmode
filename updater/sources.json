@@ -1259,6 +1259,20 @@
                              "checkFor":  [
                                               "Confirmed daytime concerts and seasonal performances at the Rose Café and in Kingston"
                                           ]
+                         },
+                         {
+                             "name":  "Middlesex Yeomanry Concert Band",
+                             "url":  "https://mycb.website/",
+                             "checkFor":  [
+                                              "Quarterly public concerts at St James’s and named guest choir appearances"
+                                          ]
+                         },
+                         {
+                             "name":  "Teddington Society other events",
+                             "url":  "https://teddingtonsociety.org/other-events",
+                             "checkFor":  [
+                                              "Local chamber concerts and dated event pages with venue and times"
+                                          ]
                          }
                      ],
     "searchQueries":  [
@@ -1436,6 +1450,8 @@
                       "Hampton Court Festive Fayre East Front bandstand timetable choir swing",
                       "Hampton Village Traders Christmas Triangle Hampton Inspired Hub Curves programme times",
                       "Grey Court ebulletin Kingston Rotary Santa sleigh routes December public concerts",
-                      "Euphonix forthcoming choir events Rose Cafe end of term concert Kingston carols"
+                      "Euphonix forthcoming choir events Rose Cafe end of term concert Kingston carols",
+                      "Middlesex Yeomanry Concert Band Hampton Hill public concerts choir carols",
+                      "Teddington Society other events Teddington Summer Music chamber concert"
                      ]
 }
