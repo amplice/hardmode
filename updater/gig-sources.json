@@ -314,6 +314,7 @@
     }
   ],
   "keyVenues": [
+    {"name": "The Guildford Institute GI Music Lounge", "area": "Guildford, Surrey", "genres": ["English folk", "British folk"], "url": "https://www.guildford-institute.org.uk/events/category/music-lounge/", "note": "Check individual Music Lounge bills for traditional repertoire and distinguish doors from music. Ward Street is reachable on foot from Guildford station."},
     { "name": "Cajunbarn at Lewes Con Club", "area": "Lewes, East Sussex", "genres": ["cajun", "zydeco"], "url": "https://www.eventbrite.co.uk/o/17087941099", "note": "The promoter's current tickets give the band start and price. Its standalone website still displays older concerts." },
     {
       "name": "Dorking Folk Club",
@@ -572,6 +573,7 @@
     {
       "name": "London Sacred Harp - annual singing gatherings",
       "url": "https://londonsacredharp.org/london-all-day/",
+      "secondaryUrls": ["https://londonsacredharp.org/upcoming-singings/"],
       "note": "29 Oct 2026: annual 31 Oct / 1 Nov 2026 gathering is explicitly dated. Participatory American shape-note folk-hymn singing, not a staged concert; new singers and all beliefs welcome. Prefer the dedicated current-year section over the general calendar for singing versus registration times. Older years share the same page; never mix them. Keep ordinary singing-school classes out of the radar."
     },
     {
@@ -644,6 +646,8 @@
     }
   ],
   "searchQueries": [
+    "site:guildford-institute.org.uk/event \"Music Lounge\" traditional folk",
+    "London Sacred Harp outreach singing Cafe OTO Southwark Christian Harmony dates",
     "Cajunbarn Lewes Con Club Eventbrite fiddle accordion dance",
     "site:folkengland.org/whats-on/27-dances live band caller family barn dance",
     "site:dorkingfolkclub.org.uk traditional concertina guitar guest nights",
