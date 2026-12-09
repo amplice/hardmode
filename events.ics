@@ -7,7 +7,7 @@ X-WR-CALNAME:Surbiton + Nearby Events
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 UID:xmas-2026-12-24-family-christingle-at-st-george-s-tolworth-16-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Family Christingle at St George’s
 DTSTART;TZID=Europe/London:20261224T160000
 DTEND;TZID=Europe/London:20261224T164500
@@ -17,7 +17,7 @@ URL:https://www.achurchnearyou.com/church/828/service-and-events/advent-christma
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-13-community-choir-and-band-contemporary-carols-claygate-18-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Community choir and band: Contemporary Carols
 DTSTART;TZID=Europe/London:20261213T180000
 DTEND;TZID=Europe/London:20261213T190000
@@ -27,7 +27,7 @@ URL:https://htclaygate.org/services/christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-20-dress-up-nativity-crib-service-claygate-09-30@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Dress-up nativity crib service
 DTSTART;TZID=Europe/London:20261220T093000
 DTEND;TZID=Europe/London:20261220T103000
@@ -37,7 +37,7 @@ URL:https://htclaygate.org/services/christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-24-christmas-eve-christingles-claygate-14-45@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Christmas Eve Christingles
 DTSTART;TZID=Europe/London:20261224T144500
 DTEND;TZID=Europe/London:20261224T154500
@@ -47,7 +47,7 @@ URL:https://htclaygate.org/services/christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-11-21-christmas-at-chessington-christmas-village-cinderella-and-carollers-chessington-selec@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Christmas at Chessington: Christmas Village\, Cinderella and carollers
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261225
@@ -57,7 +57,7 @@ URL:https://www.chessington.com/explore/events/christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-11-28-elfmas-family-trail-esher-10-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Elfmas family trail
 DTSTART;TZID=Europe/London:20261128T100000
 DTEND;TZID=Europe/London:20261223T150000
@@ -67,7 +67,7 @@ URL:https://www.nationaltrust.org.uk/visit/surrey/claremont-landscape-garden/eve
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-26-elfmas-family-trail-esher-10-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Elfmas family trail
 DTSTART;TZID=Europe/London:20261226T100000
 DTEND;TZID=Europe/London:20270103T150000
@@ -77,7 +77,7 @@ URL:https://www.nationaltrust.org.uk/visit/surrey/claremont-landscape-garden/eve
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-11-28-a-winter-walk-with-robin-cobham-10-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:A Winter Walk with Robin
 DTSTART;TZID=Europe/London:20261128T100000
 DTEND;TZID=Europe/London:20270103T160000
@@ -87,7 +87,7 @@ URL:https://www.painshill.co.uk/winter-at-painshill/
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-11-21-twelve-days-of-christmas-house-and-family-trail-great-bookham-house@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Twelve Days of Christmas house and family trail
 DTSTART;TZID=Europe/London:20261121T103000
 DTEND;TZID=Europe/London:20261121T113000
@@ -97,7 +97,7 @@ URL:https://www.nationaltrust.org.uk/visit/surrey/polesden-lacey/christmas-at-po
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-26-twelve-days-of-christmas-house-and-family-trail-great-bookham-house@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Twelve Days of Christmas house and family trail
 DTSTART;TZID=Europe/London:20261226T103000
 DTEND;TZID=Europe/London:20261226T113000
@@ -107,7 +107,7 @@ URL:https://www.nationaltrust.org.uk/visit/surrey/polesden-lacey/christmas-at-po
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-13-mizens-miniature-railway-santa-special-knaphill-near-woking-book@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Mizens miniature railway Santa Special
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
@@ -117,7 +117,7 @@ URL:https://www.mizens-bookings.org.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-20-mizens-miniature-railway-santa-special-knaphill-near-woking-book@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Mizens miniature railway Santa Special
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -127,7 +127,7 @@ URL:https://www.mizens-bookings.org.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-12-santa-s-enchanted-forest-grotto-hampton-hill-10-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa’s Enchanted Forest Grotto
 DTSTART;TZID=Europe/London:20261212T100000
 DTEND;TZID=Europe/London:20261213T180000
@@ -137,7 +137,7 @@ URL:https://www.teddingtontheatreclub.org.uk/events/santas-enchanted-forest-grot
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-18-santa-s-enchanted-forest-grotto-hampton-hill-12-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa’s Enchanted Forest Grotto
 DTSTART;TZID=Europe/London:20261218T120000
 DTEND;TZID=Europe/London:20261218T180000
@@ -147,7 +147,7 @@ URL:https://www.teddingtontheatreclub.org.uk/events/santas-enchanted-forest-grot
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-19-santa-s-enchanted-forest-grotto-hampton-hill-10-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa’s Enchanted Forest Grotto
 DTSTART;TZID=Europe/London:20261219T100000
 DTEND;TZID=Europe/London:20261223T180000
@@ -157,7 +157,7 @@ URL:https://www.teddingtontheatreclub.org.uk/events/santas-enchanted-forest-grot
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-24-santa-s-enchanted-forest-grotto-hampton-hill-10-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa’s Enchanted Forest Grotto
 DTSTART;TZID=Europe/London:20261224T100000
 DTEND;TZID=Europe/London:20261224T130000
@@ -167,7 +167,7 @@ URL:https://www.teddingtontheatreclub.org.uk/events/santas-enchanted-forest-grot
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-13-the-nutcracker-london-children-s-ballet-battersea-12-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Nutcracker: London Children’s Ballet
 DTSTART;TZID=Europe/London:20261213T120000
 DTEND;TZID=Europe/London:20261213T130000
@@ -177,7 +177,7 @@ URL:https://batterseapowerstation.co.uk/events/the-nutcracker-by-london-children
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-13-the-nutcracker-london-children-s-ballet-battersea-14-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Nutcracker: London Children’s Ballet
 DTSTART;TZID=Europe/London:20261213T140000
 DTEND;TZID=Europe/London:20261213T150000
@@ -187,7 +187,7 @@ URL:https://batterseapowerstation.co.uk/events/the-nutcracker-by-london-children
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-13-the-nutcracker-london-children-s-ballet-battersea-15-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Nutcracker: London Children’s Ballet
 DTSTART;TZID=Europe/London:20261213T150000
 DTEND;TZID=Europe/London:20261213T160000
@@ -197,7 +197,7 @@ URL:https://batterseapowerstation.co.uk/events/the-nutcracker-by-london-children
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-05-curated-makers-christmas-market-battersea-11-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Curated Makers Christmas Market
 DTSTART;TZID=Europe/London:20261205T110000
 DTEND;TZID=Europe/London:20261222T200000
@@ -207,7 +207,7 @@ URL:https://batterseapowerstation.co.uk/events/curated-makers-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-10-baubles-on-battersea-outdoor-christmas-projections-battersea-17-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Baubles on Battersea: outdoor Christmas projections
 DTSTART;TZID=Europe/London:20261210T170000
 DTEND;TZID=Europe/London:20261221T223000
@@ -217,7 +217,7 @@ URL:https://batterseapowerstation.co.uk/events/apple-projections-baubles-on-batt
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-11-27-santa-s-workshop-battersea-timed@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa’s Workshop
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261225
@@ -227,7 +227,7 @@ URL:https://batterseapowerstation.co.uk/events/santas-workshop-at-battersea-powe
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-05-peter-pan-wimbledon-pantomime-wimbledon-selec@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Peter Pan: Wimbledon pantomime
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20270104
@@ -237,7 +237,7 @@ URL:https://www.atgtickets.com/shows/peter-pan-pantomime/new-wimbledon-theatre/
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-02-the-snowman-live-christmas-dance-production-holborn-via-waterloo-selec@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Snowman: live Christmas dance production
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20270104
@@ -247,7 +247,7 @@ URL:https://www.sadlerswells.com/whats-on/the-snowman-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-12-the-snowman-film-with-live-orchestra-guildford-14-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Snowman film with live orchestra
 DTSTART;TZID=Europe/London:20261212T140000
 DTEND;TZID=Europe/London:20261212T150000
@@ -257,7 +257,7 @@ URL:https://www.carrotproductions.com/whats-on/snowman-tour
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-12-the-snowman-film-with-live-orchestra-guildford-15-45@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Snowman film with live orchestra
 DTSTART;TZID=Europe/London:20261212T154500
 DTEND;TZID=Europe/London:20261212T164500
@@ -267,7 +267,7 @@ URL:https://www.carrotproductions.com/whats-on/snowman-tour
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-12-the-snowman-film-with-live-orchestra-guildford-18-30@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Snowman film with live orchestra
 DTSTART;TZID=Europe/London:20261212T183000
 DTEND;TZID=Europe/London:20261212T193000
@@ -277,7 +277,7 @@ URL:https://www.carrotproductions.com/whats-on/snowman-tour
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-09-bach-to-baby-christmastide-clapham-battersea-16-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bach to Baby: Christmastide
 DTSTART;TZID=Europe/London:20261209T160000
 DTEND;TZID=Europe/London:20261209T170000
@@ -287,7 +287,7 @@ URL:https://www.bachtobaby.com/clapham-music-concerts-for-baby-and-family
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-11-bach-to-baby-bach-to-broadway-xmas-south-kensington-10-30@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bach to Baby: Bach to Broadway Xmas
 DTSTART;TZID=Europe/London:20261211T103000
 DTEND;TZID=Europe/London:20261211T113000
@@ -297,7 +297,7 @@ URL:https://www.bachtobaby.com/south-kensington-music-concerts-for-baby-and-fami
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-12-bach-to-baby-salsa-bells-wimbledon-south-15-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bach to Baby: Salsa Bells
 DTSTART;TZID=Europe/London:20261212T150000
 DTEND;TZID=Europe/London:20261212T160000
@@ -307,7 +307,7 @@ URL:https://www.bachtobaby.com/wimbledon-south-music-concerts-for-baby-and-famil
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-12-bach-to-baby-salsa-bells-wimbledon-south-16-30@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bach to Baby: Salsa Bells
 DTSTART;TZID=Europe/London:20261212T163000
 DTEND;TZID=Europe/London:20261212T173000
@@ -317,7 +317,7 @@ URL:https://www.bachtobaby.com/wimbledon-south-music-concerts-for-baby-and-famil
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-15-bach-to-baby-joyful-and-triumphant-guildford-10-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bach to Baby: Joyful and Triumphant
 DTSTART;TZID=Europe/London:20261215T100000
 DTEND;TZID=Europe/London:20261215T110000
@@ -327,7 +327,7 @@ URL:https://www.bachtobaby.com/guildford-music-concerts-for-baby-and-family
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-15-bach-to-baby-joyful-and-triumphant-guildford-11-30@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bach to Baby: Joyful and Triumphant
 DTSTART;TZID=Europe/London:20261215T113000
 DTEND;TZID=Europe/London:20261215T123000
@@ -337,7 +337,7 @@ URL:https://www.bachtobaby.com/guildford-music-concerts-for-baby-and-family
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-16-bach-to-baby-a-dickensian-christmas-clapham-battersea-16-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bach to Baby: A Dickensian Christmas
 DTSTART;TZID=Europe/London:20261216T160000
 DTEND;TZID=Europe/London:20261216T170000
@@ -347,7 +347,7 @@ URL:https://www.bachtobaby.com/clapham-music-concerts-for-baby-and-family
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-18-bach-to-baby-the-four-seasons-balham-11-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bach to Baby: The Four Seasons
 DTSTART;TZID=Europe/London:20261218T110000
 DTEND;TZID=Europe/London:20261218T120000
@@ -357,7 +357,7 @@ URL:https://www.bachtobaby.com/balham-music-concerts-for-baby-and-family
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-19-bach-to-baby-the-nutcracker-kew-15-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bach to Baby: The Nutcracker
 DTSTART;TZID=Europe/London:20261219T150000
 DTEND;TZID=Europe/London:20261219T160000
@@ -367,7 +367,7 @@ URL:https://www.bachtobaby.com/kew-music-concerts-for-baby-and-family
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-20-bach-to-baby-come-a-caroling-victoria-pimlico-15-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bach to Baby: Come A-Caroling
 DTSTART;TZID=Europe/London:20261220T150000
 DTEND;TZID=Europe/London:20261220T160000
@@ -377,7 +377,7 @@ URL:https://www.bachtobaby.com/pimlico-music-concerts-for-baby-and-family
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-21-bach-to-baby-merry-and-bright-clapham-battersea-11-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bach to Baby: Merry and Bright
 DTSTART;TZID=Europe/London:20261221T110000
 DTEND;TZID=Europe/London:20261221T120000
@@ -387,7 +387,7 @@ URL:https://www.bachtobaby.com/clapham-music-concerts-for-baby-and-family
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-22-bach-to-baby-a-dickensian-christmas-chiswick-11-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bach to Baby: A Dickensian Christmas
 DTSTART;TZID=Europe/London:20261222T110000
 DTEND;TZID=Europe/London:20261222T120000
@@ -397,7 +397,7 @@ URL:https://www.bachtobaby.com/chiswick-music-concerts-for-baby-and-family
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-22-bach-to-baby-christmastide-wimbledon-south-15-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bach to Baby: Christmastide
 DTSTART;TZID=Europe/London:20261222T150000
 DTEND;TZID=Europe/London:20261222T160000
@@ -407,7 +407,7 @@ URL:https://www.bachtobaby.com/wimbledon-south-music-concerts-for-baby-and-famil
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-22-bach-to-baby-christmastide-wimbledon-south-16-30@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bach to Baby: Christmastide
 DTSTART;TZID=Europe/London:20261222T163000
 DTEND;TZID=Europe/London:20261222T173000
@@ -417,7 +417,7 @@ URL:https://www.bachtobaby.com/wimbledon-south-music-concerts-for-baby-and-famil
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-30-bach-to-baby-the-snowman-victoria-pimlico-15-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bach to Baby: The Snowman
 DTSTART;TZID=Europe/London:20261230T150000
 DTEND;TZID=Europe/London:20261230T160000
@@ -427,7 +427,7 @@ URL:https://www.bachtobaby.com/pimlico-music-concerts-for-baby-and-family
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-31-bach-to-baby-the-new-year-swing-london-bridge-borough-15-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bach to Baby: The New Year Swing
 DTSTART;TZID=Europe/London:20261231T150000
 DTEND;TZID=Europe/London:20261231T160000
@@ -437,7 +437,7 @@ URL:https://www.bachtobaby.com/london-bridge-music-concerts-for-baby-and-family
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-31-bach-to-baby-the-snowman-clapham-battersea-15-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bach to Baby: The Snowman
 DTSTART;TZID=Europe/London:20261231T150000
 DTEND;TZID=Europe/London:20261231T160000
@@ -447,7 +447,7 @@ URL:https://www.bachtobaby.com/clapham-music-concerts-for-baby-and-family
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2027-01-02-bach-to-baby-the-snowman-balham-11-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bach to Baby: The Snowman
 DTSTART;TZID=Europe/London:20270102T110000
 DTEND;TZID=Europe/London:20270102T120000
@@ -457,7 +457,7 @@ URL:https://www.bachtobaby.com/balham-music-concerts-for-baby-and-family
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2027-01-02-bach-to-baby-the-snowman-kew-15-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bach to Baby: The Snowman
 DTSTART;TZID=Europe/London:20270102T150000
 DTEND;TZID=Europe/London:20270102T160000
@@ -467,7 +467,7 @@ URL:https://www.bachtobaby.com/kew-music-concerts-for-baby-and-family
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-11-28-the-robin-s-tale-christmas-story-through-ham-house-ham-11-30@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Robin’s Tale: Christmas story through Ham House
 DTSTART;TZID=Europe/London:20261128T113000
 DTEND;TZID=Europe/London:20261223T153000
@@ -477,7 +477,7 @@ URL:https://www.nationaltrust.org.uk/visit/london/ham-house-and-garden/christmas
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-11-28-the-christmasaurus-family-trail-and-christmas-house-east-clandon-10-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Christmasaurus: family trail and Christmas house
 DTSTART;TZID=Europe/London:20261128T100000
 DTEND;TZID=Europe/London:20261223T160000
@@ -487,7 +487,7 @@ URL:https://www.nationaltrust.org.uk/visit/surrey/hatchlands-park/christmas-at-h
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-26-the-robin-s-tale-christmas-story-through-ham-house-ham-11-30@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Robin’s Tale: Christmas story through Ham House
 DTSTART;TZID=Europe/London:20261226T113000
 DTEND;TZID=Europe/London:20270103T153000
@@ -497,7 +497,7 @@ URL:https://www.nationaltrust.org.uk/visit/london/ham-house-and-garden/christmas
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-26-the-christmasaurus-family-trail-and-christmas-house-east-clandon-10-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Christmasaurus: family trail and Christmas house
 DTSTART;TZID=Europe/London:20261226T100000
 DTEND;TZID=Europe/London:20270103T160000
@@ -507,7 +507,7 @@ URL:https://www.nationaltrust.org.uk/visit/surrey/hatchlands-park/christmas-at-h
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-22-christmas-market-at-the-heart-walton-on-thames-09-30@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Christmas Market at The Heart
 DTSTART;TZID=Europe/London:20261222T093000
 DTEND;TZID=Europe/London:20261222T150000
@@ -517,7 +517,7 @@ URL:https://walton-on-thames.org/whats-on/the-heart-christmas-market-2026-12-22/
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-15-pre-christmas-farmers-market-on-guildford-high-street-guildford-10-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Pre-Christmas farmers’ market on Guildford High Street
 DTSTART;TZID=Europe/London:20261215T100000
 DTEND;TZID=Europe/London:20261215T150000
@@ -527,7 +527,7 @@ URL:https://www.guildford.gov.uk/article/21561/Farmers-market
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-12-santa-at-the-museum-brentford-book@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa at the Museum
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
@@ -537,7 +537,7 @@ URL:https://waterandsteam.org.uk/whats-on-new
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-13-santa-at-the-museum-brentford-book@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa at the Museum
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
@@ -547,7 +547,7 @@ URL:https://waterandsteam.org.uk/whats-on-new
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-19-santa-at-the-museum-brentford-book@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa at the Museum
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
@@ -557,7 +557,7 @@ URL:https://waterandsteam.org.uk/whats-on-new
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-20-santa-at-the-museum-brentford-book@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa at the Museum
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -567,7 +567,7 @@ URL:https://waterandsteam.org.uk/whats-on-new
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-29-new-year-s-steam-up-and-model-railway-brentford-check@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:New Year’s Steam Up and model railway
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270101
@@ -576,28 +576,8 @@ DESCRIPTION:Holiday steam event and model railway. Check individual engine and t
 URL:https://waterandsteam.org.uk/whats-on-new
 END:VEVENT
 BEGIN:VEVENT
-UID:xmas-2026-12-07-carol-singing-at-the-trafalgar-square-christmas-tree-central-london-via-waterloo-16-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
-SUMMARY:Carol singing at the Trafalgar Square Christmas tree
-DTSTART;TZID=Europe/London:20261207T160000
-DTEND;TZID=Europe/London:20261207T170000
-LOCATION:Trafalgar Square\, Central London via Waterloo
-DESCRIPTION:One-hour outdoor sets. 16:00 Guildford\, Godalming and Farnham Rock Choir\; 17:00 UCL Chamber choir\; 20:00 CFT Voice of Hope.\nCost: Free\nTravel: Easy by train\nAge guidance: Useful for younger children / families\nSource: https://www.london.gov.uk/carol-singing
-URL:https://www.london.gov.uk/carol-singing
-END:VEVENT
-BEGIN:VEVENT
-UID:xmas-2026-12-08-carol-singing-at-the-trafalgar-square-christmas-tree-central-london-via-waterloo-16-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
-SUMMARY:Carol singing at the Trafalgar Square Christmas tree
-DTSTART;TZID=Europe/London:20261208T160000
-DTEND;TZID=Europe/London:20261208T170000
-LOCATION:Trafalgar Square\, Central London via Waterloo
-DESCRIPTION:One-hour outdoor sets. 16:00 Solefield Choir\; 17:00 Some Voices\; 18:00 Sing for Samaritans -West End choir\; 19:00 LCV Kin choir\; 20:00 Sing All Together Beckenham.\nCost: Free\nTravel: Easy by train\nAge guidance: Useful for younger children / families\nSource: https://www.london.gov.uk/carol-singing
-URL:https://www.london.gov.uk/carol-singing
-END:VEVENT
-BEGIN:VEVENT
 UID:xmas-2026-12-09-carol-singing-at-the-trafalgar-square-christmas-tree-central-london-via-waterloo-16-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Carol singing at the Trafalgar Square Christmas tree
 DTSTART;TZID=Europe/London:20261209T160000
 DTEND;TZID=Europe/London:20261209T170000
@@ -607,7 +587,7 @@ URL:https://www.london.gov.uk/carol-singing
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-10-carol-singing-at-the-trafalgar-square-christmas-tree-central-london-via-waterloo-16-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Carol singing at the Trafalgar Square Christmas tree
 DTSTART;TZID=Europe/London:20261210T160000
 DTEND;TZID=Europe/London:20261210T170000
@@ -617,7 +597,7 @@ URL:https://www.london.gov.uk/carol-singing
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-11-carol-singing-at-the-trafalgar-square-christmas-tree-central-london-via-waterloo-15-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Carol singing at the Trafalgar Square Christmas tree
 DTSTART;TZID=Europe/London:20261211T150000
 DTEND;TZID=Europe/London:20261211T160000
@@ -627,7 +607,7 @@ URL:https://www.london.gov.uk/carol-singing
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-12-carol-singing-at-the-trafalgar-square-christmas-tree-central-london-via-waterloo-14-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Carol singing at the Trafalgar Square Christmas tree
 DTSTART;TZID=Europe/London:20261212T140000
 DTEND;TZID=Europe/London:20261212T150000
@@ -637,7 +617,7 @@ URL:https://www.london.gov.uk/carol-singing
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-13-carol-singing-at-the-trafalgar-square-christmas-tree-central-london-via-waterloo-14-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Carol singing at the Trafalgar Square Christmas tree
 DTSTART;TZID=Europe/London:20261213T140000
 DTEND;TZID=Europe/London:20261213T150000
@@ -647,7 +627,7 @@ URL:https://www.london.gov.uk/carol-singing
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-14-carol-singing-at-the-trafalgar-square-christmas-tree-central-london-via-waterloo-15-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Carol singing at the Trafalgar Square Christmas tree
 DTSTART;TZID=Europe/London:20261214T150000
 DTEND;TZID=Europe/London:20261214T160000
@@ -657,7 +637,7 @@ URL:https://www.london.gov.uk/carol-singing
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-15-carol-singing-at-the-trafalgar-square-christmas-tree-central-london-via-waterloo-16-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Carol singing at the Trafalgar Square Christmas tree
 DTSTART;TZID=Europe/London:20261215T160000
 DTEND;TZID=Europe/London:20261215T170000
@@ -667,7 +647,7 @@ URL:https://www.london.gov.uk/carol-singing
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-16-carol-singing-at-the-trafalgar-square-christmas-tree-central-london-via-waterloo-15-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Carol singing at the Trafalgar Square Christmas tree
 DTSTART;TZID=Europe/London:20261216T150000
 DTEND;TZID=Europe/London:20261216T160000
@@ -677,7 +657,7 @@ URL:https://www.london.gov.uk/carol-singing
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-17-carol-singing-at-the-trafalgar-square-christmas-tree-central-london-via-waterloo-15-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Carol singing at the Trafalgar Square Christmas tree
 DTSTART;TZID=Europe/London:20261217T150000
 DTEND;TZID=Europe/London:20261217T160000
@@ -687,7 +667,7 @@ URL:https://www.london.gov.uk/carol-singing
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-18-carol-singing-at-the-trafalgar-square-christmas-tree-central-london-via-waterloo-17-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Carol singing at the Trafalgar Square Christmas tree
 DTSTART;TZID=Europe/London:20261218T170000
 DTEND;TZID=Europe/London:20261218T180000
@@ -697,7 +677,7 @@ URL:https://www.london.gov.uk/carol-singing
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-19-carol-singing-at-the-trafalgar-square-christmas-tree-central-london-via-waterloo-14-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Carol singing at the Trafalgar Square Christmas tree
 DTSTART;TZID=Europe/London:20261219T140000
 DTEND;TZID=Europe/London:20261219T150000
@@ -707,7 +687,7 @@ URL:https://www.london.gov.uk/carol-singing
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-20-carol-singing-at-the-trafalgar-square-christmas-tree-central-london-via-waterloo-14-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Carol singing at the Trafalgar Square Christmas tree
 DTSTART;TZID=Europe/London:20261220T140000
 DTEND;TZID=Europe/London:20261220T150000
@@ -717,7 +697,7 @@ URL:https://www.london.gov.uk/carol-singing
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-21-carol-singing-at-the-trafalgar-square-christmas-tree-central-london-via-waterloo-16-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Carol singing at the Trafalgar Square Christmas tree
 DTSTART;TZID=Europe/London:20261221T160000
 DTEND;TZID=Europe/London:20261221T170000
@@ -727,7 +707,7 @@ URL:https://www.london.gov.uk/carol-singing
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-22-carol-singing-at-the-trafalgar-square-christmas-tree-central-london-via-waterloo-16-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Carol singing at the Trafalgar Square Christmas tree
 DTSTART;TZID=Europe/London:20261222T160000
 DTEND;TZID=Europe/London:20261222T170000
@@ -737,7 +717,7 @@ URL:https://www.london.gov.uk/carol-singing
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-23-carol-singing-at-the-trafalgar-square-christmas-tree-central-london-via-waterloo-16-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Carol singing at the Trafalgar Square Christmas tree
 DTSTART;TZID=Europe/London:20261223T160000
 DTEND;TZID=Europe/London:20261223T170000
@@ -747,7 +727,7 @@ URL:https://www.london.gov.uk/carol-singing
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-24-carol-singing-at-the-trafalgar-square-christmas-tree-central-london-via-waterloo-19-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Carol singing at the Trafalgar Square Christmas tree
 DTSTART;TZID=Europe/London:20261224T190000
 DTEND;TZID=Europe/London:20261224T200000
@@ -757,7 +737,7 @@ URL:https://www.london.gov.uk/carol-singing
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-05-santa-s-best-ever-christmas-epsom-selec@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa’s Best Ever Christmas
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261225
@@ -767,7 +747,7 @@ URL:https://www.epsomplayhouse.co.uk/whats-on/month/2026-12?direct=true
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-11-snow-white-epsom-christmas-pantomime-epsom-selec@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Snow White: Epsom Christmas pantomime
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270104
@@ -777,7 +757,7 @@ URL:https://www.epsomplayhouse.co.uk/whats-on/month/2026-12?direct=true
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-12-12-0@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa Special train rides
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
@@ -787,7 +767,7 @@ URL:https://hamptonkemptonrailway.org.uk/special-events-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-12-13-1@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa Special train rides
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
@@ -797,7 +777,7 @@ URL:https://hamptonkemptonrailway.org.uk/special-events-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-12-19-2@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa Special train rides
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
@@ -807,7 +787,7 @@ URL:https://hamptonkemptonrailway.org.uk/special-events-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-12-20-3@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa Special train rides
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -817,7 +797,7 @@ URL:https://hamptonkemptonrailway.org.uk/special-events-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-12-24-5@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Christmas Eve family crib service with junior choir
 DTSTART;TZID=Europe/London:20261224T150000
 DTEND;TZID=Europe/London:20261224T160000
@@ -827,7 +807,7 @@ URL:https://allsaintskingston.co.uk/events/month/2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-12-24-6@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Christmas Eve family crib service
 DTSTART;TZID=Europe/London:20261224T163000
 DTEND;TZID=Europe/London:20261224T173000
@@ -837,7 +817,7 @@ URL:https://allsaintskingston.co.uk/events/month/2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-12-24-7@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Christmas Eve crib service
 DTSTART;TZID=Europe/London:20261224T160000
 DTEND;TZID=Europe/London:20261224T170000
@@ -847,7 +827,7 @@ URL:https://www.stmaryswimbledon.org/events/crib-service-1
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-11-21-8@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa’s Grotto at Wimbledon Quarter
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261225
@@ -857,7 +837,7 @@ URL:https://wimbledonquarter.com/event/visit-santas-grotto/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-11-25-9@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Winter Light: free riverside light artworks
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20270111
@@ -867,7 +847,7 @@ URL:https://www.southbankcentre.co.uk/whats-on/winter-light/
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-11-02-10@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Southbank Centre Winter Market
 DTSTART;TZID=Europe/London:20261102T110000
 DTEND;TZID=Europe/London:20261224T220000
@@ -877,7 +857,7 @@ URL:https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925038
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2026-12-26-11@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Southbank Centre Winter Market
 DTSTART;TZID=Europe/London:20261226T110000
 DTEND;TZID=Europe/London:20261230T220000
@@ -887,7 +867,7 @@ URL:https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925038
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-2027-01-02-12@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Southbank Centre Winter Market
 DTSTART;TZID=Europe/London:20270102T110000
 DTEND;TZID=Europe/London:20270102T220000
@@ -897,7 +877,7 @@ URL:https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925038
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261105c@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Once Upon a Play (under-5s)
 DTSTART;TZID=Europe/London:20261105T100000
 DTEND;TZID=Europe/London:20261210T113000
@@ -907,7 +887,7 @@ URL:https://allsaintskingston.co.uk/event/once-upon-a-play-childrens-session-7
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261112@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Kingston Christmas Market: stalls at All Saints and live music at the Pyramid Bar
 DTSTART;TZID=Europe/London:20261112T100000
 DTEND;TZID=Europe/London:20261112T110000
@@ -917,7 +897,7 @@ URL:https://www.kingstonchristmasmarket.co.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261212f@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Christmas Carols at the Windmill
 DTSTART;TZID=Europe/London:20261212T160000
 DTEND;TZID=Europe/London:20261212T180000
@@ -927,7 +907,7 @@ URL:https://www.wpcc.org.uk/things-to-do/things-to-do/events/profile/christmas-c
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261218@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:WordPlay: Ages 3-5
 DTSTART;TZID=Europe/London:20261218T113000
 DTEND;TZID=Europe/London:20261218T121500
@@ -937,7 +917,7 @@ URL:https://www.southbankcentre.co.uk/whats-on/wordplay-ages-3-5/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261220a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Doolally Tap at The Ivy House
 DTSTART;TZID=Europe/London:20261220T160000
 DTEND;TZID=Europe/London:20261220T170000
@@ -947,7 +927,7 @@ URL:https://doolallytap.net/go/events/6667879?feature_id=99258&occurrence_id=772
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261224@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Christmas Eve Dance with Five Go Jiving
 DTSTART;TZID=Europe/London:20261224T130000
 DTEND;TZID=Europe/London:20261224T160000
@@ -957,7 +937,7 @@ URL:https://swingdanceuk.com/socials/special-events/#SouthbankCentre
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270103@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TwickFolk Singaround
 DTSTART;TZID=Europe/London:20270103T194500
 DTEND;TZID=Europe/London:20270103T204500
@@ -967,7 +947,7 @@ URL:https://www.twickfolk.co.uk/events/singaround-informal-unplugged-song-circle
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270131@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TwickFolk Singaround
 DTSTART;TZID=Europe/London:20270131T194500
 DTEND;TZID=Europe/London:20270131T204500
@@ -977,7 +957,7 @@ URL:https://www.twickfolk.co.uk/events/singaround-informal-unplugged-song-circle
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270228@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TwickFolk Singaround
 DTSTART;TZID=Europe/London:20270228T194500
 DTEND;TZID=Europe/London:20270228T204500
@@ -987,7 +967,7 @@ URL:https://www.twickfolk.co.uk/events/singaround-informal-unplugged-song-circle
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270404@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TwickFolk Singaround
 DTSTART;TZID=Europe/London:20270404T194500
 DTEND;TZID=Europe/London:20270404T204500
@@ -997,7 +977,7 @@ URL:https://www.twickfolk.co.uk/events/singaround-informal-unplugged-song-circle
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270106@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TJ Johnson's Peak of the Week
 DTSTART;TZID=Europe/London:20270106T150000
 DTEND;TZID=Europe/London:20270106T170000
@@ -1007,7 +987,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-97/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270113@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TJ Johnson's Peak of the Week
 DTSTART;TZID=Europe/London:20270113T150000
 DTEND;TZID=Europe/London:20270113T170000
@@ -1017,7 +997,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-98/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270120@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TJ Johnson's Peak of the Week
 DTSTART;TZID=Europe/London:20270120T150000
 DTEND;TZID=Europe/London:20270120T170000
@@ -1027,7 +1007,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-99/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270127@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TJ Johnson's Peak of the Week
 DTSTART;TZID=Europe/London:20270127T150000
 DTEND;TZID=Europe/London:20270127T170000
@@ -1037,7 +1017,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-100/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270103a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Afternoon swing with the Prospective Collective
 DTSTART;TZID=Europe/London:20270103T150000
 DTEND;TZID=Europe/London:20270103T170000
@@ -1047,7 +1027,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-lond
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270124@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Benny Goodman Orchestra's famous 1938 Carnegie Hall Concert
 DTSTART;TZID=Europe/London:20270124T150000
 DTEND;TZID=Europe/London:20270124T160000
@@ -1057,7 +1037,7 @@ URL:https://cadoganhall.com/whats-on/the-benny-goodman-orchestras-famous-1938-ca
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261218b@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Jazz Fridays: Cafe Jazz Band
 DTSTART;TZID=Europe/London:20261218T103000
 DTEND;TZID=Europe/London:20261218T123000
@@ -1067,7 +1047,7 @@ URL:https://www.rosetheatre.org/whats-on/jazz-fridays-hdbz
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270110@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TwickFolk: Counter's Creek
 DTSTART;TZID=Europe/London:20270110T194500
 DTEND;TZID=Europe/London:20270110T204500
@@ -1077,7 +1057,7 @@ URL:https://www.twickfolk.co.uk/events/counters-creek/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270221@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TwickFolk: The Kimberleys
 DTSTART;TZID=Europe/London:20270221T194500
 DTEND;TZID=Europe/London:20270221T204500
@@ -1087,7 +1067,7 @@ URL:https://www.twickfolk.co.uk/events/the-kimberleys/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270418@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TwickFolk: George Sansome & Matt Quinn
 DTSTART;TZID=Europe/London:20270418T194500
 DTEND;TZID=Europe/London:20270418T204500
@@ -1097,7 +1077,7 @@ URL:https://www.twickfolk.co.uk/events/george-sansome-matt-quinn/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270425@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TwickFolk: Tarren
 DTSTART;TZID=Europe/London:20270425T194500
 DTEND;TZID=Europe/London:20270425T204500
@@ -1107,7 +1087,7 @@ URL:https://www.twickfolk.co.uk/events/tarren/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261213a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Maiastra: String Quartets with Bartosz Woroch
 DTSTART;TZID=Europe/London:20261213T160000
 DTEND;TZID=Europe/London:20261213T170000
@@ -1117,7 +1097,7 @@ URL:https://maiastra.org/maiastra-concerts/maiastra-december-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270307@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Kingston Music Service: public open rehearsal
 DTSTART;TZID=Europe/London:20270307T140000
 DTEND;TZID=Europe/London:20270307T150000
@@ -1127,7 +1107,7 @@ URL:https://www.kingstonheritage.org.uk/kingston-music-service-events
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270620@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Kingston Music Service: public open rehearsal
 DTSTART;TZID=Europe/London:20270620T140000
 DTEND;TZID=Europe/London:20270620T150000
@@ -1137,7 +1117,7 @@ URL:https://www.kingstonheritage.org.uk/kingston-music-service-events
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270925@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Surbiton Festival 2027
 DTSTART;TZID=Europe/London:20270925T100000
 DTEND;TZID=Europe/London:20270925T160000
@@ -1147,7 +1127,7 @@ URL:https://www.surbitonfestival.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261209a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TJ Johnson's Peak of the Week
 DTSTART;TZID=Europe/London:20261209T150000
 DTEND;TZID=Europe/London:20261209T170000
@@ -1157,7 +1137,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-94/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261128a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Save the Sleigh family trail
 DTSTART;TZID=Europe/London:20261128T100000
 DTEND;TZID=Europe/London:20270103T160000
@@ -1167,7 +1147,7 @@ URL:https://www.nationaltrust.org.uk/visit/london/morden-hall-park/events/563013
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261121e@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa's Magical Grotto at Long Ditton
 DTSTART;TZID=Europe/London:20261121T100000
 DTEND;TZID=Europe/London:20261224T160000
@@ -1177,7 +1157,7 @@ URL:https://www.squiresgardencentres.co.uk/terms-conditions/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261211a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Play: Make: Art (ages 2-5)
 DTSTART;TZID=Europe/London:20261211T103000
 DTEND;TZID=Europe/London:20261211T123000
@@ -1187,7 +1167,7 @@ URL:https://orleanshousegallery.org/events/play-make-art/2026-11-13/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261219e@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Bow & Bellows: klezmer and Balkan matinee
 DTSTART;TZID=Europe/London:20261219T143000
 DTEND;TZID=Europe/London:20261219T153000
@@ -1197,7 +1177,7 @@ URL:https://events.liveit.io/folk-and-roots/bow-bellows-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270608@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Folk at the cornerHOUSE: Honey & the Bear
 DTSTART;TZID=Europe/London:20270608T194500
 DTEND;TZID=Europe/London:20270608T204500
@@ -1207,7 +1187,7 @@ URL:https://surbitonpartnership.co.uk/event/honey-the-bear-play-live/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270720@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Folk at the cornerHOUSE: We Mavericks
 DTSTART;TZID=Europe/London:20270720T194500
 DTEND;TZID=Europe/London:20270720T204500
@@ -1217,7 +1197,7 @@ URL:https://surbitonpartnership.co.uk/event/we-mavericks-play-live-on-stage/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270810@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Folk at the cornerHOUSE: Sherburn Bartley Sanders
 DTSTART;TZID=Europe/London:20270810T194500
 DTEND;TZID=Europe/London:20270810T204500
@@ -1227,7 +1207,7 @@ URL:https://surbitonpartnership.co.uk/event/sherburn-bartley-sanders-play-live-o
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270914@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Folk at the cornerHOUSE: Bob Fox
 DTSTART;TZID=Europe/London:20270914T194500
 DTEND;TZID=Europe/London:20270914T204500
@@ -1237,7 +1217,7 @@ URL:https://surbitonpartnership.co.uk/event/bob-fox-plays-live-at-folk-at-the-co
 END:VEVENT
 BEGIN:VEVENT
 UID:e20271012@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Folk at the cornerHOUSE: Clive Gregson
 DTSTART;TZID=Europe/London:20271012T194500
 DTEND;TZID=Europe/London:20271012T204500
@@ -1247,7 +1227,7 @@ URL:https://surbitonpartnership.co.uk/event/clive-gregson-plays-live-in-surbiton
 END:VEVENT
 BEGIN:VEVENT
 UID:e20271109@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Folk at the cornerHOUSE: Katie Spencer
 DTSTART;TZID=Europe/London:20271109T194500
 DTEND;TZID=Europe/London:20271109T204500
@@ -1257,7 +1237,7 @@ URL:https://surbitonpartnership.co.uk/event/katie-spencer-plays-the-cornerhouse/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20271221@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Folk at the cornerHOUSE: Donnelly & South's Christmas Cracker
 DTSTART;TZID=Europe/London:20271221T194500
 DTEND;TZID=Europe/London:20271221T204500
@@ -1267,7 +1247,7 @@ URL:https://surbitonpartnership.co.uk/event/donnelly-souths-christmas-cracker-at
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270126@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Sheerluck Holmes and the Hound of the Darcyvilles
 DTSTART;TZID=Europe/London:20270126T193000
 DTEND;TZID=Europe/London:20270126T203000
@@ -1277,7 +1257,7 @@ URL:https://surbitonpartnership.co.uk/event/the-cornerhouse-panto-is-a-detective
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270207@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TwickFolk: Benji Kirkpatrick
 DTSTART;TZID=Europe/London:20270207T194500
 DTEND;TZID=Europe/London:20270207T204500
@@ -1287,7 +1267,7 @@ URL:https://www.twickfolk.co.uk/events/benji-kirkpatrick/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261219f@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Mother Goose: sensory family pantomime
 DTSTART;TZID=Europe/London:20261219T111500
 DTEND;TZID=Europe/London:20261219T121500
@@ -1297,7 +1277,7 @@ URL:https://h2hsensorytheatre.com/product/mother-goose-pantomime/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270131a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:La Deferlance: Quebec folk matinee
 DTSTART;TZID=Europe/London:20270131T150000
 DTEND;TZID=Europe/London:20270131T160000
@@ -1307,7 +1287,7 @@ URL:https://www.kingsplace.co.uk/whats-on/folk/la-deferlance/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261217a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Jazz with the Half-Diminished Band
 DTSTART;TZID=Europe/London:20261217T120000
 DTEND;TZID=Europe/London:20261217T140000
@@ -1317,7 +1297,7 @@ URL:https://www.rosetheatre.org/whats-on/jazz-with-the-half-diminished-band-rwj7
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261211c@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Teresa Jennings: lunchtime jazz
 DTSTART;TZID=Europe/London:20261211T120000
 DTEND;TZID=Europe/London:20261211T140000
@@ -1327,7 +1307,7 @@ URL:https://www.rosetheatre.org/whats-on/teresa-jennings-5zsn
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261213b@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:London Scandi Session with Chris Dyer
 DTSTART;TZID=Europe/London:20261213T140000
 DTEND;TZID=Europe/London:20261213T170000
@@ -1337,7 +1317,7 @@ URL:https://www.eventbrite.co.uk/e/free-event-london-scandi-session-led-by-chris
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261213c@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Women of Folk: matinee
 DTSTART;TZID=Europe/London:20261213T143000
 DTEND;TZID=Europe/London:20261213T153000
@@ -1347,7 +1327,7 @@ URL:https://wegottickets.com/event/693379/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261128h@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Dear Santa
 DTSTART;TZID=Europe/London:20261128T110000
 DTEND;TZID=Europe/London:20261128T120000
@@ -1357,7 +1337,7 @@ URL:https://bac.org.uk/whats-on/dear-santa/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261201@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa's Grotto at the Bentall Centre
 DTSTART;TZID=Europe/London:20261201T110000
 DTEND;TZID=Europe/London:20261223T130000
@@ -1367,7 +1347,7 @@ URL:https://www.eventbrite.com/e/santas-grotto-at-the-bentall-centre-tickets-200
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270123@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Maiastra: String Quartets with Alex Reddington
 DTSTART;TZID=Europe/London:20270123T193000
 DTEND;TZID=Europe/London:20270123T203000
@@ -1377,7 +1357,7 @@ URL:https://maiastra.org/maiastra-concerts/maiastra-january-2026---string-quarte
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270227@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Maiastra: Piano Quintets with David Waterman
 DTSTART;TZID=Europe/London:20270227T193000
 DTEND;TZID=Europe/London:20270227T203000
@@ -1387,7 +1367,7 @@ URL:https://maiastra.org/maiastra-concerts/maiastra-february-2027---piano-quinte
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270409@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Maiastra: String Quartets with Arisa Fujita
 DTSTART;TZID=Europe/London:20270409T193000
 DTEND;TZID=Europe/London:20270409T203000
@@ -1397,7 +1377,7 @@ URL:https://maiastra.org/maiastra-concerts/maiastra-april-2027---with-arisa-fuji
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270129@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:WordPlay: Ages 3-5
 DTSTART;TZID=Europe/London:20270129T113000
 DTEND;TZID=Europe/London:20270129T121500
@@ -1407,7 +1387,7 @@ URL:https://www.southbankcentre.co.uk/whats-on/wordplay-ages-3-5/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270212@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:WordPlay: Ages 3-5
 DTSTART;TZID=Europe/London:20270212T113000
 DTEND;TZID=Europe/London:20270212T121500
@@ -1417,7 +1397,7 @@ URL:https://www.southbankcentre.co.uk/whats-on/wordplay-ages-3-5/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270226@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:WordPlay: Ages 3-5
 DTSTART;TZID=Europe/London:20270226T113000
 DTEND;TZID=Europe/London:20270226T121500
@@ -1427,7 +1407,7 @@ URL:https://www.southbankcentre.co.uk/whats-on/wordplay-ages-3-5/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270312@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:WordPlay: Ages 3-5
 DTSTART;TZID=Europe/London:20270312T113000
 DTEND;TZID=Europe/London:20270312T121500
@@ -1437,7 +1417,7 @@ URL:https://www.southbankcentre.co.uk/whats-on/wordplay-ages-3-5/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270326@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:WordPlay: Ages 3-5
 DTSTART;TZID=Europe/London:20270326T113000
 DTEND;TZID=Europe/London:20270326T121500
@@ -1447,7 +1427,7 @@ URL:https://www.southbankcentre.co.uk/whats-on/wordplay-ages-3-5/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261212h@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa's Grotto at Deen City Farm
 DTSTART;TZID=Europe/London:20261212T100000
 DTEND;TZID=Europe/London:20261213T160000
@@ -1457,7 +1437,7 @@ URL:https://www.deencityfarm.co.uk/christmas-at-the-farm/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261221@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Clay Decoration Painting (ages 2+)
 DTSTART;TZID=Europe/London:20261221T103000
 DTEND;TZID=Europe/London:20261221T113000
@@ -1467,7 +1447,7 @@ URL:https://www.deencityfarm.co.uk/christmas-at-the-farm/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261222a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Wooden Decoration Painting (ages 2+)
 DTSTART;TZID=Europe/London:20261222T103000
 DTEND;TZID=Europe/London:20261222T113000
@@ -1477,7 +1457,7 @@ URL:https://www.deencityfarm.co.uk/christmas-at-the-farm/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261212i@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Pop Up Portraits: free family activity
 DTSTART;TZID=Europe/London:20261212T120000
 DTEND;TZID=Europe/London:20261212T160000
@@ -1487,7 +1467,7 @@ URL:https://www.dorichhousemuseum.org.uk/whats-on/winter-weekends-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270130a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:A Medieval Chorus: Green Dragon Guild
 DTSTART;TZID=Europe/London:20270130T183000
 DTEND;TZID=Europe/London:20270130T193000
@@ -1497,7 +1477,7 @@ URL:https://tickets.strawberryhillhouse.org.uk/event-tickets/84189?branches.bran
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270716@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Maiastra: String Quartets with Akiko Ono
 DTSTART;TZID=Europe/London:20270716T193000
 DTEND;TZID=Europe/London:20270716T203000
@@ -1507,7 +1487,7 @@ URL:https://maiastra.org/maiastra-concerts/maiastra-july-2027---with-akiko-ono
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270911@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Maiastra: String Quartets with Florence Cooke
 DTSTART;TZID=Europe/London:20270911T193000
 DTEND;TZID=Europe/London:20270911T203000
@@ -1516,28 +1496,8 @@ DESCRIPTION:Evening string-quartet concert. Programme and remaining musicians to
 URL:https://maiastra.org/maiastra-concerts/maiastra-september-2027---string-quartets-with-florence-cooke
 END:VEVENT
 BEGIN:VEVENT
-UID:e20261207a@surbiton-local-events
-DTSTAMP:20261207T064840Z
-SUMMARY:Jazz Jam Night at The Elm Tree
-DTSTART;TZID=Europe/London:20261207T193000
-DTEND;TZID=Europe/London:20261207T230000
-LOCATION:The Elm Tree\, Victoria Road\, Surbiton
-DESCRIPTION:Alex Hall and Michael Richardson host a jazz jam. Bring an instrument or drop in to listen.\nCost: Free\nTravel: Walkable / very local\nConfidence: High\nSource: https://surbitonpartnership.co.uk/event/jazz-jam-night-at-the-elm-tree-pub-2/
-URL:https://surbitonpartnership.co.uk/event/jazz-jam-night-at-the-elm-tree-pub-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:e20261208a@surbiton-local-events
-DTSTAMP:20261207T064840Z
-SUMMARY:Winter Palace: relaxed visit
-DTSTART;TZID=Europe/London:20261208T120000
-DTEND;TZID=Europe/London:20261208T153000
-LOCATION:Hampton Court Palace\, Hampton Court
-DESCRIPTION:Reduced-capacity immersive visit for neurodivergent\, learning-disabled or disabled visitors and their companions. Advance booking required.\nCost: £1 per person\nTravel: Easy local trip\nAge guidance: All ages\nConfidence: High\nSource: https://www.hrp.org.uk/hampton-court-palace/whats-on/winter-palace-relaxed-event-all-ages/
-URL:https://www.hrp.org.uk/hampton-court-palace/whats-on/winter-palace-relaxed-event-all-ages/
-END:VEVENT
-BEGIN:VEVENT
 UID:e20261212j@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Côr Y Boro: Music & Wassailing
 DTSTART;TZID=Europe/London:20261212T140000
 DTEND;TZID=Europe/London:20261212T160000
@@ -1547,7 +1507,7 @@ URL:https://www.goldenhinde.co.uk/music-wassailing
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261212k@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:New Malden Christmas Tree Festival
 DTSTART;TZID=Europe/London:20261212T100000
 DTEND;TZID=Europe/London:20261212T110000
@@ -1557,7 +1517,7 @@ URL:https://www.newmaldenmethodistchurch.com/christmas-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261216b@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Music on the Green: Come & Sing Carols
 DTSTART;TZID=Europe/London:20261216T131500
 DTEND;TZID=Europe/London:20261216T141500
@@ -1567,7 +1527,7 @@ URL:https://esherparish.org.uk/?q=node%2F2588
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270120a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Music on the Green: Fontina Winds
 DTSTART;TZID=Europe/London:20270120T131500
 DTEND;TZID=Europe/London:20270120T141500
@@ -1577,7 +1537,7 @@ URL:https://esherparish.org.uk/sites/default/files/MOTG%20Elmbridge%20U3A%20Jazz
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270217@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Music on the Green: David Way & Julie Aherne
 DTSTART;TZID=Europe/London:20270217T131500
 DTEND;TZID=Europe/London:20270217T141500
@@ -1587,7 +1547,7 @@ URL:https://esherparish.org.uk/sites/default/files/MOTG%20Elmbridge%20U3A%20Jazz
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270317@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Music on the Green: Amberg Trio
 DTSTART;TZID=Europe/London:20270317T131500
 DTEND;TZID=Europe/London:20270317T141500
@@ -1597,7 +1557,7 @@ URL:https://esherparish.org.uk/sites/default/files/MOTG%20Elmbridge%20U3A%20Jazz
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261221a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Ewan Bleach’s Fleeting Paradise Orchestra: Christmas Special
 DTSTART;TZID=Europe/London:20261221T123000
 DTEND;TZID=Europe/London:20261221T133000
@@ -1607,7 +1567,7 @@ URL:https://www.thejazzguide.co.uk/gigs-and-events/gigs-concerts/listing/ewan-bl
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270103b@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Ewan Bleach and The Fleeting Paradise Orchestra: lunch gig
 DTSTART;TZID=Europe/London:20270103T123000
 DTEND;TZID=Europe/London:20270103T133000
@@ -1617,7 +1577,7 @@ URL:https://wegottickets.com/f/32465
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270117@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Ewan Bleach and The Fleeting Paradise Orchestra: lunch gig
 DTSTART;TZID=Europe/London:20270117T123000
 DTEND;TZID=Europe/London:20270117T133000
@@ -1627,7 +1587,7 @@ URL:https://wegottickets.com/f/32469
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270207a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Ewan Bleach and The Fleeting Paradise Orchestra: lunch gig
 DTSTART;TZID=Europe/London:20270207T123000
 DTEND;TZID=Europe/London:20270207T133000
@@ -1637,7 +1597,7 @@ URL:https://wegottickets.com/f/32473
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270221a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Ewan Bleach and The Fleeting Paradise Orchestra: lunch gig
 DTSTART;TZID=Europe/London:20270221T123000
 DTEND;TZID=Europe/London:20270221T133000
@@ -1647,7 +1607,7 @@ URL:https://wegottickets.com/f/32476
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270523@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TwickFolk: Eric Brace & Thomm Jutz
 DTSTART;TZID=Europe/London:20270523T200000
 DTEND;TZID=Europe/London:20270523T210000
@@ -1657,7 +1617,7 @@ URL:https://www.twickfolk.co.uk/events/eric-brace-thomm-jutz/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270530@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TwickFolk Singaround
 DTSTART;TZID=Europe/London:20270530T194500
 DTEND;TZID=Europe/London:20270530T204500
@@ -1667,7 +1627,7 @@ URL:https://www.twickfolk.co.uk/events/singaround-informal-unplugged-song-circle
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261219g@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa's Grotto at Deen City Farm
 DTSTART;TZID=Europe/London:20261219T100000
 DTEND;TZID=Europe/London:20261224T160000
@@ -1676,18 +1636,8 @@ DESCRIPTION:Meet Santa in the farm workshop. Each child ticket includes a gift a
 URL:https://www.deencityfarm.co.uk/christmas-at-the-farm/
 END:VEVENT
 BEGIN:VEVENT
-UID:e20261208c@surbiton-local-events
-DTSTAMP:20261207T064840Z
-SUMMARY:Carols at The Albany
-DTSTART;TZID=Europe/London:20261208T190000
-DTEND;TZID=Europe/London:20261208T200000
-LOCATION:The Albany\, Queens Road\, Thames Ditton
-DESCRIPTION:King’s Church hosts an evening of singalong carols at the pub.\nCost: Admission price not listed\nTravel: Easy local trip\nAge guidance: Adult evening outing\nConfidence: High\nSource: https://www.kingschurch.com/christmasatkings
-URL:https://www.kingschurch.com/christmasatkings
-END:VEVENT
-BEGIN:VEVENT
 UID:e20261209b@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Beer and Carols
 DTSTART;TZID=Europe/London:20261209T193000
 DTEND;TZID=Europe/London:20261209T203000
@@ -1697,7 +1647,7 @@ URL:https://hamptonwick.org.uk/events/single-listing-events.php?s=2026-12-09-bee
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261213d@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Christingle craft afternoon
 DTSTART;TZID=Europe/London:20261213T143000
 DTEND;TZID=Europe/London:20261213T163000
@@ -1707,7 +1657,7 @@ URL:https://www.eventbrite.co.uk/e/christingle-craftfternoon-2026-tickets-200458
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261217b@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Surbiton Swing Christmas lindy hop social
 DTSTART;TZID=Europe/London:20261217T193000
 DTEND;TZID=Europe/London:20261217T210000
@@ -1717,7 +1667,7 @@ URL:https://surbitonpartnership.co.uk/event/lindy-hop-christmas-social-night/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261220d@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Carols and Christingle making in Molesey
 DTSTART;TZID=Europe/London:20261220T093000
 DTEND;TZID=Europe/London:20261220T111500
@@ -1727,7 +1677,7 @@ URL:https://kck.churchcenter.com/registrations/events/4003335
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270124a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TwickFolk 44th birthday concert
 DTSTART;TZID=Europe/London:20270124T194500
 DTEND;TZID=Europe/London:20270124T204500
@@ -1737,7 +1687,7 @@ URL:https://www.twickfolk.co.uk/events/twickfolk-birthday-concert-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261209c@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Shanty Singers of Colliers Wood
 DTSTART;TZID=Europe/London:20261209T190000
 DTEND;TZID=Europe/London:20261209T223000
@@ -1747,7 +1697,7 @@ URL:https://www.goldenhinde.co.uk/whats-on/10-music/665-shanty-singers-of-collie
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270123a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Family Burns Night Ceilidh with The Sassenachs
 DTSTART;TZID=Europe/London:20270123T153000
 DTEND;TZID=Europe/London:20270123T171500
@@ -1757,7 +1707,7 @@ URL:https://bigpennysocial.co.uk/whats-on/family-burns-night-ceilidh
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270124b@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Family Burns Night Ceilidh with The Sassenachs
 DTSTART;TZID=Europe/London:20270124T130000
 DTEND;TZID=Europe/London:20270124T150000
@@ -1767,7 +1717,7 @@ URL:https://bigpennysocial.co.uk/whats-on/family-burns-night-ceilidh
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270124c@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Family Burns Night Ceilidh with The Sassenachs
 DTSTART;TZID=Europe/London:20270124T153000
 DTEND;TZID=Europe/London:20270124T171500
@@ -1777,7 +1727,7 @@ URL:https://bigpennysocial.co.uk/whats-on/family-burns-night-ceilidh
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270130b@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Burns Family Ceilidh with the Ceilidh Liberation Front
 DTSTART;TZID=Europe/London:20270130T150000
 DTEND;TZID=Europe/London:20270130T170000
@@ -1787,7 +1737,7 @@ URL:https://thenestcollective.co.uk/events/burns-family-ceilidh
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270305@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Ewan Bleach at Green Note
 DTSTART;TZID=Europe/London:20270305T200000
 DTEND;TZID=Europe/London:20270305T210000
@@ -1797,7 +1747,7 @@ URL:https://wegottickets.com/f/32821
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270401@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Ewan Bleach Quartet at Crazy Coqs
 DTSTART;TZID=Europe/London:20270401T183000
 DTEND;TZID=Europe/London:20270401T193000
@@ -1807,7 +1757,7 @@ URL:https://www.ewanbleach.com/events/2027/4/1/ewan-bleach-quartet-crazy-coqs
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270117a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:OAE TOTS: A Musical Adventure with Don Quixote
 DTSTART;TZID=Europe/London:20270117T103000
 DTEND;TZID=Europe/London:20270117T113000
@@ -1817,7 +1767,7 @@ URL:https://www.southbankcentre.co.uk/whats-on/oae-tots-a-musical-adventure-with
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270123b@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:OAE TOTS: The Big Enigma
 DTSTART;TZID=Europe/London:20270123T101500
 DTEND;TZID=Europe/London:20270123T111500
@@ -1827,7 +1777,7 @@ URL:https://www.southbankcentre.co.uk/whats-on/oae-ots-at-lpo-funharmonics-the-b
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261126f@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Meet Santa and his elves at London Transport Museum
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261224
@@ -1837,7 +1787,7 @@ URL:https://bookings.ltmuseum.co.uk/events/903e387b-bcee-2cd3-e9a8-c1c95ebbaca6
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270309a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Shiny
 DTSTART;TZID=Europe/London:20270309T100000
 DTEND;TZID=Europe/London:20270309T110000
@@ -1847,7 +1797,7 @@ URL:https://polkatheatre.com/event/shiny/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270331@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Big Red Bath
 DTSTART;TZID=Europe/London:20270331T103000
 DTEND;TZID=Europe/London:20270331T113000
@@ -1857,7 +1807,7 @@ URL:https://polkatheatre.com/event/big-red-bath/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270501@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Peek-a-Bloom
 DTSTART;TZID=Europe/London:20270501T100000
 DTEND;TZID=Europe/London:20270501T110000
@@ -1867,7 +1817,7 @@ URL:https://polkatheatre.com/event/peek-a-bloom/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270602@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Peek-a-Bloom
 DTSTART;TZID=Europe/London:20270602T103000
 DTEND;TZID=Europe/London:20270602T113000
@@ -1877,7 +1827,7 @@ URL:https://polkatheatre.com/event/peek-a-bloom/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270515@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Owl and the Pussycat
 DTSTART;TZID=Europe/London:20270515T110000
 DTEND;TZID=Europe/London:20270515T120000
@@ -1887,7 +1837,7 @@ URL:https://polkatheatre.com/event/the-owl-and-the-pussycat/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270619@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Dumpty
 DTSTART;TZID=Europe/London:20270619T103000
 DTEND;TZID=Europe/London:20270619T113000
@@ -1897,7 +1847,7 @@ URL:https://polkatheatre.com/event/dumpty/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270626a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Runaway Pea
 DTSTART;TZID=Europe/London:20270626T103000
 DTEND;TZID=Europe/London:20270626T113000
@@ -1907,7 +1857,7 @@ URL:https://polkatheatre.com/event/the-runaway-pea/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20271120@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Snowy Day
 DTSTART;TZID=Europe/London:20271120T103000
 DTEND;TZID=Europe/London:20271120T113000
@@ -1917,7 +1867,7 @@ URL:https://polkatheatre.com/event/the-snowy-day-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261203f@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa’s Reindeer Trail through Surbiton shops
 DTSTART;TZID=Europe/London:20261203T000000
 DTEND;TZID=Europe/London:20261203T010000
@@ -1927,7 +1877,7 @@ URL:https://surbitonpartnership.co.uk/christmas-reindeer-trail/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261213e@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Noa Alvarez Jazz Band at Kingston Christmas Market
 DTSTART;TZID=Europe/London:20261213T170000
 DTEND;TZID=Europe/London:20261213T190000
@@ -1937,7 +1887,7 @@ URL:https://www.kingstonchristmasmarket.co.uk/stage-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261219h@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:KT6 Vocal Group at Kingston Christmas Market
 DTSTART;TZID=Europe/London:20261219T120000
 DTEND;TZID=Europe/London:20261219T130000
@@ -1947,7 +1897,7 @@ URL:https://www.kingstonchristmasmarket.co.uk/stage-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261219i@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Oompah Brass at Kingston Christmas Market
 DTSTART;TZID=Europe/London:20261219T190000
 DTEND;TZID=Europe/London:20261219T210000
@@ -1957,7 +1907,7 @@ URL:https://www.kingstonchristmasmarket.co.uk/stage-schedule/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261219j@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Cut A Shine and Mini Folk family barn dance
 DTSTART;TZID=Europe/London:20261219T130000
 DTEND;TZID=Europe/London:20261219T160000
@@ -1967,7 +1917,7 @@ URL:https://www.cutashine.co.uk/events/festive-family-barn-dance
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270130c@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Orchard wassail with Quaggy Morris
 DTSTART;TZID=Europe/London:20270130T133000
 DTEND;TZID=Europe/London:20270130T143000
@@ -1977,7 +1927,7 @@ URL:https://www.quaggymorris.co.uk/events.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261213g@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Shepherds Arise! Sussex carols and mummers’ play
 DTSTART;TZID=Europe/London:20261213T143000
 DTEND;TZID=Europe/London:20261213T163000
@@ -1987,7 +1937,7 @@ URL:https://arundelmuseum.org/events/shepherds-arise/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261219k@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Scottish Christmas dance with Ian Robertson and His Band
 DTSTART;TZID=Europe/London:20261219T190000
 DTEND;TZID=Europe/London:20261219T223000
@@ -1997,7 +1947,7 @@ URL:https://www.rscdslondon.org.uk/christmas-dance
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270203@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TJ Johnson’s Peak of the Week
 DTSTART;TZID=Europe/London:20270203T150000
 DTEND;TZID=Europe/London:20270203T170000
@@ -2007,7 +1957,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-96/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270210@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TJ Johnson’s Peak of the Week
 DTSTART;TZID=Europe/London:20270210T150000
 DTEND;TZID=Europe/London:20270210T170000
@@ -2017,7 +1967,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-102/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270217a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TJ Johnson’s Peak of the Week
 DTSTART;TZID=Europe/London:20270217T150000
 DTEND;TZID=Europe/London:20270217T170000
@@ -2027,7 +1977,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-103/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270224@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TJ Johnson’s Peak of the Week
 DTSTART;TZID=Europe/London:20270224T150000
 DTEND;TZID=Europe/London:20270224T170000
@@ -2037,7 +1987,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-104/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20260509@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Henry Moore: Monumental Nature
 DTSTART;TZID=Europe/London:20260509T000000
 DTEND;TZID=Europe/London:20260509T010000
@@ -2047,7 +1997,7 @@ URL:https://www.kew.org/kew-gardens/whats-on/henry-moore
 END:VEVENT
 BEGIN:VEVENT
 UID:e20260919a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:A Socially Useful Production: The Participation Waltz
 DTSTART;TZID=Europe/London:20260919T110000
 DTEND;TZID=Europe/London:20261219T170000
@@ -2057,7 +2007,7 @@ URL:https://www.stanleypickergallery.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261113b@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Christmas at Kew
 DTSTART;TZID=Europe/London:20261113T162000
 DTEND;TZID=Europe/London:20270103T220000
@@ -2067,7 +2017,7 @@ URL:https://www.kew.org/kew-gardens/whats-on/christmas
 END:VEVENT
 BEGIN:VEVENT
 UID:e754@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Hampton Court Palace Ice Rink
 DTSTART;TZID=Europe/London:20261120T100000
 DTEND;TZID=Europe/London:20261120T110000
@@ -2077,7 +2027,7 @@ URL:https://www.hrp.org.uk/hampton-court-palace/whats-on/hampton-court-palace-ic
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261120b@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Glow at RHS Garden Wisley
 DTSTART;TZID=Europe/London:20261120T160000
 DTEND;TZID=Europe/London:20270103T193000
@@ -2087,7 +2037,7 @@ URL:https://gardentickets.rhs.org.uk/rhswi/sessions.aspx?tid=42
 END:VEVENT
 BEGIN:VEVENT
 UID:e676@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Wind in the Willows
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20270104
@@ -2097,7 +2047,7 @@ URL:https://www.rosetheatre.org/whats-on/the-wind-in-the-willows-fpwq
 END:VEVENT
 BEGIN:VEVENT
 UID:e796@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Antarctica
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270118
@@ -2107,7 +2057,7 @@ URL:https://polkatheatre.com/event/antarctica/
 END:VEVENT
 BEGIN:VEVENT
 UID:e755@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Winter Palace
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20270104
@@ -2117,7 +2067,7 @@ URL:https://www.hrp.org.uk/hampton-court-palace/whats-on/winter-palace/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261205c@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Jack and the Beanstalk - Richmond pantomime
 DTSTART;TZID=Europe/London:20261205T000000
 DTEND;TZID=Europe/London:20261205T010000
@@ -2127,7 +2077,7 @@ URL:https://www.atgtickets.com/shows/jack-and-the-beanstalk-pantomime/richmond-t
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261205b@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Visit Father Christmas (ages 0-8)
 DTSTART;TZID=Europe/London:20261205T110000
 DTEND;TZID=Europe/London:20261222T123000
@@ -2137,7 +2087,7 @@ URL:https://www.nationaltrust.org.uk/visit/london/morden-hall-park/events/bb24c2
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261207b@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Cinderella (pantomime)
 DTSTART;TZID=Europe/London:20261207T150000
 DTEND;TZID=Europe/London:20261207T160000
@@ -2146,88 +2096,8 @@ DESCRIPTION:Professional pantomime with Ashby Pantomimes\; age guidance 3+\, 2h2
 URL:https://www.exchangetwickenham.co.uk/show/cinderella/
 END:VEVENT
 BEGIN:VEVENT
-UID:e20261207boheme@surbiton-local-events
-DTSTAMP:20261207T064840Z
-SUMMARY:Honey Bunny Boulton at Café Bohème
-DTSTART;TZID=Europe/London:20261207T160000
-DTEND;TZID=Europe/London:20261207T183000
-LOCATION:Café Bohème\, Soho\, London
-DESCRIPTION:The venue bills this as a set of early jazz.\nCost: Check venue\nTravel: Easy by train\nAge guidance: Under-18s admitted before 21:30\nConfidence: High\nSource: https://www.cafeboheme.co.uk/live-music
-URL:https://www.cafeboheme.co.uk/live-music
-END:VEVENT
-BEGIN:VEVENT
-UID:e20261207sleigh@surbiton-local-events
-DTSTAMP:20261207T064840Z
-SUMMARY:Santa’s musical sleigh in Ham South
-DTSTART;TZID=Europe/London:20261207T174500
-DTEND;TZID=Europe/London:20261207T200000
-LOCATION:Beaufort Road and Broughton Avenue\, Ham South
-DESCRIPTION:The Rotary sleigh route includes Beaufort Road and Broughton Avenue. Street arrival times vary. Follow the Santa Live tracker on the night.\nCost: Free\, optional charity donations\nTravel: Easy local trip\nAge guidance: Useful for younger children / families\nConfidence: High\nSource: https://www.greycourt.richmond.sch.uk/attachments/download.asp?file=1748&type=pdf#page=63
-URL:https://www.greycourt.richmond.sch.uk/attachments/download.asp?file=1748&type=pdf#page=63
-END:VEVENT
-BEGIN:VEVENT
-UID:e20261207@surbiton-local-events
-DTSTAMP:20261207T064840Z
-SUMMARY:Live at Christmas (Fern Brady\, Fin Taylor\, Tom Rosenthal\, host John Robins)
-DTSTART;TZID=Europe/London:20261207T193000
-DTEND;TZID=Europe/London:20261207T203000
-LOCATION:Rose Theatre\, Kingston
-DESCRIPTION:Festive all-star stand-up bill hosted by John Robins.\nCost: Check listing\nTravel: Walkable / very local\nConfidence: High\nSource: https://www.rosetheatre.org/whats-on/live-at-christmas-fvmq
-URL:https://www.rosetheatre.org/whats-on/live-at-christmas-fvmq
-END:VEVENT
-BEGIN:VEVENT
-UID:e20261208@surbiton-local-events
-DTSTAMP:20261207T064840Z
-SUMMARY:Bach to Baby: Christmastide
-DTSTART;TZID=Europe/London:20261208T110000
-DTEND;TZID=Europe/London:20261208T114500
-LOCATION:St Mark's Church\, Surbiton
-DESCRIPTION:Harriet Adie (harp) performs a festive programme. Relaxed concert for babies\, toddlers and grown-ups\; doors 10:30.\nCost: GBP18 online / GBP20 door (adult includes up to 2 children)\nTravel: Walkable / very local\nAge guidance: Useful for younger children / families\nConfidence: High\nSource: https://www.bachtobaby.com/surbiton-music-concerts-for-baby-and-family
-URL:https://www.bachtobaby.com/surbiton-music-concerts-for-baby-and-family
-END:VEVENT
-BEGIN:VEVENT
-UID:e20261208boheme@surbiton-local-events
-DTSTAMP:20261207T064840Z
-SUMMARY:Dom Glynn at Café Bohème
-DTSTART;TZID=Europe/London:20261208T160000
-DTEND;TZID=Europe/London:20261208T183000
-LOCATION:Café Bohème\, Soho\, London
-DESCRIPTION:Solo billing for the country singer\, with two-step and rockabilly on the programme.\nCost: Check venue\nTravel: Easy by train\nAge guidance: Under-18s admitted before 21:30\nConfidence: High\nSource: https://www.cafeboheme.co.uk/live-music
-URL:https://www.cafeboheme.co.uk/live-music
-END:VEVENT
-BEGIN:VEVENT
-UID:e20261208sleigh@surbiton-local-events
-DTSTAMP:20261207T064840Z
-SUMMARY:Santa’s musical sleigh in Ham Central
-DTSTART;TZID=Europe/London:20261208T174500
-DTEND;TZID=Europe/London:20261208T200000
-LOCATION:Back Lane and Sheridan Road\, Ham Central
-DESCRIPTION:The Rotary sleigh route includes Back Lane and Sheridan Road. Street arrival times vary. Follow the Santa Live tracker on the night.\nCost: Free\, optional charity donations\nTravel: Easy local trip\nAge guidance: Useful for younger children / families\nConfidence: High\nSource: https://www.greycourt.richmond.sch.uk/attachments/download.asp?file=1748&type=pdf#page=63
-URL:https://www.greycourt.richmond.sch.uk/attachments/download.asp?file=1748&type=pdf#page=63
-END:VEVENT
-BEGIN:VEVENT
-UID:e20261208b@surbiton-local-events
-DTSTAMP:20261207T064840Z
-SUMMARY:Life Drawing at the Pub
-DTSTART;TZID=Europe/London:20261208T193000
-DTEND;TZID=Europe/London:20261208T213000
-LOCATION:The Lamb\, 73 Brighton Road\, Surbiton\, Surbiton
-DESCRIPTION:Monthly Tuesday life-drawing evening at The Lamb\; materials provided\, all abilities.\nCost: £10\nTravel: Walkable / very local\nConfidence: High\nSource: https://surbitonpartnership.co.uk/event/have-a-go-at-life-drawing/
-URL:https://surbitonpartnership.co.uk/event/have-a-go-at-life-drawing/
-END:VEVENT
-BEGIN:VEVENT
-UID:e653@surbiton-local-events
-DTSTAMP:20261207T064840Z
-SUMMARY:Jez Lowe and The Bad Pennies
-DTSTART;TZID=Europe/London:20261208T194500
-DTEND;TZID=Europe/London:20261208T223000
-LOCATION:the cornerHOUSE\, Surbiton
-DESCRIPTION:Songs and music of Northern England with Jez Lowe and The Bad Pennies.\nCost: £20\nTravel: Walkable / very local\nConfidence: High / local listing\nSource: https://www.thecornerhouse.org/event-details/folk-thecornerhouse-jez-lowe-the-bad-pennies
-URL:https://www.thecornerhouse.org/event-details/folk-thecornerhouse-jez-lowe-the-bad-pennies
-END:VEVENT
-BEGIN:VEVENT
 UID:e20261209sleigh@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa’s musical sleigh in Ham North
 DTSTART;TZID=Europe/London:20261209T174500
 DTEND;TZID=Europe/London:20261209T200000
@@ -2237,7 +2107,7 @@ URL:https://www.greycourt.richmond.sch.uk/attachments/download.asp?file=1748&typ
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261209@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Salt House
 DTSTART;TZID=Europe/London:20261209T193000
 DTEND;TZID=Europe/London:20261209T203000
@@ -2247,7 +2117,7 @@ URL:https://www.efdss.org/whats-on/26-gigs/16016-salt-house-dec-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261209npl@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Candlelight carols with the NPL Choir and Middlesex Yeomanry Concert Band
 DTSTART;TZID=Europe/London:20261209T193000
 DTEND;TZID=Europe/London:20261209T213000
@@ -2256,8 +2126,18 @@ DESCRIPTION:The National Physical Laboratory choir leads carol singing with a co
 URL:https://mycb.website/
 END:VEVENT
 BEGIN:VEVENT
+UID:e20261209bruntnell@surbiton-local-events
+DTSTAMP:20261209T072636Z
+SUMMARY:Peter Bruntnell at The Lamb
+DTSTART;TZID=Europe/London:20261209T193000
+DTEND;TZID=Europe/London:20261209T203000
+LOCATION:The Lamb\, 73 Brighton Road\, Surbiton
+DESCRIPTION:Evening Americana gig. The Lamb’s current Facebook card gives 19:30. Check with the pub before travelling because the longer blurb mentions an older Sutton show.\nCost: Check venue\nTravel: Walkable / very local\nConfidence: Social\nSource: https://www.facebook.com/events/1191815013410690/
+URL:https://www.facebook.com/events/1191815013410690/
+END:VEVENT
+BEGIN:VEVENT
 UID:e654@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Pilgrimages - a guide
 DTSTART;TZID=Europe/London:20261209T200000
 DTEND;TZID=Europe/London:20261209T210000
@@ -2267,7 +2147,7 @@ URL:https://surbitonpartnership.co.uk/whats-on/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261210boheme@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Errol Linton duo at Café Bohème
 DTSTART;TZID=Europe/London:20261210T150000
 DTEND;TZID=Europe/London:20261210T173000
@@ -2277,7 +2157,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261210sleigh@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa’s musical sleigh in Ham Common East
 DTSTART;TZID=Europe/London:20261210T174500
 DTEND;TZID=Europe/London:20261210T200000
@@ -2287,7 +2167,7 @@ URL:https://www.greycourt.richmond.sch.uk/attachments/download.asp?file=1748&typ
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261210c@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Morganway + fieldlily (Americana / roots)
 DTSTART;TZID=Europe/London:20261210T193000
 DTEND;TZID=Europe/London:20261210T203000
@@ -2297,7 +2177,7 @@ URL:https://www.landmarkartscentre.org/shows/morganway-supported-by-fieldlily/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261210@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Joao de Mello at The Lamb
 DTSTART;TZID=Europe/London:20261210T193000
 DTEND;TZID=Europe/London:20261210T203000
@@ -2307,7 +2187,7 @@ URL:https://www.facebook.com/events/1611440400305228/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261210sidcup@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Doolally Tap at Sidcup Jazz Club
 DTSTART;TZID=Europe/London:20261210T193000
 DTEND;TZID=Europe/London:20261210T203000
@@ -2317,7 +2197,7 @@ URL:https://www.thejazzguide.co.uk/gigs-and-events/gigs-concerts/listing/doolall
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261210b@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Squabble + Rob Cope's Phoenix (jazz double bill)
 DTSTART;TZID=Europe/London:20261210T200000
 DTEND;TZID=Europe/London:20261210T223000
@@ -2327,7 +2207,7 @@ URL:https://www.ramjamrecords.co.uk/events
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261211b@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Storytime & Twirling Toddlers: Santa's Crash
 DTSTART;TZID=Europe/London:20261211T000000
 DTEND;TZID=Europe/London:20261211T010000
@@ -2337,7 +2217,7 @@ URL:https://www.atgtickets.com/shows/storytime-and-twirling-toddlers-with-little
 END:VEVENT
 BEGIN:VEVENT
 UID:e746@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Artisan market in the Great Fountain Garden and live music at the East Front bandstand
 DTSTART;TZID=Europe/London:20261211T100000
 DTEND;TZID=Europe/London:20261213T170000
@@ -2347,7 +2227,7 @@ URL:https://www.hrpfestivals.com/festive-fayre/whats-on-festive-fayre/entertainm
 END:VEVENT
 BEGIN:VEVENT
 UID:e782@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:There's a Bear on My Chair
 DTSTART;TZID=Europe/London:20261211T100000
 DTEND;TZID=Europe/London:20261211T110000
@@ -2357,7 +2237,7 @@ URL:https://www.southbankcentre.co.uk/whats-on/theres-a-bear-on-my-chair/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261211boheme@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Kat Abel’s Tea Pot Travellers at Café Bohème
 DTSTART;TZID=Europe/London:20261211T150000
 DTEND;TZID=Europe/London:20261211T173000
@@ -2367,7 +2247,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261211@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Ex Cellar Jazz (December session)
 DTSTART;TZID=Europe/London:20261211T190000
 DTEND;TZID=Europe/London:20261211T200000
@@ -2377,7 +2257,7 @@ URL:https://www.excellar.co.uk/blog/ex-cellar-jazz-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261212c@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Frozen JR (Dramacube)
 DTSTART;TZID=Europe/London:20261212T000000
 DTEND;TZID=Europe/London:20261212T010000
@@ -2387,7 +2267,7 @@ URL:https://www.hamptonhilltheatre.org.uk/whats-on/upcoming
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261212d@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Ellie & Starlight's Christmas Adventure
 DTSTART;TZID=Europe/London:20261212T000000
 DTEND;TZID=Europe/London:20261212T010000
@@ -2397,7 +2277,7 @@ URL:https://www.hamptonhilltheatre.org.uk/whats-on/upcoming
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261212e@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Carols by Candlelight with Surrey Brass
 DTSTART;TZID=Europe/London:20261212T000000
 DTEND;TZID=Europe/London:20261212T010000
@@ -2407,7 +2287,7 @@ URL:https://www.landmarkartscentre.org/shows/carols-by-candlelight/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261212g@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Baby Broadway Christmas Family Concert
 DTSTART;TZID=Europe/London:20261212T100000
 DTEND;TZID=Europe/London:20261212T104500
@@ -2417,7 +2297,7 @@ URL:https://babybroadway.co.uk/events/baby-broadway-christmas-concert-wimbledon-
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-12-the-hook-christmas-fair-live-performances-and-winter-storytime-chessington-11-00@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Winter storytime and live performances at Hook and Chessington Library
 DTSTART;TZID=Europe/London:20261212T110000
 DTEND;TZID=Europe/London:20261212T140000
@@ -2427,7 +2307,7 @@ URL:https://chessingtondra.org.uk/event/the-hook-christmas-fair/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261212m@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Kingston’s Voices Together community choir and concert
 DTSTART;TZID=Europe/London:20261212T110000
 DTEND;TZID=Europe/London:20261212T120000
@@ -2437,7 +2317,7 @@ URL:https://kcah.org.uk/voices-together-registration/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261212lamb5@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Lamb Christmas Market
 DTSTART;TZID=Europe/London:20261212T130000
 DTEND;TZID=Europe/London:20261212T140000
@@ -2447,7 +2327,7 @@ URL:https://www.facebook.com/events/1152097460703682/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261212a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Cajun Après-Midi: dance lesson\, live band and jam
 DTSTART;TZID=Europe/London:20261212T133000
 DTEND;TZID=Europe/London:20261212T170000
@@ -2457,7 +2337,7 @@ URL:https://www.jamboreevenue.co.uk/upcoming-events/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261212b@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Speakeasy Brunch (live music + Smok'd food)
 DTSTART;TZID=Europe/London:20261212T140000
 DTEND;TZID=Europe/London:20261212T163000
@@ -2466,8 +2346,18 @@ DESCRIPTION:Speakeasy-style Saturday brunch with live performers and food from S
 URL:https://www.ramjamrecords.co.uk/events/12/12/26-brunch
 END:VEVENT
 BEGIN:VEVENT
+UID:e20261212ukr@surbiton-local-events
+DTSTAMP:20261209T072636Z
+SUMMARY:Ukrainian cooking demonstrations\, live music and dance at The Circulatory
+DTSTART;TZID=Europe/London:20261212T140000
+DTEND;TZID=Europe/London:20261212T170000
+LOCATION:The Circulatory\, 18 Southsea Road\, Kingston
+DESCRIPTION:A Taste of Ukrainian Christmas includes dumpling and borsch demonstrations\, Ukrainian songs and a craft corner. The organiser gives hours for the whole event only.\nCost: Free\, book for each attendee\nTravel: Easy local trip\nAge guidance: Useful for younger children / families\nConfidence: High\nSource: https://www.savetheworldclub.org/event-details-registration/a-taste-of-ukrainian-christmas
+URL:https://www.savetheworldclub.org/event-details-registration/a-taste-of-ukrainian-christmas
+END:VEVENT
+BEGIN:VEVENT
 UID:e20261212hook@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Hook Singers Christmas concert
 DTSTART;TZID=Europe/London:20261212T150000
 DTEND;TZID=Europe/London:20261212T170000
@@ -2477,7 +2367,7 @@ URL:https://chessingtondra.org.uk/event/hook-singer-christmas-concert/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261212sohocarols@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Soho Pocket Carol Singers at Café Bohème
 DTSTART;TZID=Europe/London:20261212T180000
 DTEND;TZID=Europe/London:20261212T190000
@@ -2487,7 +2377,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261212rogues@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Frankie Heartless and the Heartless Rogues aboard The Golden Hinde
 DTSTART;TZID=Europe/London:20261212T183000
 DTEND;TZID=Europe/London:20261212T210000
@@ -2497,7 +2387,7 @@ URL:https://www.eventbrite.co.uk/e/frankie-heartless-the-heartless-rogues-a-yule
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261212@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Thames Concerts: Rieko Makita (piano)
 DTSTART;TZID=Europe/London:20261212T193000
 DTEND;TZID=Europe/London:20261212T203000
@@ -2507,7 +2397,7 @@ URL:https://www.thamesconcerts.com/saturday-12-december-2026-rieko-makita-piano/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261212l@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Kirris Riviere & The Delta du Bruit at The Lamb
 DTSTART;TZID=Europe/London:20261212T193000
 DTEND;TZID=Europe/London:20261212T203000
@@ -2517,7 +2407,7 @@ URL:https://www.facebook.com/events/1160398463167258/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261212n@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:London Barndance with Fiddlechicks
 DTSTART;TZID=Europe/London:20261212T200000
 DTEND;TZID=Europe/London:20261212T230000
@@ -2527,7 +2417,7 @@ URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:xmas-2026-12-12-surbiton-rbl-youth-marching-band-christmas-concert-surbiton-start@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Surbiton RBL Youth Marching Band Christmas Concert
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
@@ -2536,8 +2426,18 @@ DESCRIPTION:The band now names the church in its performance highlights\; check 
 URL:https://www.surbitonrblband.com/events
 END:VEVENT
 BEGIN:VEVENT
+UID:e20261213tdcarols@surbiton-local-events
+DTSTAMP:20261209T072636Z
+SUMMARY:Morning carols at King’s Church
+DTSTART;TZID=Europe/London:20261213T103000
+DTEND;TZID=Europe/London:20261213T113000
+LOCATION:King’s Church\, Speer Road\, Thames Ditton
+DESCRIPTION:Carols with mince pies and a self-service crèche for babies and toddlers. Separate activities are for ages 4–11.\nCost: Admission price not listed\nTravel: Easy local trip\nAge guidance: Useful for younger children / families\nConfidence: High\nSource: https://www.kingschurch.com/christmasatkings
+URL:https://www.kingschurch.com/christmasatkings
+END:VEVENT
+BEGIN:VEVENT
 UID:e20261213tree@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Christmas tree carols with Euphonix Community Choir
 DTSTART;TZID=Europe/London:20261213T133000
 DTEND;TZID=Europe/London:20261213T143000
@@ -2547,7 +2447,7 @@ URL:https://allsaintskingston.co.uk/event/carol-singing-around-our-christmas-tre
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261213@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Afternoon swing with the Prospective Collective
 DTSTART;TZID=Europe/London:20261213T150000
 DTEND;TZID=Europe/London:20261213T170000
@@ -2557,7 +2457,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-lond
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261213f@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Manos Puestas Trio and Franc Cinelli at The Lamb
 DTSTART;TZID=Europe/London:20261213T163000
 DTEND;TZID=Europe/London:20261213T173000
@@ -2566,8 +2466,18 @@ DESCRIPTION:Manos Puestas Trio opens with gypsy jazz\, Latin and rumba. Franc Ci
 URL:https://www.facebook.com/events/898063110035130/
 END:VEVENT
 BEGIN:VEVENT
+UID:e20261213nmcarols@surbiton-local-events
+DTSTAMP:20261209T072636Z
+SUMMARY:Afternoon carols at New Malden United Reformed Church
+DTSTART;TZID=Europe/London:20261213T163000
+DTEND;TZID=Europe/London:20261213T173000
+LOCATION:New Malden United Reformed Church\, Malden Road\, New Malden
+DESCRIPTION:Congregational carols with mince pies. The crèche is self-service for babies and toddlers. Children aged 4–11 have separate activities.\nCost: Admission price not listed\nTravel: Nearby high-value\nAge guidance: Useful for younger children / families\nConfidence: High\nSource: https://www.kingschurch.com/christmasatkings
+URL:https://www.kingschurch.com/christmasatkings
+END:VEVENT
+BEGIN:VEVENT
 UID:e20261214boheme@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Ewan Bleach at Café Bohème
 DTSTART;TZID=Europe/London:20261214T160000
 DTEND;TZID=Europe/London:20261214T183000
@@ -2577,7 +2487,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261214sleigh@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa’s musical sleigh in Barnfield and Latchmere
 DTSTART;TZID=Europe/London:20261214T174500
 DTEND;TZID=Europe/London:20261214T200000
@@ -2587,7 +2497,7 @@ URL:https://www.greycourt.richmond.sch.uk/attachments/download.asp?file=1748&typ
 END:VEVENT
 BEGIN:VEVENT
 UID:e680@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Overtones - Jivin' Home For Christmas
 DTSTART;TZID=Europe/London:20261214T193000
 DTEND;TZID=Europe/London:20261214T203000
@@ -2597,7 +2507,7 @@ URL:https://www.rosetheatre.org/whats-on
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261215@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Winter Wonderland Adventure (ages 0-4)
 DTSTART;TZID=Europe/London:20261215T100000
 DTEND;TZID=Europe/London:20261215T140000
@@ -2607,7 +2517,7 @@ URL:https://polkatheatre.com/whats-on/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261215a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Community carols with St Matthew’s singers
 DTSTART;TZID=Europe/London:20261215T180000
 DTEND;TZID=Europe/London:20261215T200000
@@ -2617,7 +2527,7 @@ URL:https://www.thecornerhouse.org/event-details/cornerhouse-community-carols-20
 END:VEVENT
 BEGIN:VEVENT
 UID:e681@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Euphonix Christmas Concert
 DTSTART;TZID=Europe/London:20261216T113000
 DTEND;TZID=Europe/London:20261216T123000
@@ -2627,7 +2537,7 @@ URL:https://www.rosetheatre.org/whats-on/euphonix-christmas-concert-blpd
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261216a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TJ Johnson's Peak of the Week
 DTSTART;TZID=Europe/London:20261216T150000
 DTEND;TZID=Europe/London:20261216T170000
@@ -2637,7 +2547,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-95/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261216boheme@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Savannah Gardner at Café Bohème
 DTSTART;TZID=Europe/London:20261216T160000
 DTEND;TZID=Europe/London:20261216T183000
@@ -2647,7 +2557,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261216sleigh@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa’s musical sleigh in Norbiton West
 DTSTART;TZID=Europe/London:20261216T174500
 DTEND;TZID=Europe/London:20261216T200000
@@ -2657,7 +2567,7 @@ URL:https://www.greycourt.richmond.sch.uk/attachments/download.asp?file=1748&typ
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261216@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:A Winter Union (festive folk)
 DTSTART;TZID=Europe/London:20261216T193000
 DTEND;TZID=Europe/London:20261216T203000
@@ -2667,7 +2577,7 @@ URL:https://www.efdss.org/whats-on/26-gigs/16009-a-winter-union-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261217@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:MiniJam House Party (ages 0-4)
 DTSTART;TZID=Europe/London:20261217T100000
 DTEND;TZID=Europe/London:20261217T140000
@@ -2677,7 +2587,7 @@ URL:https://polkatheatre.com/whats-on/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261217boheme@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Caroline and the Bellbird Boy (Laurence Corns) at Café Bohème
 DTSTART;TZID=Europe/London:20261217T150000
 DTEND;TZID=Europe/London:20261217T173000
@@ -2687,7 +2597,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261217sleigh@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Santa’s musical sleigh in Norbiton East
 DTSTART;TZID=Europe/London:20261217T174500
 DTEND;TZID=Europe/London:20261217T200000
@@ -2697,7 +2607,7 @@ URL:https://www.greycourt.richmond.sch.uk/attachments/download.asp?file=1748&typ
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261217c@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Tobias Ben Jacob at The Lamb
 DTSTART;TZID=Europe/London:20261217T193000
 DTEND;TZID=Europe/London:20261217T203000
@@ -2707,7 +2617,7 @@ URL:https://www.facebook.com/events/1624376278894099/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261218wordplay2@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:WordPlay for ages 0–2 with The Early Birds
 DTSTART;TZID=Europe/London:20261218T103000
 DTEND;TZID=Europe/London:20261218T111500
@@ -2717,7 +2627,7 @@ URL:https://www.southbankcentre.co.uk/whats-on/wordplay-ages-0-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261218boheme@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Graham Hughes at Café Bohème
 DTSTART;TZID=Europe/London:20261218T150000
 DTEND;TZID=Europe/London:20261218T173000
@@ -2727,7 +2637,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261218a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Storytime and torch-lit procession at Hampton Wick Library\, brass-band carols outside The Foresters
 DTSTART;TZID=Europe/London:20261218T171500
 DTEND;TZID=Europe/London:20261218T183000
@@ -2737,7 +2647,7 @@ URL:https://hamptonwick.org.uk/events/single-listing-events.php?s=2026-12-18-ham
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261218c@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Family Christmas Party at Imber Court
 DTSTART;TZID=Europe/London:20261218T180000
 DTEND;TZID=Europe/London:20261218T220000
@@ -2747,7 +2657,7 @@ URL:https://www.ticketsource.com/imber-court-sports-club/t-oezlqpn
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261218knees@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Knees Up Cecil Sharp Ceilidh - Threepenny Bit
 DTSTART;TZID=Europe/London:20261218T200000
 DTEND;TZID=Europe/London:20261218T230000
@@ -2757,7 +2667,7 @@ URL:https://www.kneesupcecilsharp.co.uk/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e656@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Surbiton Farmers' Market
 DTSTART;TZID=Europe/London:20261219T090000
 DTEND;TZID=Europe/London:20261219T130000
@@ -2767,7 +2677,7 @@ URL:https://surbitonpartnership.co.uk/whats-on/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261219d@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Festive Family Sing-along! (ages 4+)
 DTSTART;TZID=Europe/London:20261219T100000
 DTEND;TZID=Europe/London:20261219T113000
@@ -2777,7 +2687,7 @@ URL:https://polkatheatre.com/whats-on/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261219b@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Kingston Music Service Free Concert (market morning)
 DTSTART;TZID=Europe/London:20261219T103000
 DTEND;TZID=Europe/London:20261219T113000
@@ -2787,7 +2697,7 @@ URL:https://surbitonpartnership.co.uk/event/kingston-music-service-give-free-con
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261219a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Flotsam Folk Sessions
 DTSTART;TZID=Europe/London:20261219T133000
 DTEND;TZID=Europe/London:20261219T173000
@@ -2797,7 +2707,7 @@ URL:https://www.jamboreevenue.co.uk/events/afternoon-show-flotsam-folk-sessions-
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261219c@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Speakeasy Brunch (live music + Smok'd food) - pre-Christmas
 DTSTART;TZID=Europe/London:20261219T140000
 DTEND;TZID=Europe/London:20261219T163000
@@ -2806,8 +2716,18 @@ DESCRIPTION:Speakeasy-style Saturday brunch with live performers and food from S
 URL:https://www.ramjamrecords.co.uk/events/19/12/26-brunch
 END:VEVENT
 BEGIN:VEVENT
+UID:e20261219grotto@surbiton-local-events
+DTSTAMP:20261209T072636Z
+SUMMARY:Santa’s grotto at The Circulatory
+DTSTART;TZID=Europe/London:20261219T140000
+DTEND;TZID=Europe/London:20261219T180000
+LOCATION:The Circulatory\, 18 Southsea Road\, Kingston
+DESCRIPTION:The charity warehouse hosts Santa with gifts for children of primary-school age and younger. RSVP with the organiser.\nCost: Check organiser\nTravel: Easy local trip\nAge guidance: Useful for younger children / families\nConfidence: High\nSource: https://www.savetheworldclub.org/event-details-registration/stwc-christmas-grotto-2026
+URL:https://www.savetheworldclub.org/event-details-registration/stwc-christmas-grotto-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:e20261219boheme@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Two Bad Pennies at Café Bohème
 DTSTART;TZID=Europe/London:20261219T150000
 DTEND;TZID=Europe/London:20261219T173000
@@ -2817,7 +2737,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261219sohocarols@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Soho Pocket Carol Singers at Café Bohème
 DTSTART;TZID=Europe/London:20261219T180000
 DTEND;TZID=Europe/London:20261219T190000
@@ -2827,7 +2747,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261219@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Kingston Choral Society: The Night Before Christmas
 DTSTART;TZID=Europe/London:20261219T193000
 DTEND;TZID=Europe/London:20261219T220000
@@ -2837,7 +2757,7 @@ URL:https://kingstonchoralsociety.org.uk/concerts/christmas-concert-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261220b@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Ewan Bleach and The Fleeting Paradise Orchestra: lunch gig
 DTSTART;TZID=Europe/London:20261220T123000
 DTEND;TZID=Europe/London:20261220T133000
@@ -2847,7 +2767,7 @@ URL:https://wegottickets.com/f/27265
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261220tree@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Christmas tree carols with Canbury Singers
 DTSTART;TZID=Europe/London:20261220T133000
 DTEND;TZID=Europe/London:20261220T143000
@@ -2857,7 +2777,7 @@ URL:https://allsaintskingston.co.uk/event/carolling-around-the-christmas-tree-ca
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261220c@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Afternoon swing with the Prospective Collective
 DTSTART;TZID=Europe/London:20261220T150000
 DTEND;TZID=Europe/London:20261220T170000
@@ -2867,7 +2787,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-lond
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261220lamb10@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Ghost Dog at The Lamb
 DTSTART;TZID=Europe/London:20261220T163000
 DTEND;TZID=Europe/London:20261220T173000
@@ -2876,8 +2796,18 @@ DESCRIPTION:Sunday afternoon set from a London band mixing alternative country a
 URL:https://www.facebook.com/events/1380653840672374/
 END:VEVENT
 BEGIN:VEVENT
+UID:e20261220cafecarols@surbiton-local-events
+DTSTAMP:20261209T072636Z
+SUMMARY:Singalong carols at The Place café
+DTSTART;TZID=Europe/London:20261220T163000
+DTEND;TZID=Europe/London:20261220T173000
+LOCATION:The Place\, 58 High Street\, New Malden
+DESCRIPTION:King’s Church hosts a Sunday afternoon carol singalong at the café.\nCost: Admission price not listed\nTravel: Nearby high-value\nConfidence: High\nSource: https://www.kingschurch.com/christmasatkings
+URL:https://www.kingschurch.com/christmasatkings
+END:VEVENT
+BEGIN:VEVENT
 UID:e20261220@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Young'uns (Christmas show)
 DTSTART;TZID=Europe/London:20261220T193000
 DTEND;TZID=Europe/London:20261220T203000
@@ -2887,7 +2817,7 @@ URL:https://www.efdss.org/whats-on/26-gigs/16005-the-younguns-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261221boheme@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TJ Johnson at Café Bohème
 DTSTART;TZID=Europe/London:20261221T160000
 DTEND;TZID=Europe/London:20261221T183000
@@ -2897,7 +2827,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261221lamb11@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Christmas songs with The Pins
 DTSTART;TZID=Europe/London:20261221T193000
 DTEND;TZID=Europe/London:20261221T203000
@@ -2907,7 +2837,7 @@ URL:https://www.facebook.com/events/1882682626062040/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261222boheme@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Louise Balkwill at Café Bohème
 DTSTART;TZID=Europe/London:20261222T160000
 DTEND;TZID=Europe/London:20261222T183000
@@ -2917,7 +2847,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261222@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:A Christmas Carol (staged at the Landmark)
 DTSTART;TZID=Europe/London:20261222T193000
 DTEND;TZID=Europe/London:20261222T203000
@@ -2927,7 +2857,7 @@ URL:https://www.landmarkartscentre.org/shows/a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261222bishop@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Christmas singalong with All Saints Choir
 DTSTART;TZID=Europe/London:20261222T200000
 DTEND;TZID=Europe/London:20261222T220000
@@ -2937,7 +2867,7 @@ URL:https://allsaintskingston.co.uk/event/carols-at-the-bishop-pub
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261223@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TJ Johnson's Peak of the Week
 DTSTART;TZID=Europe/London:20261223T150000
 DTEND;TZID=Europe/London:20261223T170000
@@ -2947,7 +2877,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-96/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261223boheme@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Remi Bankyln at Café Bohème
 DTSTART;TZID=Europe/London:20261223T160000
 DTEND;TZID=Europe/London:20261223T183000
@@ -2957,7 +2887,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261224lamb12@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Christmas Eve family carols in The Lamb’s garden
 DTSTART;TZID=Europe/London:20261224T180000
 DTEND;TZID=Europe/London:20261224T190000
@@ -2967,7 +2897,7 @@ URL:https://www.facebook.com/events/1203038385497836/
 END:VEVENT
 BEGIN:VEVENT
 UID:e819@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Hampton Court Palace Wilderness Garden Open Day
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
@@ -2976,8 +2906,18 @@ DESCRIPTION:Boxing Day free opening for the Wilderness garden only.\nCost: Free 
 URL:https://www.hrp.org.uk/hampton-court-palace/whats-on/hampton-court-gardens/
 END:VEVENT
 BEGIN:VEVENT
+UID:e20261227sh@surbiton-local-events
+DTSTAMP:20261209T072636Z
+SUMMARY:Boxing Day +1 Christian Harmony singing
+DTSTART;TZID=Europe/London:20261227T140000
+DTEND;TZID=Europe/London:20261227T180000
+LOCATION:Heath Street Baptist Church\, 84 Heath Street\, Hampstead
+DESCRIPTION:Participatory shape-note hymn singing. Beginners are welcome and loan books are available.\nCost: Free\, suggested donation £4–£6\nTravel: Easy by train\nConfidence: High\nSource: https://londonsacredharp.org/upcoming-singings/
+URL:https://londonsacredharp.org/upcoming-singings/
+END:VEVENT
+BEGIN:VEVENT
 UID:e20261227lamb13@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Sunday blues with Kaspar and Mia
 DTSTART;TZID=Europe/London:20261227T163000
 DTEND;TZID=Europe/London:20261227T173000
@@ -2987,7 +2927,7 @@ URL:https://www.facebook.com/events/1096847086713025/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261228boheme@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:John Drain at Café Bohème
 DTSTART;TZID=Europe/London:20261228T160000
 DTEND;TZID=Europe/London:20261228T183000
@@ -2997,7 +2937,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261229boheme@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Laurence Corns at Café Bohème
 DTSTART;TZID=Europe/London:20261229T160000
 DTEND;TZID=Europe/London:20261229T183000
@@ -3007,7 +2947,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261230boheme@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Celebrating Django at Café Bohème
 DTSTART;TZID=Europe/London:20261230T160000
 DTEND;TZID=Europe/London:20261230T183000
@@ -3017,7 +2957,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261231boheme@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:FiFi La Mer at Café Bohème
 DTSTART;TZID=Europe/London:20261231T150000
 DTEND;TZID=Europe/London:20261231T173000
@@ -3027,7 +2967,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:e20261231@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:New Year's Eve Ceilidh
 DTSTART;TZID=Europe/London:20261231T203000
 DTEND;TZID=Europe/London:20261231T003000
@@ -3037,7 +2977,7 @@ URL:https://www.efdss.org/whats-on/27-dances/16010-31-12-26-nyeceilidh
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270102vienna@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:New Year in Old Vienna
 DTSTART;TZID=Europe/London:20270102T193000
 DTEND;TZID=Europe/London:20270102T213000
@@ -3047,7 +2987,7 @@ URL:https://teddingtonsociety.org/other-events/teddington-summer-music-presents-
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270107@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Milton Jones: Outside the Box Comedy
 DTSTART;TZID=Europe/London:20270107T193000
 DTEND;TZID=Europe/London:20270107T203000
@@ -3056,8 +2996,18 @@ DESCRIPTION:Milton Jones headlines with two support acts and an MC. Adult evenin
 URL:https://surbitonpartnership.co.uk/event/milton-jones-plays-the-cornerhouse/
 END:VEVENT
 BEGIN:VEVENT
+UID:e20270107sh@surbiton-local-events
+DTSTAMP:20261209T072636Z
+SUMMARY:Sacred Harp singing at Christ Church Southwark
+DTSTART;TZID=Europe/London:20270107T193000
+DTEND;TZID=Europe/London:20270107T213000
+LOCATION:Christ Church Southwark\, 27 Blackfriars Road\, South Bank
+DESCRIPTION:Participatory shape-note hymn singing. Beginners are welcome and loan books are available.\nCost: Free\, suggested donation £4–£6\nTravel: Easy by train\nConfidence: High\nSource: https://londonsacredharp.org/upcoming-singings/
+URL:https://londonsacredharp.org/upcoming-singings/
+END:VEVENT
+BEGIN:VEVENT
 UID:e20270109@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:London Barndance with King Kontra String Band
 DTSTART;TZID=Europe/London:20270109T200000
 DTEND;TZID=Europe/London:20270109T230000
@@ -3067,7 +3017,7 @@ URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270110dance@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Family Barn Dance
 DTSTART;TZID=Europe/London:20270110T150000
 DTEND;TZID=Europe/London:20270110T163000
@@ -3077,7 +3027,7 @@ URL:https://www.folkengland.org/whats-on/27-dances/16305-10-01-27-familybarndanc
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270110ags@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Ags Connolly aboard The Golden Hinde
 DTSTART;TZID=Europe/London:20270110T200000
 DTEND;TZID=Europe/London:20270110T210000
@@ -3087,7 +3037,7 @@ URL:https://www.goldenhinde.co.uk/whats-on/10-music/787-ags-connolly-live-aboard
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270112@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Folk at the cornerHOUSE: Dave Ellis & Boo Howard
 DTSTART;TZID=Europe/London:20270112T194500
 DTEND;TZID=Europe/London:20270112T204500
@@ -3097,7 +3047,7 @@ URL:https://surbitonpartnership.co.uk/event/dave-ellis-boo-howard-live/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270115knees@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Knees Up Cecil Sharp Ceilidh - Belver
 DTSTART;TZID=Europe/London:20270115T200000
 DTEND;TZID=Europe/London:20270115T230000
@@ -3107,7 +3057,7 @@ URL:https://www.kneesupcecilsharp.co.uk/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270116a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Kingston University: free market-morning concert
 DTSTART;TZID=Europe/London:20270116T103000
 DTEND;TZID=Europe/London:20270116T113000
@@ -3117,7 +3067,7 @@ URL:https://www.thamesconcerts.com/farmers-market-day-coffee-concerts-2026-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270116b@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Sussex All-Day Singaround
 DTSTART;TZID=Europe/London:20270116T110000
 DTEND;TZID=Europe/London:20270116T120000
@@ -3127,7 +3077,7 @@ URL:http://www.lewessaturdayfolkclub.org/LAFC/prog2025.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270116@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Thames Concerts: Alexander Pott (organ)
 DTSTART;TZID=Europe/London:20270116T193000
 DTEND;TZID=Europe/London:20270116T203000
@@ -3137,7 +3087,7 @@ URL:https://www.thamesconcerts.com/saturday-16-january-2027-alexander-pott-organ
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270130@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Thames Concerts: Emma Halnan & Antonio Oyarzabal
 DTSTART;TZID=Europe/London:20270130T193000
 DTEND;TZID=Europe/London:20270130T203000
@@ -3146,8 +3096,18 @@ DESCRIPTION:Flute and piano recital of French music including Poulenc\, Debussy 
 URL:https://www.thamesconcerts.com/saturday-30-january-2027-emma-halnan-flute-antonio-oyarzabal-piano/
 END:VEVENT
 BEGIN:VEVENT
+UID:e20270204sh@surbiton-local-events
+DTSTAMP:20261209T072636Z
+SUMMARY:Sacred Harp singing at Christ Church Southwark
+DTSTART;TZID=Europe/London:20270204T193000
+DTEND;TZID=Europe/London:20270204T213000
+LOCATION:Christ Church Southwark\, 27 Blackfriars Road\, South Bank
+DESCRIPTION:Participatory shape-note hymn singing. Beginners are welcome and loan books are available.\nCost: Free\, suggested donation £4–£6\nTravel: Easy by train\nConfidence: High\nSource: https://londonsacredharp.org/upcoming-singings/
+URL:https://londonsacredharp.org/upcoming-singings/
+END:VEVENT
+BEGIN:VEVENT
 UID:e20270206@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Colours\, Colours Everywhere
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270314
@@ -3157,7 +3117,7 @@ URL:https://polkatheatre.com/event/colours-colours-everywhere/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270209@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Folk at the cornerHOUSE: Maire Ni Chathasaigh & Chris Newman
 DTSTART;TZID=Europe/London:20270209T194500
 DTEND;TZID=Europe/London:20270209T204500
@@ -3167,7 +3127,7 @@ URL:https://surbitonpartnership.co.uk/event/maire-ni-chathasaigh-chris-newman-li
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270213@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Thames Concerts: Roderick Williams & Ben Costello
 DTSTART;TZID=Europe/London:20270213T193000
 DTEND;TZID=Europe/London:20270213T203000
@@ -3177,7 +3137,7 @@ URL:https://www.thamesconcerts.com/saturday-13-february-2027-roderick-williams-b
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270213a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:London Barndance with Fiddlechicks
 DTSTART;TZID=Europe/London:20270213T200000
 DTEND;TZID=Europe/London:20270213T230000
@@ -3187,7 +3147,7 @@ URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270219knees@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Knees Up Cecil Sharp Ceilidh - Folk Camps Party Band
 DTSTART;TZID=Europe/London:20270219T200000
 DTEND;TZID=Europe/London:20270219T230000
@@ -3197,7 +3157,7 @@ URL:https://www.kneesupcecilsharp.co.uk/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270228dance@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Family Barn Dance
 DTSTART;TZID=Europe/London:20270228T150000
 DTEND;TZID=Europe/London:20270228T163000
@@ -3207,7 +3167,7 @@ URL:https://www.folkengland.org/whats-on/27-dances/16306-28-02-27-familybarndanc
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270309@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Folk at the cornerHOUSE: McGoldrick\, McCusker & Doyle
 DTSTART;TZID=Europe/London:20270309T194500
 DTEND;TZID=Europe/London:20270309T204500
@@ -3217,7 +3177,7 @@ URL:https://surbitonpartnership.co.uk/event/mcgoldrick-mccusker-doyle-live-on-st
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270313@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:London Barndance with Vertical Expression
 DTSTART;TZID=Europe/London:20270313T200000
 DTEND;TZID=Europe/London:20270313T230000
@@ -3227,7 +3187,7 @@ URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270314dance@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Family Barn Dance
 DTSTART;TZID=Europe/London:20270314T150000
 DTEND;TZID=Europe/London:20270314T163000
@@ -3237,7 +3197,7 @@ URL:https://www.folkengland.org/whats-on/27-dances/16307-14-03-27-familybarndanc
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270314mycb@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Middlesex Yeomanry Concert Band Easter concert
 DTSTART;TZID=Europe/London:20270314T150000
 DTEND;TZID=Europe/London:20270314T170000
@@ -3247,7 +3207,7 @@ URL:https://mycb.website/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270316@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Folk at the cornerHOUSE: John Jones Trio
 DTSTART;TZID=Europe/London:20270316T194500
 DTEND;TZID=Europe/London:20270316T204500
@@ -3257,7 +3217,7 @@ URL:https://surbitonpartnership.co.uk/event/the-john-jones-trio-play-live/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270319knees@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Knees Up Cecil Sharp Ceilidh - Polekats
 DTSTART;TZID=Europe/London:20270319T200000
 DTEND;TZID=Europe/London:20270319T230000
@@ -3267,7 +3227,7 @@ URL:https://www.kneesupcecilsharp.co.uk/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270320a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Dream of Gerontius and a 75th-anniversary premiere
 DTSTART;TZID=Europe/London:20270320T000000
 DTEND;TZID=Europe/London:20270320T010000
@@ -3277,7 +3237,7 @@ URL:https://www.teddingtonchoral.co.uk/next-concert/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270320@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Kingston Choral Society: Visions of Peace
 DTSTART;TZID=Europe/London:20270320T193000
 DTEND;TZID=Europe/London:20270320T203000
@@ -3287,7 +3247,7 @@ URL:https://surbitonpartnership.co.uk/event/visions-of-peace-concert-at-st-andre
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270410@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:London Barndance with Bearded Dragons
 DTSTART;TZID=Europe/London:20270410T200000
 DTEND;TZID=Europe/London:20270410T230000
@@ -3297,7 +3257,7 @@ URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270413@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:The Innocent: a folk opera
 DTSTART;TZID=Europe/London:20270413T194500
 DTEND;TZID=Europe/London:20270413T204500
@@ -3307,7 +3267,7 @@ URL:https://surbitonpartnership.co.uk/event/the-innocent-performed-live-on-stage
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270416knees@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Knees Up Cecil Sharp Ceilidh - Hekety
 DTSTART;TZID=Europe/London:20270416T200000
 DTEND;TZID=Europe/London:20270416T230000
@@ -3317,7 +3277,7 @@ URL:https://www.kneesupcecilsharp.co.uk/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270417dance@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Chilled Queer Ceilidh
 DTSTART;TZID=Europe/London:20270417T163000
 DTEND;TZID=Europe/London:20270417T190000
@@ -3327,7 +3287,7 @@ URL:https://www.folkengland.org/whats-on/27-dances/16395-chilled-queer-ceilidh-a
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270417@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Kingston Orpheus Choir: Mozart Requiem
 DTSTART;TZID=Europe/London:20270417T193000
 DTEND;TZID=Europe/London:20270417T203000
@@ -3336,8 +3296,18 @@ DESCRIPTION:Mozart’s Requiem in the choir’s spring concert. Adult evening co
 URL:https://www.kingstonorpheuschoir.com/concert-diary
 END:VEVENT
 BEGIN:VEVENT
+UID:e20270418pipes@surbiton-local-events
+DTSTAMP:20261209T072636Z
+SUMMARY:Kathryn Tickell & Mick McAuley
+DTSTART;TZID=Europe/London:20270418T160000
+DTEND;TZID=Europe/London:20270418T170000
+LOCATION:Kings Place\, Hall Two\, King’s Cross\, London
+DESCRIPTION:Sunday folk matinee with Northumbrian smallpipes\, fiddle and Irish melodeon. Doors 15:30.\nCost: £25 + booking fee\, limited £10 under-30 tickets\nTravel: Easy by train\nConfidence: High\nSource: https://www.kingsplace.co.uk/whats-on/folk/kathryn-tickell-mick-mcauley/
+URL:https://www.kingsplace.co.uk/whats-on/folk/kathryn-tickell-mick-mcauley/
+END:VEVENT
+BEGIN:VEVENT
 UID:e20270502@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TwickFolk Singaround
 DTSTART;TZID=Europe/London:20270502T194500
 DTEND;TZID=Europe/London:20270502T204500
@@ -3347,7 +3317,7 @@ URL:https://www.twickfolk.co.uk/events/singaround-informal-unplugged-song-circle
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270508@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:London Barndance with Audrey Leigh Jaber & friends
 DTSTART;TZID=Europe/London:20270508T200000
 DTEND;TZID=Europe/London:20270508T230000
@@ -3357,7 +3327,7 @@ URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270509dance@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Family Barn Dance: Maypole Special
 DTSTART;TZID=Europe/London:20270509T133000
 DTEND;TZID=Europe/London:20270509T163000
@@ -3367,7 +3337,7 @@ URL:https://www.folkengland.org/whats-on/27-dances/16308-09-05-27-maypole-specia
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270509@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:TwickFolk: Martin Simpson
 DTSTART;TZID=Europe/London:20270509T200000
 DTEND;TZID=Europe/London:20270509T210000
@@ -3377,7 +3347,7 @@ URL:https://wegottickets.com/f/29522
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270511@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Folk at the cornerHOUSE: Steve Knightley
 DTSTART;TZID=Europe/London:20270511T193000
 DTEND;TZID=Europe/London:20270511T203000
@@ -3387,7 +3357,7 @@ URL:https://surbitonpartnership.co.uk/event/steve-knightley-live-on-stage/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270521knees@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Knees Up Cecil Sharp Ceilidh - Geckoes
 DTSTART;TZID=Europe/London:20270521T200000
 DTEND;TZID=Europe/London:20270521T230000
@@ -3396,8 +3366,18 @@ DESCRIPTION:Doors open at 19:30. A caller walks dancers through each dance befor
 URL:https://www.kneesupcecilsharp.co.uk/programme.html
 END:VEVENT
 BEGIN:VEVENT
+UID:e20270612aurora@surbiton-local-events
+DTSTAMP:20261209T072636Z
+SUMMARY:Mendelssohn and the Moving Machines
+DTSTART;TZID=Europe/London:20270612T100000
+DTEND;TZID=Europe/London:20270612T110000
+LOCATION:Kings Place\, Hall Two\, King’s Cross
+DESCRIPTION:A 40-minute interactive story for ages 0–5\, with a steam train and live chamber arrangements of Fanny Mendelssohn’s music.\nCost: £10–£12 plus booking fee\nTravel: Outer but high-value\nAge guidance: Ages 0–5\nConfidence: High\nSource: https://www.auroraorchestra.com/event/mendelssohn-and-the-moving-machines-2027/
+URL:https://www.auroraorchestra.com/event/mendelssohn-and-the-moving-machines-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:e20270612@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:London Barndance with WillPower
 DTSTART;TZID=Europe/London:20270612T200000
 DTEND;TZID=Europe/London:20270612T230000
@@ -3406,8 +3386,38 @@ DESCRIPTION:Adam Hughes calls the contra dances to live music from WillPower\, 2
 URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
+UID:e20270613aurora@surbiton-local-events
+DTSTAMP:20261209T072636Z
+SUMMARY:Mendelssohn and the Moving Machines
+DTSTART;TZID=Europe/London:20270613T100000
+DTEND;TZID=Europe/London:20270613T110000
+LOCATION:Kings Place\, Hall Two\, King’s Cross
+DESCRIPTION:A 40-minute interactive story for ages 0–5\, with a steam train and live chamber arrangements of Fanny Mendelssohn’s music.\nCost: £10–£12 plus booking fee\nTravel: Outer but high-value\nAge guidance: Ages 0–5\nConfidence: High\nSource: https://www.auroraorchestra.com/event/mendelssohn-and-the-moving-machines-2027/
+URL:https://www.auroraorchestra.com/event/mendelssohn-and-the-moving-machines-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:e20270613twick@surbiton-local-events
+DTSTAMP:20261209T072636Z
+SUMMARY:Sam Kelly & Jamie Francis
+DTSTART;TZID=Europe/London:20270613T200000
+DTEND;TZID=Europe/London:20270613T210000
+LOCATION:TwickFolk at The Cabbage Patch\, Twickenham
+DESCRIPTION:Guitar and banjo duo playing jigs\, reels and ballads\, with support from Kyson Point. Doors 19:45\, music 20:00.\nCost: £16.50 including fee\nTravel: Nearby high-value\nAge guidance: Family-friendly\nConfidence: High\nSource: https://wegottickets.com/f/33730
+URL:https://wegottickets.com/f/33730
+END:VEVENT
+BEGIN:VEVENT
+UID:e20270626aurora@surbiton-local-events
+DTSTAMP:20261209T072636Z
+SUMMARY:Mendelssohn and the Moving Machines
+DTSTART;TZID=Europe/London:20270626T100000
+DTEND;TZID=Europe/London:20270626T110000
+LOCATION:Kings Place\, Hall Two\, King’s Cross
+DESCRIPTION:A 40-minute interactive story for ages 0–5\, with a steam train and live chamber arrangements of Fanny Mendelssohn’s music.\nCost: £10–£12 plus booking fee\nTravel: Outer but high-value\nAge guidance: Ages 0–5\nConfidence: High\nSource: https://www.auroraorchestra.com/event/mendelssohn-and-the-moving-machines-2027/
+URL:https://www.auroraorchestra.com/event/mendelssohn-and-the-moving-machines-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:e20270626@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Kingston Choral Society: Bach and Before
 DTSTART;TZID=Europe/London:20270626T193000
 DTEND;TZID=Europe/London:20270626T203000
@@ -3416,8 +3426,18 @@ DESCRIPTION:Baroque choral music by Bach\, Schutz and Buxtehude. Adult evening c
 URL:https://surbitonpartnership.co.uk/event/choral-society-concert-bach-and-before/
 END:VEVENT
 BEGIN:VEVENT
+UID:e20270627aurora@surbiton-local-events
+DTSTAMP:20261209T072636Z
+SUMMARY:Mendelssohn and the Moving Machines
+DTSTART;TZID=Europe/London:20270627T100000
+DTEND;TZID=Europe/London:20270627T110000
+LOCATION:Kings Place\, Hall Two\, King’s Cross
+DESCRIPTION:A 40-minute interactive story for ages 0–5\, with a steam train and live chamber arrangements of Fanny Mendelssohn’s music.\nCost: £10–£12 plus booking fee\nTravel: Outer but high-value\nAge guidance: Ages 0–5\nConfidence: High\nSource: https://www.auroraorchestra.com/event/mendelssohn-and-the-moving-machines-2027/
+URL:https://www.auroraorchestra.com/event/mendelssohn-and-the-moving-machines-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:e20270627mycb@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Middlesex Yeomanry Concert Band summer concert
 DTSTART;TZID=Europe/London:20270627T150000
 DTEND;TZID=Europe/London:20270627T170000
@@ -3427,7 +3447,7 @@ URL:https://mycb.website/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270703@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Kingston Orpheus Choir: summer concert
 DTSTART;TZID=Europe/London:20270703T193000
 DTEND;TZID=Europe/London:20270703T203000
@@ -3436,8 +3456,18 @@ DESCRIPTION:Programme includes Ola Gjeilo’s Sunrise Mass. Adult evening concer
 URL:https://www.kingstonorpheuschoir.com/concert-diary
 END:VEVENT
 BEGIN:VEVENT
+UID:e20270704twick@surbiton-local-events
+DTSTAMP:20261209T072636Z
+SUMMARY:Jenn Butterworth
+DTSTART;TZID=Europe/London:20270704T200000
+DTEND;TZID=Europe/London:20270704T210000
+LOCATION:TwickFolk at The Cabbage Patch\, Twickenham
+DESCRIPTION:Solo traditional guitar from the Kinnaris Quintet musician. Doors 19:45\, music 20:00.\nCost: £15.40 including fee\nTravel: Nearby high-value\nConfidence: High\nSource: https://wegottickets.com/f/33737
+URL:https://wegottickets.com/f/33737
+END:VEVENT
+BEGIN:VEVENT
 UID:e20270710@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Teddington Choral Society sings Mass in Blue
 DTSTART;TZID=Europe/London:20270710T193000
 DTEND;TZID=Europe/London:20270710T203000
@@ -3447,7 +3477,7 @@ URL:https://www.teddingtonchoral.co.uk/next-concert/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270710a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:London Barndance with Linda Game Band
 DTSTART;TZID=Europe/London:20270710T200000
 DTEND;TZID=Europe/London:20270710T230000
@@ -3457,7 +3487,7 @@ URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270828@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Food market in the Great Fountain Garden and cookery demonstrations at the Regina Kitchen
 DTSTART;TZID=Europe/London:20270828T100000
 DTEND;TZID=Europe/London:20270830T180000
@@ -3467,7 +3497,7 @@ URL:https://www.hrp.org.uk/hampton-court-palace/whats-on/hampton-court-palace-fo
 END:VEVENT
 BEGIN:VEVENT
 UID:e20270911a@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:London Barndance with Stomping Ground
 DTSTART;TZID=Europe/London:20270911T200000
 DTEND;TZID=Europe/London:20270911T230000
@@ -3477,7 +3507,7 @@ URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e20271009@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:London Barndance with Crooked
 DTSTART;TZID=Europe/London:20271009T200000
 DTEND;TZID=Europe/London:20271009T230000
@@ -3487,7 +3517,7 @@ URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e20271010mycb@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Middlesex Yeomanry Concert Band autumn concert
 DTSTART;TZID=Europe/London:20271010T150000
 DTEND;TZID=Europe/London:20271010T170000
@@ -3497,7 +3527,7 @@ URL:https://mycb.website/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20271113@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:London Barndance with Contrasaurus
 DTSTART;TZID=Europe/London:20271113T200000
 DTEND;TZID=Europe/London:20271113T230000
@@ -3507,7 +3537,7 @@ URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e20271204@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:London Barndance with Box of Frogs
 DTSTART;TZID=Europe/London:20271204T200000
 DTEND;TZID=Europe/London:20271204T230000
@@ -3517,7 +3547,7 @@ URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e20271212mycb@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Middlesex Yeomanry Concert Band winter concert
 DTSTART;TZID=Europe/London:20271212T150000
 DTEND;TZID=Europe/London:20271212T170000
@@ -3527,7 +3557,7 @@ URL:https://mycb.website/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20280312mycb@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Middlesex Yeomanry Concert Band Easter concert
 DTSTART;TZID=Europe/London:20280312T150000
 DTEND;TZID=Europe/London:20280312T170000
@@ -3537,7 +3567,7 @@ URL:https://mycb.website/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20280723mycb@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Middlesex Yeomanry Concert Band summer concert
 DTSTART;TZID=Europe/London:20280723T150000
 DTEND;TZID=Europe/London:20280723T170000
@@ -3547,7 +3577,7 @@ URL:https://mycb.website/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20281008mycb@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Middlesex Yeomanry Concert Band autumn concert
 DTSTART;TZID=Europe/London:20281008T150000
 DTEND;TZID=Europe/London:20281008T170000
@@ -3557,7 +3587,7 @@ URL:https://mycb.website/
 END:VEVENT
 BEGIN:VEVENT
 UID:e20281210mycb@surbiton-local-events
-DTSTAMP:20261207T064840Z
+DTSTAMP:20261209T072636Z
 SUMMARY:Middlesex Yeomanry Concert Band winter concert
 DTSTART;TZID=Europe/London:20281210T150000
 DTEND;TZID=Europe/London:20281210T170000

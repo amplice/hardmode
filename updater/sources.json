@@ -1273,7 +1273,10 @@
                              "checkFor":  [
                                               "Local chamber concerts and dated event pages with venue and times"
                                           ]
-                         }
+                         },
+                         {"name": "Save the World Club events", "url": "https://www.savetheworldclub.org/events", "checkFor": ["Family celebrations at The Circulatory and individual event times and bookings"]},
+                         {"name": "London Sacred Harp", "url": "https://londonsacredharp.org/upcoming-singings/", "checkFor": ["Public daytime singings and dated sessions near Waterloo"]},
+                         {"name": "Aurora Orchestra family events", "url": "https://www.auroraorchestra.com/live-events/?series=for-families", "checkFor": ["Age-specific storytelling concerts and session times for each performance date"]}
                      ],
     "searchQueries":  [
         "Kingston Music Service public open rehearsals 2026 2027 All Saints",
@@ -1452,6 +1455,9 @@
                       "Grey Court ebulletin Kingston Rotary Santa sleigh routes December public concerts",
                       "Euphonix forthcoming choir events Rose Cafe end of term concert Kingston carols",
                       "Middlesex Yeomanry Concert Band Hampton Hill public concerts choir carols",
-                      "Teddington Society other events Teddington Summer Music chamber concert"
+                      "Teddington Society other events Teddington Summer Music chamber concert",
+                      "Save the World Club Circulatory Kingston family festival music grotto",
+                      "London Sacred Harp upcoming singings Southwark Boxing Day Christian Harmony",
+                      "Aurora Orchestra Far Far Away Kings Place ages 0-5 performance times"
                      ]
 }

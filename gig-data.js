@@ -38,13 +38,13 @@ window.GIG_DATA = {
       "balfolk",
       "roots jazz"
     ],
-    "dateBasis": "2026-12-07",
+    "dateBasis": "2026-12-09",
     "counts": {
       "total": 339,
-      "upcoming": 339,
+      "upcoming": 331,
       "watchlist": 86
     },
-    "generated": "2026-12-07T06:48:43.777Z",
+    "generated": "2026-12-09T07:26:38.939Z",
     "genres": [
       "Afro-roots",
       "Americana",
@@ -160,7 +160,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-07 12:30",
       "travel": "Central London",
       "genresLabel": "New Orleans / trad jazz · swing",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -188,7 +188,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-07 16:00",
       "travel": "Central London",
       "genresLabel": "hot jazz · swing",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -215,7 +215,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-07 19:30",
       "travel": "Central London",
       "genresLabel": "swing",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -244,7 +244,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-07 21:00",
       "travel": "Central London",
       "genresLabel": "honky tonk · roots jazz · rhythm and blues",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -272,7 +272,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-08 16:00",
       "travel": "Central London",
       "genresLabel": "old-school country · honky tonk",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -299,7 +299,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-08 19:45",
       "travel": "Local (SW London)",
       "genresLabel": "English folk",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -326,7 +326,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-08 20:30",
       "travel": "Central London",
       "genresLabel": "Irish trad",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -354,7 +354,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-08 21:00",
       "travel": "Central London",
       "genresLabel": "New Orleans / trad jazz · blues",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
