@@ -3,7 +3,7 @@
     "title": "Gig Radar",
     "description": "Curated radar of traditional jazz, folk, Americana and related roots music around London and reachable from Surbiton.",
     "timezone": "Europe/London",
-    "updated": "2026-12-07",
+    "updated": "2026-12-10",
     "scope": "Greater London plus places easily reached by train from Surbiton (SW London hub + central London via Waterloo); occasional day-trips flagged with travel notes.",
     "genresTracked": [
       "hot jazz",
@@ -37,9 +37,9 @@
       "balfolk",
       "roots jazz"
     ],
-    "dateBasis": "2026-12-07",
+    "dateBasis": "2026-12-10",
     "counts": {
-      "upcoming": 339
+      "upcoming": 388
     }
   },
   "gigs": [
@@ -79,24 +79,6 @@
       "source": "Ronnie Scott's listings (Chrome-UA crawl)",
       "confidence": "verify",
       "note": "Lunchtime 13:30 shows Wed 2 – Wed 23 Dec; swing-era Christmas songbook, borderline cabaret."
-    },
-    {
-      "id": "g20261207-100club",
-      "date": "2026-12-07",
-      "endDate": null,
-      "time": "19:30",
-      "title": "Stompin' at the 100 Club — Malcolm Earle-Smith Swingin' All Stars",
-      "artist": "Malcolm Earle-Smith Swingin' All Stars",
-      "venue": "The 100 Club",
-      "area": "Soho, London",
-      "genres": [
-        "swing"
-      ],
-      "cost": "",
-      "url": "https://swingdanceuk.com/socials/special-events/",
-      "source": "swingdanceuk.com",
-      "confidence": "confirmed",
-      "note": "Swing-dance night; class 19:45, live band 20:45 & 21:45."
     },
     {
       "id": "g20261210-doolally",
@@ -576,24 +558,6 @@
       "note": "Confirmed live-band Lindy night, 19:00–23:00, with beginner taster and vintage DJs; band name not yet announced."
     },
     {
-      "id": "g20261208-celticsession",
-      "date": "2026-12-08",
-      "endDate": null,
-      "time": "20:30",
-      "title": "Traditional Irish & Celtic Session",
-      "artist": "Jamboree Celtic session musicians",
-      "venue": "Jamboree",
-      "area": "King's Cross, London",
-      "genres": [
-        "Irish trad"
-      ],
-      "cost": "Free",
-      "url": "https://www.jamboreevenue.co.uk/events/live-irish-and-celtic-folk-music-in-london-37/",
-      "source": "Jamboree",
-      "confidence": "confirmed",
-      "note": "Free weekly traditional Irish and Celtic session;"
-    },
-    {
       "id": "g20261220-fleetingparadise",
       "date": "2026-12-20",
       "endDate": null,
@@ -612,25 +576,6 @@
       "source": "Ewan Bleach Music / WeGotTickets",
       "confidence": "confirmed",
       "note": "Artist-promoted ticket page explicitly confirms music 12:30, doors 11:00, correcting the venue calendar's 12:15. Late-1920s/early-1930s territory-band jazz. All ages; family-calendar candidate."
-    },
-    {
-      "id": "g20261207-sarahspencer",
-      "date": "2026-12-07",
-      "endDate": null,
-      "time": "12:30",
-      "title": "Sarah Spencer's Transatlantic Jazz Band (lunchtime session)",
-      "artist": "Sarah Spencer's Transatlantic Jazz Band",
-      "venue": "The Spice of Life",
-      "area": "Soho, London",
-      "genres": [
-        "New Orleans / trad jazz",
-        "swing"
-      ],
-      "cost": "",
-      "url": "https://www.spiceoflifesoho.com/events",
-      "source": "The Spice of Life official events calendar",
-      "confidence": "confirmed",
-      "note": "Traditional-jazz specialist in the priority venue's Monday lunchtime series."
     },
     {
       "id": "g20261214-tjjohnsonspice",
@@ -1240,27 +1185,6 @@
       "source": "Swingland official Winter Swing Ball page",
       "confidence": "confirmed",
       "note": "Seven-piece vintage swing band and live-band Lindy dancing. Doors and recorded music 20:30; band sets 21:30 and 22:45, finishes 00:30. Prices rise after November; check the late journey home. No children."
-    },
-    {
-      "id": "g20261209-tjjohnson-jamboree",
-      "date": "2026-12-09",
-      "endDate": null,
-      "time": "15:00",
-      "title": "TJ Johnson's Peak of the Week",
-      "artist": "TJ Johnson",
-      "venue": "Jamboree",
-      "area": "King's Cross, London",
-      "genres": [
-        "swing",
-        "old-school country",
-        "blues",
-        "gospel"
-      ],
-      "cost": "Free / donations",
-      "url": "https://www.jamboreevenue.co.uk/upcoming-events/?pno=8",
-      "source": "Jamboree official dated listings",
-      "confidence": "confirmed",
-      "note": "Afternoon piano and vocals across vintage jazz, country, gospel and blues, 15:00-17:00. Explicit individual date in the venue programme; consistent with the existing residency rows."
     },
     {
       "id": "g20261231-brownboots-nye-cecilsharp",
@@ -1912,25 +1836,6 @@
       "note": "Solo bouzouki/guitar and songs from the Bellowhead/Faustus musician, including original material. Nearby established folk-club setting; under-25 door price advertised as £5."
     },
     {
-      "id": "g20261209-fidelio-morocco-bound",
-      "date": "2026-12-09",
-      "endDate": null,
-      "time": "19:00",
-      "title": "Jazz Manouche at Morocco Bound",
-      "artist": "Fidelio Hot Club",
-      "venue": "Morocco Bound Bermondsey",
-      "area": "Bermondsey, London",
-      "genres": [
-        "gypsy jazz",
-        "swing"
-      ],
-      "cost": "£12",
-      "url": "https://feverup.com/m/805505",
-      "source": "Morocco Bound / Fever",
-      "confidence": "confirmed",
-      "note": "Separately ticketed December date for Ray Rafols, Sol Grimshaw, Cornelius Corkery and Toby Yapp: Django/Grappelli classics and original arrangements. Event begins 19:00; individual set time unpublished. 18+."
-    },
-    {
       "id": "g20261216-winter-union-cecil-sharp",
       "date": "2026-12-16",
       "endDate": null,
@@ -2084,24 +1989,6 @@
       "note": "Acoustic guitar, vocals and harmonica exploring early Delta blues; the specific acoustic programme is the genre match. Ticket confirms 2027, doors 19:00, music 20:30 and all ages."
     },
     {
-      "id": "g20261208-jezlowecornerhouse",
-      "date": "2026-12-08",
-      "endDate": null,
-      "time": "19:45",
-      "title": "Jez Lowe & The Bad Pennies",
-      "artist": "Jez Lowe & The Bad Pennies",
-      "venue": "cornerHOUSE",
-      "area": "Surbiton",
-      "genres": [
-        "English folk"
-      ],
-      "cost": "£20",
-      "url": "https://www.thecornerhouse.org/event-details/folk-thecornerhouse-jez-lowe-the-bad-pennies",
-      "source": "Folk at the cornerHOUSE",
-      "confidence": "confirmed",
-      "note": "Northern English songs with fiddle, cittern and Northumbrian pipes. Strong traditional-rooted local concert; official selected performance gives 19:45."
-    },
-    {
       "id": "g20270116-breabachventdunord",
       "date": "2027-01-16",
       "endDate": null,
@@ -2210,26 +2097,6 @@
       "source": "Kings Place",
       "confidence": "confirmed",
       "note": "Cape Breton traditional duo, formerly of Coig, with fiddle and multi-instrumental accompaniment; retain the specific Cape Breton tradition in the note. Reachable via Waterloo and the Tube to King's Cross."
-    },
-    {
-      "id": "g20261207-daiprice-nightjar",
-      "date": "2026-12-07",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Dai Price with Al Dunn at Nightjar",
-      "artist": "Dai Price with Al Dunn",
-      "venue": "Nightjar",
-      "area": "Shoreditch, London",
-      "genres": [
-        "honky tonk",
-        "roots jazz",
-        "rhythm and blues"
-      ],
-      "cost": "?6 music cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/dai-price",
-      "source": "Nightjar official live calendar and event feed",
-      "confidence": "confirmed",
-      "note": "Vocals and piano exploring honky tonk, early jazz and rhythm and blues. Evening trip via Waterloo and onward Tube; check last trains. Calendar checked 29 October 2026."
     },
     {
       "id": "g20261211-aishakhan-nightjar",
@@ -2491,25 +2358,6 @@
       "note": "Song workshop followed by an acoustic traditional-music jam drawing on several folk traditions. Listeners welcome. Dated calendar and event header agree; recycled seasonal copy is not used as programme evidence."
     },
     {
-      "id": "g20261208-dompipkin-nightjar",
-      "date": "2026-12-08",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Dom Pipkin",
-      "artist": "Dom Pipkin",
-      "venue": "Nightjar",
-      "area": "Shoreditch, London",
-      "genres": [
-        "New Orleans / trad jazz",
-        "blues"
-      ],
-      "cost": "GBP6 cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/dom-pipkin-duo",
-      "source": "Nightjar official live Squarespace calendar",
-      "confidence": "confirmed",
-      "note": "New Orleans piano drawing on Professor Longhair and James Booker alongside original songs; includes blues and funk. Cocktail-bar setting; drinks are additional."
-    },
-    {
       "id": "g20270113-benmartyn-nightjar",
       "date": "2027-01-13",
       "endDate": null,
@@ -2563,24 +2411,6 @@
       "source": "Nightjar official live Squarespace calendar",
       "confidence": "confirmed",
       "note": "Live speakeasy swing, including classic repertoire and swing revival material. Main set 21:00; optional midnight late set costs extra. Cocktail-bar setting; drinks are additional."
-    },
-    {
-      "id": "g20261209-galleryquire-stgeorges",
-      "date": "2026-12-09",
-      "endDate": null,
-      "time": "19:00",
-      "title": "London Gallery Quire Christmas Concert",
-      "artist": "London Gallery Quire",
-      "venue": "St George's German Lutheran Church",
-      "area": "Whitechapel, London",
-      "genres": [
-        "English folk"
-      ],
-      "cost": "",
-      "url": "https://lgq.org.uk/diary-of-events",
-      "source": "London Gallery Quire official diary and homepage",
-      "confidence": "confirmed",
-      "note": "West Gallery hymns, psalmody and village-carol tradition of Georgian England, performed by voices and acoustic instruments. Artist homepage confirms 19:00; admission price not yet published. Reachable via Waterloo and the Underground to Aldgate East."
     },
     {
       "id": "g20261211-paprika-jamboree",
@@ -3487,24 +3317,6 @@
       "source": "Barbican",
       "confidence": "confirmed",
       "note": "Rare London performance of Bulgarian traditional vocal repertoire and new Georgi Andreev compositions with string quartet."
-    },
-    {
-      "id": "g20261209-collierswoodshanties",
-      "date": "2026-12-09",
-      "endDate": null,
-      "time": "19:00",
-      "title": "Shanty Singers of Colliers Wood",
-      "artist": "Colliers Wood Shanty Singers",
-      "venue": "The Golden Hinde",
-      "area": "Bankside, London",
-      "genres": [
-        "English folk"
-      ],
-      "cost": "£10 + booking fee",
-      "url": "https://www.goldenhinde.co.uk/whats-on/10-music/665-shanty-singers-of-colliers-wood-this-december",
-      "source": "The Golden Hinde",
-      "confidence": "confirmed",
-      "note": "Three acoustic sets of traditional sea shanties, with chorus sheets for joining in. Venue lists the evening from 19:00."
     },
     {
       "id": "g20261212-coryboro",
@@ -5600,44 +5412,6 @@
       "note": "Ulster songs and tunes arranged for voice, fiddle, harmonium and cello. Doors 19:30."
     },
     {
-      "id": "g20261207-honeyboulton-boheme",
-      "date": "2026-12-07",
-      "endDate": null,
-      "time": "16:00",
-      "title": "Honey Bunny Boulton",
-      "artist": "Honey Bunny Boulton",
-      "venue": "Café Bohème",
-      "area": "Soho, London",
-      "genres": [
-        "hot jazz",
-        "swing"
-      ],
-      "cost": "",
-      "url": "https://www.cafeboheme.co.uk/live-music",
-      "source": "Café Bohème December 2026 programme",
-      "confidence": "confirmed",
-      "note": "The venue bills this as a set of early jazz."
-    },
-    {
-      "id": "g20261208-domglynn-boheme",
-      "date": "2026-12-08",
-      "endDate": null,
-      "time": "16:00",
-      "title": "Dom Glynn",
-      "artist": "Dom Glynn",
-      "venue": "Café Bohème",
-      "area": "Soho, London",
-      "genres": [
-        "old-school country",
-        "honky tonk"
-      ],
-      "cost": "",
-      "url": "https://www.cafeboheme.co.uk/live-music",
-      "source": "Café Bohème December 2026 programme",
-      "confidence": "confirmed",
-      "note": "Solo billing for the country singer, with two-step and rockabilly on the programme."
-    },
-    {
       "id": "g20261210-errollinton-boheme",
       "date": "2026-12-10",
       "endDate": null,
@@ -6167,24 +5941,6 @@
       "note": "Anniversary folk-club night with returning performers. The advertised time is doors."
     },
     {
-      "id": "g20261209-bruntnell-lamb",
-      "date": "2026-12-09",
-      "endDate": null,
-      "time": "19:30",
-      "title": "Peter Bruntnell",
-      "artist": "Peter Bruntnell",
-      "venue": "The Lamb",
-      "area": "Surbiton",
-      "genres": [
-        "Americana"
-      ],
-      "cost": "",
-      "url": "https://www.facebook.com/events/1191815013410690/",
-      "source": "The Lamb Facebook event",
-      "confidence": "verify",
-      "note": "The venue lists Bruntnell at its Brighton Road address. The biography on the card also describes an older Sutton show. Check with The Lamb before travelling."
-    },
-    {
       "id": "g20261210-bookshopfolk",
       "date": "2026-12-10",
       "endDate": null,
@@ -6350,6 +6106,1155 @@
       "source": "TwickFolk organiser ticket",
       "confidence": "confirmed",
       "note": "Solo show from the Glasgow-based traditional guitarist and member of Kinnaris Quintet. Doors 19:45."
+    },
+    {
+      "id": "g20270102-balkanromajam",
+      "date": "2027-01-02",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Balkan and Roma Jam",
+      "artist": "Members of shunTA!",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-13/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Guided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00."
+    },
+    {
+      "id": "g20270110-prospective",
+      "date": "2027-01-10",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Afternoon Show: Swing With The Prospective Collective",
+      "artist": "Prospective Collective",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "swing"
+      ],
+      "cost": "Free / donations",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-26/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Small-band vintage swing from 15:00 to 17:00."
+    },
+    {
+      "id": "g20270116-flotsam",
+      "date": "2027-01-16",
+      "endDate": null,
+      "time": "13:30",
+      "title": "Afternoon Show: Flotsam Folk Sessions",
+      "artist": "Flotsam Sessions",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-10/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Song workshop followed by an acoustic jam drawing on British, Balkan and Middle Eastern traditions."
+    },
+    {
+      "id": "g20270117-prospective",
+      "date": "2027-01-17",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Afternoon Show: Swing With The Prospective Collective",
+      "artist": "Prospective Collective",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "swing"
+      ],
+      "cost": "Free / donations",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-27/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Small-band vintage swing from 15:00 to 17:00."
+    },
+    {
+      "id": "g20270117-doolally",
+      "date": "2027-01-17",
+      "endDate": null,
+      "time": "16:00",
+      "title": "Doolally Tap at The Ivy House",
+      "artist": "Doolally Tap",
+      "venue": "The Ivy House",
+      "area": "Nunhead, London",
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "Free",
+      "url": "https://www.doolallytap.net/go/events/6840044?feature_id=99258&occurrence_id=791502210&popup=1",
+      "source": "Doolally Tap official gig diary",
+      "confidence": "confirmed",
+      "note": "Free afternoon New Orleans jazz. The pub welcomes accompanied children until 20:00."
+    },
+    {
+      "id": "g20270118-fidelio",
+      "date": "2027-01-18",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Django at the Cafe",
+      "artist": "Ray Rafols, Cornelius Corkery, Sol Grimshaw and Toby Yapp",
+      "venue": "Fidelio Cafe",
+      "area": "Clerkenwell, London",
+      "genres": [
+        "gypsy jazz",
+        "swing"
+      ],
+      "cost": "£25",
+      "url": "https://www.fideliocafe.com/whats-on/django-at-the-cafe-10-august-9nf22-995zy-7hjb4-ssz77",
+      "source": "Fidelio Cafe",
+      "confidence": "confirmed",
+      "note": "Violin, two guitars and bass play Hot Club swing downstairs. One ticket covers the 19:30 and 20:30 sets."
+    },
+    {
+      "id": "g20270124-prospective",
+      "date": "2027-01-24",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Afternoon Show: Swing With The Prospective Collective",
+      "artist": "Prospective Collective",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "swing"
+      ],
+      "cost": "Free / donations",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-28/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Small-band vintage swing from 15:00 to 17:00."
+    },
+    {
+      "id": "g20270130-klezjammers",
+      "date": "2027-01-30",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Klezmer Jam!",
+      "artist": "The Klezjammers",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Klezmer tunes and Yiddish songs until 17:00. Families can listen or dance."
+    },
+    {
+      "id": "g20270131-prospective",
+      "date": "2027-01-31",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Afternoon Show: Swing With The Prospective Collective",
+      "artist": "Prospective Collective",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "swing"
+      ],
+      "cost": "Free / donations",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-29/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Small-band vintage swing from 15:00 to 17:00."
+    },
+    {
+      "id": "g20270206-balkanromajam",
+      "date": "2027-02-06",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Balkan and Roma Jam",
+      "artist": "Members of shunTA!",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-14/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Guided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00."
+    },
+    {
+      "id": "g20270207-prospective",
+      "date": "2027-02-07",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Afternoon Show: Swing With The Prospective Collective",
+      "artist": "Prospective Collective",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "swing"
+      ],
+      "cost": "Free / donations",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-30/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Small-band vintage swing from 15:00 to 17:00."
+    },
+    {
+      "id": "g20270214-prospective",
+      "date": "2027-02-14",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Afternoon Show: Swing With The Prospective Collective",
+      "artist": "Prospective Collective",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "swing"
+      ],
+      "cost": "Free / donations",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-31/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Small-band vintage swing from 15:00 to 17:00."
+    },
+    {
+      "id": "g20270214-doolally",
+      "date": "2027-02-14",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Doolally Tap at Colchester Jazz Club",
+      "artist": "Doolally Tap",
+      "venue": "Marks Tey Parish Hall",
+      "area": "Marks Tey, Essex",
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "",
+      "url": "https://www.doolallytap.net/go/events/6840051?feature_id=99258&occurrence_id=791502229&popup=1",
+      "source": "Doolally Tap official gig diary",
+      "confidence": "confirmed",
+      "note": "For this evening trip, cross London to Liverpool Street for Marks Tey and check the last train home. Tickets on the door."
+    },
+    {
+      "id": "g20270220-flotsam",
+      "date": "2027-02-20",
+      "endDate": null,
+      "time": "13:30",
+      "title": "Afternoon Show: Flotsam Folk Sessions",
+      "artist": "Flotsam Sessions",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-11/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Song workshop followed by an acoustic jam drawing on British, Balkan and Middle Eastern traditions."
+    },
+    {
+      "id": "g20270221-prospective",
+      "date": "2027-02-21",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Afternoon Show: Swing With The Prospective Collective",
+      "artist": "Prospective Collective",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "swing"
+      ],
+      "cost": "Free / donations",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-32/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Small-band vintage swing from 15:00 to 17:00."
+    },
+    {
+      "id": "g20270221-doolally",
+      "date": "2027-02-21",
+      "endDate": null,
+      "time": "16:00",
+      "title": "Doolally Tap at The Ivy House",
+      "artist": "Doolally Tap",
+      "venue": "The Ivy House",
+      "area": "Nunhead, London",
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "Free",
+      "url": "https://www.doolallytap.net/go/events/6840044?feature_id=99258&occurrence_id=791502211&popup=1",
+      "source": "Doolally Tap official gig diary",
+      "confidence": "confirmed",
+      "note": "Free afternoon New Orleans jazz. The pub welcomes accompanied children until 20:00."
+    },
+    {
+      "id": "g20270222-fidelio",
+      "date": "2027-02-22",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Django at the Cafe",
+      "artist": "Ray Rafols, Cornelius Corkery, Sol Grimshaw and Toby Yapp",
+      "venue": "Fidelio Cafe",
+      "area": "Clerkenwell, London",
+      "genres": [
+        "gypsy jazz",
+        "swing"
+      ],
+      "cost": "£25",
+      "url": "https://www.fideliocafe.com/whats-on/django-at-the-cafe-10-august-9nf22-995zy-7hjb4-ssz77-4ftma",
+      "source": "Fidelio Cafe",
+      "confidence": "confirmed",
+      "note": "Violin, two guitars and bass play Hot Club swing downstairs. One ticket covers the 19:30 and 20:30 sets."
+    },
+    {
+      "id": "g20270227-klezjammers",
+      "date": "2027-02-27",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Klezmer Jam!",
+      "artist": "The Klezjammers",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-2/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Klezmer tunes and Yiddish songs until 17:00. Families can listen or dance."
+    },
+    {
+      "id": "g20270228-prospective",
+      "date": "2027-02-28",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Afternoon Show: Swing With The Prospective Collective",
+      "artist": "Prospective Collective",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "swing"
+      ],
+      "cost": "Free / donations",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-33/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Small-band vintage swing from 15:00 to 17:00."
+    },
+    {
+      "id": "g20270306-balkanromajam",
+      "date": "2027-03-06",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Balkan and Roma Jam",
+      "artist": "Members of shunTA!",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-15/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Guided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00."
+    },
+    {
+      "id": "g20270311-doolally",
+      "date": "2027-03-11",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Doolally Tap at Sidcup Jazz Club",
+      "artist": "Doolally Tap",
+      "venue": "Footscray Social Club",
+      "area": "Sidcup, Kent",
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "",
+      "url": "https://www.doolallytap.net/go/events/6840046?feature_id=99258&occurrence_id=791502220&popup=1",
+      "source": "Doolally Tap official gig diary",
+      "confidence": "confirmed",
+      "note": "Take Southeastern from Waterloo East to Sidcup, then allow time for the bus to Foots Cray. Tickets on the door."
+    },
+    {
+      "id": "g20270320-flotsam",
+      "date": "2027-03-20",
+      "endDate": null,
+      "time": "13:30",
+      "title": "Afternoon Show: Flotsam Folk Sessions",
+      "artist": "Flotsam Sessions",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-12/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Song workshop followed by an acoustic jam drawing on British, Balkan and Middle Eastern traditions."
+    },
+    {
+      "id": "g20270321-doolally",
+      "date": "2027-03-21",
+      "endDate": null,
+      "time": "16:00",
+      "title": "Doolally Tap at The Ivy House",
+      "artist": "Doolally Tap",
+      "venue": "The Ivy House",
+      "area": "Nunhead, London",
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "Free",
+      "url": "https://www.doolallytap.net/go/events/6840044?feature_id=99258&occurrence_id=791502212&popup=1",
+      "source": "Doolally Tap official gig diary",
+      "confidence": "confirmed",
+      "note": "Free afternoon New Orleans jazz. The pub welcomes accompanied children until 20:00."
+    },
+    {
+      "id": "g20270322-fidelio",
+      "date": "2027-03-22",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Django at the Cafe",
+      "artist": "Ray Rafols, Cornelius Corkery, Sol Grimshaw and Toby Yapp",
+      "venue": "Fidelio Cafe",
+      "area": "Clerkenwell, London",
+      "genres": [
+        "gypsy jazz",
+        "swing"
+      ],
+      "cost": "£25",
+      "url": "https://www.fideliocafe.com/whats-on/django-at-the-cafe-10-august-9nf22-995zy-7hjb4-ssz77-4ftma-fcd5b",
+      "source": "Fidelio Cafe",
+      "confidence": "confirmed",
+      "note": "Violin, two guitars and bass play Hot Club swing downstairs. One ticket covers the 19:30 and 20:30 sets."
+    },
+    {
+      "id": "g20270327-klezjammers",
+      "date": "2027-03-27",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Klezmer Jam!",
+      "artist": "The Klezjammers",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-3/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Klezmer tunes and Yiddish songs until 17:00. Families can listen or dance."
+    },
+    {
+      "id": "g20270403-balkanromajam",
+      "date": "2027-04-03",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Balkan and Roma Jam",
+      "artist": "Members of shunTA!",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-16/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Guided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00."
+    },
+    {
+      "id": "g20270417-flotsam",
+      "date": "2027-04-17",
+      "endDate": null,
+      "time": "13:30",
+      "title": "Afternoon Show: Flotsam Folk Sessions",
+      "artist": "Flotsam Sessions",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-13/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Song workshop followed by an acoustic jam drawing on British, Balkan and Middle Eastern traditions."
+    },
+    {
+      "id": "g20270418-doolally",
+      "date": "2027-04-18",
+      "endDate": null,
+      "time": "16:00",
+      "title": "Doolally Tap at The Ivy House",
+      "artist": "Doolally Tap",
+      "venue": "The Ivy House",
+      "area": "Nunhead, London",
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "Free",
+      "url": "https://www.doolallytap.net/go/events/6840044?feature_id=99258&occurrence_id=791502213&popup=1",
+      "source": "Doolally Tap official gig diary",
+      "confidence": "confirmed",
+      "note": "Free afternoon New Orleans jazz. The pub welcomes accompanied children until 20:00."
+    },
+    {
+      "id": "g20270424-klezjammers",
+      "date": "2027-04-24",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Klezmer Jam!",
+      "artist": "The Klezjammers",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-4/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Klezmer tunes and Yiddish songs until 17:00. Families can listen or dance."
+    },
+    {
+      "id": "g20270501-balkanromajam",
+      "date": "2027-05-01",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Balkan and Roma Jam",
+      "artist": "Members of shunTA!",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-17/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Guided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00."
+    },
+    {
+      "id": "g20270515-flotsam",
+      "date": "2027-05-15",
+      "endDate": null,
+      "time": "13:30",
+      "title": "Afternoon Show: Flotsam Folk Sessions",
+      "artist": "Flotsam Sessions",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-14/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Song workshop followed by an acoustic jam drawing on British, Balkan and Middle Eastern traditions."
+    },
+    {
+      "id": "g20270529-klezjammers",
+      "date": "2027-05-29",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Klezmer Jam!",
+      "artist": "The Klezjammers",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-5/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Klezmer tunes and Yiddish songs until 17:00. Families can listen or dance."
+    },
+    {
+      "id": "g20270603-doolally",
+      "date": "2027-06-03",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Doolally Tap at Sidcup Jazz Club",
+      "artist": "Doolally Tap",
+      "venue": "Footscray Social Club",
+      "area": "Sidcup, Kent",
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "",
+      "url": "https://www.doolallytap.net/go/events/6840047?feature_id=99258&occurrence_id=791502222&popup=1",
+      "source": "Doolally Tap official gig diary",
+      "confidence": "confirmed",
+      "note": "Take Southeastern from Waterloo East to Sidcup, then allow time for the bus to Foots Cray. Tickets on the door."
+    },
+    {
+      "id": "g20270604-seasongsessions",
+      "date": "2027-06-04",
+      "endDate": null,
+      "time": "19:00",
+      "title": "Sea Song Sessions: Turn Again Home",
+      "artist": "Jon Boden, Seth Lakeman, Ben Nicholls, Emily Portman and Jack Rutter",
+      "venue": "Union Chapel",
+      "area": "Islington, London",
+      "genres": [
+        "British folk"
+      ],
+      "cost": "",
+      "url": "https://go.crosstownconcerts.com/sea-song-sessions-2027/london",
+      "source": "Crosstown Concerts",
+      "confidence": "confirmed",
+      "note": "Maritime ballads, hymns and new songs from the five-piece folk ensemble. Doors at 19:00. Ages 14+, with an adult required for under-16s."
+    },
+    {
+      "id": "g20270605-balkanromajam",
+      "date": "2027-06-05",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Balkan and Roma Jam",
+      "artist": "Members of shunTA!",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-18/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Guided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00."
+    },
+    {
+      "id": "g20270619-flotsam",
+      "date": "2027-06-19",
+      "endDate": null,
+      "time": "13:30",
+      "title": "Afternoon Show: Flotsam Folk Sessions",
+      "artist": "Flotsam Sessions",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-15/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Song workshop followed by an acoustic jam drawing on British, Balkan and Middle Eastern traditions."
+    },
+    {
+      "id": "g20270626-klezjammers",
+      "date": "2027-06-26",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Klezmer Jam!",
+      "artist": "The Klezjammers",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-6/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Klezmer tunes and Yiddish songs until 17:00. Families can listen or dance."
+    },
+    {
+      "id": "g20270703-balkanromajam",
+      "date": "2027-07-03",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Balkan and Roma Jam",
+      "artist": "Members of shunTA!",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-19/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Guided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00."
+    },
+    {
+      "id": "g20270717-flotsam",
+      "date": "2027-07-17",
+      "endDate": null,
+      "time": "13:30",
+      "title": "Afternoon Show: Flotsam Folk Sessions",
+      "artist": "Flotsam Sessions",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-16/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Song workshop followed by an acoustic jam drawing on British, Balkan and Middle Eastern traditions."
+    },
+    {
+      "id": "g20270731-klezjammers",
+      "date": "2027-07-31",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Klezmer Jam!",
+      "artist": "The Klezjammers",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-7/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Klezmer tunes and Yiddish songs until 17:00. Families can listen or dance."
+    },
+    {
+      "id": "g20270807-balkanromajam",
+      "date": "2027-08-07",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Balkan and Roma Jam",
+      "artist": "Members of shunTA!",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-20/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Guided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00."
+    },
+    {
+      "id": "g20270815-doolally",
+      "date": "2027-08-15",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Doolally Tap at Riverside Jazz Club",
+      "artist": "Doolally Tap",
+      "venue": "Dunton Green Social Club",
+      "area": "Dunton Green, Kent",
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "",
+      "url": "https://www.doolallytap.net/go/events/6840053?feature_id=99258&occurrence_id=791502233&popup=1",
+      "source": "Doolally Tap official gig diary",
+      "confidence": "confirmed",
+      "note": "Afternoon day trip via London Bridge and Sevenoaks. Check Sunday connections to Dunton Green. Tickets on the door."
+    },
+    {
+      "id": "g20270821-flotsam",
+      "date": "2027-08-21",
+      "endDate": null,
+      "time": "13:30",
+      "title": "Afternoon Show: Flotsam Folk Sessions",
+      "artist": "Flotsam Sessions",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-17/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Song workshop followed by an acoustic jam drawing on British, Balkan and Middle Eastern traditions."
+    },
+    {
+      "id": "g20270828-klezjammers",
+      "date": "2027-08-28",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Klezmer Jam!",
+      "artist": "The Klezjammers",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-8/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Klezmer tunes and Yiddish songs until 17:00. Families can listen or dance."
+    },
+    {
+      "id": "g20270904-balkanromajam",
+      "date": "2027-09-04",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Balkan and Roma Jam",
+      "artist": "Members of shunTA!",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-21/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Guided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00."
+    },
+    {
+      "id": "g20270916-doolally",
+      "date": "2027-09-16",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Doolally Tap at Sidcup Jazz Club",
+      "artist": "Doolally Tap",
+      "venue": "Footscray Social Club",
+      "area": "Sidcup, Kent",
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "",
+      "url": "https://www.doolallytap.net/go/events/6840048?feature_id=99258&occurrence_id=791502224&popup=1",
+      "source": "Doolally Tap official gig diary",
+      "confidence": "confirmed",
+      "note": "Take Southeastern from Waterloo East to Sidcup, then allow time for the bus to Foots Cray. Tickets on the door."
+    },
+    {
+      "id": "g20270918-flotsam",
+      "date": "2027-09-18",
+      "endDate": null,
+      "time": "13:30",
+      "title": "Afternoon Show: Flotsam Folk Sessions",
+      "artist": "Flotsam Sessions",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-18/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Song workshop followed by an acoustic jam drawing on British, Balkan and Middle Eastern traditions."
+    },
+    {
+      "id": "g20270919-doolally",
+      "date": "2027-09-19",
+      "endDate": null,
+      "time": "16:00",
+      "title": "Doolally Tap at The Ivy House",
+      "artist": "Doolally Tap",
+      "venue": "The Ivy House",
+      "area": "Nunhead, London",
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "Free",
+      "url": "https://www.doolallytap.net/go/events/6840045?feature_id=99258&occurrence_id=791502215&popup=1",
+      "source": "Doolally Tap official gig diary",
+      "confidence": "confirmed",
+      "note": "Free afternoon New Orleans jazz. The pub welcomes accompanied children until 20:00."
+    },
+    {
+      "id": "g20270925-klezjammers",
+      "date": "2027-09-25",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Klezmer Jam!",
+      "artist": "The Klezjammers",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-9/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Klezmer tunes and Yiddish songs until 17:00. Families can listen or dance."
+    },
+    {
+      "id": "g20271002-balkanromajam",
+      "date": "2027-10-02",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Balkan and Roma Jam",
+      "artist": "Members of shunTA!",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-22/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Guided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00."
+    },
+    {
+      "id": "g20271016-flotsam",
+      "date": "2027-10-16",
+      "endDate": null,
+      "time": "13:30",
+      "title": "Afternoon Show: Flotsam Folk Sessions",
+      "artist": "Flotsam Sessions",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-19/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Song workshop followed by an acoustic jam drawing on British, Balkan and Middle Eastern traditions."
+    },
+    {
+      "id": "g20271017-doolally",
+      "date": "2027-10-17",
+      "endDate": null,
+      "time": "16:00",
+      "title": "Doolally Tap at The Ivy House",
+      "artist": "Doolally Tap",
+      "venue": "The Ivy House",
+      "area": "Nunhead, London",
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "Free",
+      "url": "https://www.doolallytap.net/go/events/6840045?feature_id=99258&occurrence_id=791502216&popup=1",
+      "source": "Doolally Tap official gig diary",
+      "confidence": "confirmed",
+      "note": "Free afternoon New Orleans jazz. The pub welcomes accompanied children until 20:00."
+    },
+    {
+      "id": "g20271024-doolally",
+      "date": "2027-10-24",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Doolally Tap at Colchester Jazz Club",
+      "artist": "Doolally Tap",
+      "venue": "Marks Tey Parish Hall",
+      "area": "Marks Tey, Essex",
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "",
+      "url": "https://www.doolallytap.net/go/events/6840052?feature_id=99258&occurrence_id=791502231&popup=1",
+      "source": "Doolally Tap official gig diary",
+      "confidence": "confirmed",
+      "note": "For this evening trip, cross London to Liverpool Street for Marks Tey and check the last train home. Tickets on the door."
+    },
+    {
+      "id": "g20271030-klezjammers",
+      "date": "2027-10-30",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Klezmer Jam!",
+      "artist": "The Klezjammers",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-10/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Klezmer tunes and Yiddish songs until 17:00. Families can listen or dance."
+    },
+    {
+      "id": "g20271106-balkanromajam",
+      "date": "2027-11-06",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Balkan and Roma Jam",
+      "artist": "Members of shunTA!",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-23/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Guided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00."
+    },
+    {
+      "id": "g20271120-flotsam",
+      "date": "2027-11-20",
+      "endDate": null,
+      "time": "13:30",
+      "title": "Afternoon Show: Flotsam Folk Sessions",
+      "artist": "Flotsam Sessions",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-20/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Song workshop followed by an acoustic jam drawing on British, Balkan and Middle Eastern traditions."
+    },
+    {
+      "id": "g20271121-doolally",
+      "date": "2027-11-21",
+      "endDate": null,
+      "time": "16:00",
+      "title": "Doolally Tap at The Ivy House",
+      "artist": "Doolally Tap",
+      "venue": "The Ivy House",
+      "area": "Nunhead, London",
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "Free",
+      "url": "https://www.doolallytap.net/go/events/6840045?feature_id=99258&occurrence_id=791502217&popup=1",
+      "source": "Doolally Tap official gig diary",
+      "confidence": "confirmed",
+      "note": "Free afternoon New Orleans jazz. The pub welcomes accompanied children until 20:00."
+    },
+    {
+      "id": "g20271127-klezjammers",
+      "date": "2027-11-27",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Klezmer Jam!",
+      "artist": "The Klezjammers",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-11/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Klezmer tunes and Yiddish songs until 17:00. Families can listen or dance."
+    },
+    {
+      "id": "g20271204-balkanromajam",
+      "date": "2027-12-04",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Afternoon Show: Balkan and Roma Jam",
+      "artist": "Members of shunTA!",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-24/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Guided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00."
+    },
+    {
+      "id": "g20271216-doolally",
+      "date": "2027-12-16",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Doolally Tap at Sidcup Jazz Club",
+      "artist": "Doolally Tap",
+      "venue": "Footscray Social Club",
+      "area": "Sidcup, Kent",
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "",
+      "url": "https://www.doolallytap.net/go/events/6840050?feature_id=99258&occurrence_id=791502227&popup=1",
+      "source": "Doolally Tap official gig diary",
+      "confidence": "confirmed",
+      "note": "Take Southeastern from Waterloo East to Sidcup, then allow time for the bus to Foots Cray. Tickets on the door."
+    },
+    {
+      "id": "g20271218-flotsam",
+      "date": "2027-12-18",
+      "endDate": null,
+      "time": "13:30",
+      "title": "Afternoon Show: Flotsam Folk Sessions",
+      "artist": "Flotsam Sessions",
+      "venue": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Free",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-21/",
+      "source": "Jamboree",
+      "confidence": "confirmed",
+      "note": "Song workshop followed by an acoustic jam drawing on British, Balkan and Middle Eastern traditions."
+    },
+    {
+      "id": "g20271219-doolally",
+      "date": "2027-12-19",
+      "endDate": null,
+      "time": "16:00",
+      "title": "Doolally Tap at The Ivy House",
+      "artist": "Doolally Tap",
+      "venue": "The Ivy House",
+      "area": "Nunhead, London",
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "Free",
+      "url": "https://www.doolallytap.net/go/events/6840045?feature_id=99258&occurrence_id=791502218&popup=1",
+      "source": "Doolally Tap official gig diary",
+      "confidence": "confirmed",
+      "note": "Free afternoon New Orleans jazz. The pub welcomes accompanied children until 20:00."
     }
   ],
   "watchlist": [

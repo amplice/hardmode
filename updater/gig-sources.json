@@ -314,6 +314,7 @@
     }
   ],
   "keyVenues": [
+    { "name": "Union Chapel", "area": "Islington, London", "genres": ["British folk", "Scottish folk", "Irish trad"], "url": "https://unionchapel.org.uk/whats-on", "note": "Cross-check traditional touring bills with the promoter's dated London ticket page. Sea Song Sessions on 4 June 2027 was confirmed by both the venue and Crosstown Concerts. Apply the destination threshold." },
     {"name": "The Guildford Institute GI Music Lounge", "area": "Guildford, Surrey", "genres": ["English folk", "British folk"], "url": "https://www.guildford-institute.org.uk/events/category/music-lounge/", "note": "Check individual Music Lounge bills for traditional repertoire and distinguish doors from music. Ward Street is reachable on foot from Guildford station."},
     { "name": "Cajunbarn at Lewes Con Club", "area": "Lewes, East Sussex", "genres": ["cajun", "zydeco"], "url": "https://www.eventbrite.co.uk/o/17087941099", "note": "The promoter's current tickets give the band start and price. Its standalone website still displays older concerts." },
     {
@@ -646,6 +647,9 @@
     }
   ],
   "searchQueries": [
+    "site:go.crosstownconcerts.com London maritime ballads traditional folk tour",
+    "site:fideliocafe.com/whats-on \"Django at the Cafe\" 2027",
+    "Hot Club of Cowtown 30th anniversary London South East 2027",
     "site:guildford-institute.org.uk/event \"Music Lounge\" traditional folk",
     "London Sacred Harp outreach singing Cafe OTO Southwark Christian Harmony dates",
     "Cajunbarn Lewes Con Club Eventbrite fiddle accordion dance",

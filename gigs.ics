@@ -7,7 +7,7 @@ X-WR-CALNAME:Gig Radar
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 UID:g20261201-longlostfrets@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261201T120000
 SUMMARY:Long Lost Frets (feat. rotating vocalists) — Christmas Jazz Lunch with Long Lost Frets
 LOCATION:Boisdale of Belgravia\, Belgravia\, London
@@ -16,7 +16,7 @@ URL:https://boisdaletickets.co.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261202-safir@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261202T133000
 SUMMARY:Jamie Safir band — Christmas in New York with Jamie Safir (lunchtime residency)
 LOCATION:Ronnie Scott's\, Soho\, London
@@ -24,53 +24,8 @@ DESCRIPTION:Genres: swing\nLunchtime 13:30 shows Wed 2 – Wed 23 Dec\; swing-er
 URL:https://www.ronniescotts.co.uk/find-a-show
 END:VEVENT
 BEGIN:VEVENT
-UID:g20261209-tjjohnson-jamboree@local-events-gig-radar
-DTSTAMP:20261209T000000Z
-DTSTART:20261209T150000
-SUMMARY:TJ Johnson — TJ Johnson's Peak of the Week
-LOCATION:Jamboree\, King's Cross\, London
-DESCRIPTION:Genres: swing · old-school country · blues · gospel\nCost: Free / donations\nAfternoon piano and vocals across vintage jazz\, country\, gospel and blues\, 15:00-17:00. Explicit individual date in the venue programme\; consistent with the existing residency rows.\nhttps://www.jamboreevenue.co.uk/upcoming-events/?pno=8
-URL:https://www.jamboreevenue.co.uk/upcoming-events/?pno=8
-END:VEVENT
-BEGIN:VEVENT
-UID:g20261209-fidelio-morocco-bound@local-events-gig-radar
-DTSTAMP:20261209T000000Z
-DTSTART:20261209T190000
-SUMMARY:Fidelio Hot Club — Jazz Manouche at Morocco Bound
-LOCATION:Morocco Bound Bermondsey\, Bermondsey\, London
-DESCRIPTION:Genres: gypsy jazz · swing\nCost: £12\nSeparately ticketed December date for Ray Rafols\, Sol Grimshaw\, Cornelius Corkery and Toby Yapp: Django/Grappelli classics and original arrangements. Event begins 19:00\; individual set time unpublished. 18+.\nhttps://feverup.com/m/805505
-URL:https://feverup.com/m/805505
-END:VEVENT
-BEGIN:VEVENT
-UID:g20261209-galleryquire-stgeorges@local-events-gig-radar
-DTSTAMP:20261209T000000Z
-DTSTART:20261209T190000
-SUMMARY:London Gallery Quire — London Gallery Quire Christmas Concert
-LOCATION:St George's German Lutheran Church\, Whitechapel\, London
-DESCRIPTION:Genres: English folk\nWest Gallery hymns\, psalmody and village-carol tradition of Georgian England\, performed by voices and acoustic instruments. Artist homepage confirms 19:00\; admission price not yet published. Reachable via Waterloo and the Underground to Aldgate East.\nhttps://lgq.org.uk/diary-of-events
-URL:https://lgq.org.uk/diary-of-events
-END:VEVENT
-BEGIN:VEVENT
-UID:g20261209-collierswoodshanties@local-events-gig-radar
-DTSTAMP:20261209T000000Z
-DTSTART:20261209T190000
-SUMMARY:Colliers Wood Shanty Singers — Shanty Singers of Colliers Wood
-LOCATION:The Golden Hinde\, Bankside\, London
-DESCRIPTION:Genres: English folk\nCost: £10 + booking fee\nThree acoustic sets of traditional sea shanties\, with chorus sheets for joining in. Venue lists the evening from 19:00.\nhttps://www.goldenhinde.co.uk/whats-on/10-music/665-shanty-singers-of-colliers-wood-this-december
-URL:https://www.goldenhinde.co.uk/whats-on/10-music/665-shanty-singers-of-colliers-wood-this-december
-END:VEVENT
-BEGIN:VEVENT
-UID:g20261209-bruntnell-lamb@local-events-gig-radar
-DTSTAMP:20261209T000000Z
-DTSTART:20261209T193000
-SUMMARY:Peter Bruntnell — Peter Bruntnell
-LOCATION:The Lamb\, Surbiton
-DESCRIPTION:Genres: Americana\nThe venue lists Bruntnell at its Brighton Road address. The biography on the card also describes an older Sutton show. Check with The Lamb before travelling.\nhttps://www.facebook.com/events/1191815013410690/
-URL:https://www.facebook.com/events/1191815013410690/
-END:VEVENT
-BEGIN:VEVENT
 UID:g20261210-errollinton-boheme@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261210T150000
 SUMMARY:Errol Linton duo — Errol Linton duo
 LOCATION:Café Bohème\, Soho\, London
@@ -79,7 +34,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261210-bookshopfolk@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261210T190000
 SUMMARY:Morocco Bound session musicians — Bookshop Sessions Christmas folk night
 LOCATION:Morocco Bound Bermondsey\, Bermondsey\, London
@@ -88,7 +43,7 @@ URL:https://feverup.com/m/805342
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261210-doolally@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261210T193000
 SUMMARY:Doolally Tap — Doolally Tap at Sidcup Jazz Club
 LOCATION:Footscray Social Club\, Sidcup\, Kent
@@ -97,7 +52,7 @@ URL:https://doolallytap.net/upcoming-gigs
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261210-macdarayeates@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261210T193000
 SUMMARY:Macdara Yeates — Macdara Yeates: Mudlark Ballads
 LOCATION:Irish Cultural Centre\, Hammersmith\, London
@@ -106,7 +61,7 @@ URL:https://irishculturalcentre.co.uk/whats-on/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261210-cablestreet@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261210T203000
 SUMMARY:Ewan Bleach & The Cable Street Rag Band — Limehouse de Reverie with The Cable Street Rag Band
 LOCATION:Jamboree\, King's Cross\, London
@@ -115,7 +70,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-jazz-and-swing-in-london-10/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261210-hankwangford@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261210T203000
 SUMMARY:Hank Wangford & The Big Bass Combo — Hank Wangford & The Big Bass Combo
 LOCATION:Green Note\, Camden\, London
@@ -124,7 +79,7 @@ URL:https://wegottickets.com/f/27571
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261211-katabel-boheme@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261211T150000
 SUMMARY:Kat Abel’s Tea Pot Travellers — Kat Abel’s Tea Pot Travellers
 LOCATION:Café Bohème\, Soho\, London
@@ -133,7 +88,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261211-lochnagar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261211T200000
 SUMMARY:Lochnagar — London Ceilidh Club with Lochnagar
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -142,7 +97,7 @@ URL:https://ceilidhclub.com/event/london-ceilidh-club-11-12-26-cecil-sharp-house
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261211-bluelou@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261211T200000
 SUMMARY:Blue Lou’s Revue — Blue Lou’s Revue Christmas Special
 LOCATION:The Basement at Green Note\, Camden\, London
@@ -151,7 +106,7 @@ URL:https://wegottickets.com/f/27895
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261211-horsenecks-greennote@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261211T203000
 SUMMARY:The Horsenecks — The Horsenecks
 LOCATION:Green Note\, Camden\, London
@@ -160,7 +115,7 @@ URL:https://www.greennote.co.uk/production/the-horsenecks/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261211-aishakhan-nightjar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261211T210000
 SUMMARY:Aisha Khan & Her Rajahs — Aisha Khan & Her Rajahs at Nightjar
 LOCATION:Nightjar\, Shoreditch\, London
@@ -169,7 +124,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/aisha-khan-her-rajahs
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261211-paprika-jamboree@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261211T210000
 SUMMARY:Paprika — Paprika
 LOCATION:Jamboree\, King's Cross\, London
@@ -178,7 +133,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-eastern-european-folk-music-in-l
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261212-bigeasyxmas@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261212T120000
 SUMMARY:Line-up TBA — Big Easy Christmas Lunch
 LOCATION:Boisdale of Canary Wharf\, Canary Wharf\, London
@@ -187,7 +142,7 @@ URL:https://boisdaletickets.co.uk/p/12943
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261212-cajun@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261212T133000
 SUMMARY:Cajun Après-Midi session band — Afternoon Show: Cajun Après-Midi
 LOCATION:Jamboree\, King's Cross\, London
@@ -196,7 +151,7 @@ URL:https://www.jamboreevenue.co.uk/upcoming-events/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261212-coryboro@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261212T140000
 SUMMARY:Côr Y Boro — Côr Y Boro: Music & Wassailing
 LOCATION:The Golden Hinde\, Bankside\, London
@@ -205,7 +160,7 @@ URL:https://www.goldenhinde.co.uk/music-wassailing
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261212-tradcraic@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261212T190000
 SUMMARY:The Burning Glass\, Jez Hellard and Jayne Pomplas — Trad Craic with The Burning Glass\, Jez Hellard and Jayne Pomplas
 LOCATION:The Magic Garden\, Battersea\, London
@@ -214,7 +169,7 @@ URL:https://magicgardenpub.com/event/trad-craic-with-the-burning-glass-dj-chewy-
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261212-loungeswingers@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261212T193000
 SUMMARY:The Fabulous Lounge Swingers — The Fabulous Lounge Swingers
 LOCATION:The 100 Club\, Oxford St\, London
@@ -223,7 +178,7 @@ URL:https://halibuts.com/events/eventdetail/135316-305992-the_fabulous_lounge_sw
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261212-willduke-lewes@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261212T193000
 SUMMARY:Will Duke — Will Duke at Lewes Saturday Folk Club
 LOCATION:The Lewes Arms\, Lewes\, East Sussex
@@ -232,7 +187,7 @@ URL:http://www.lewessaturdayfolkclub.org/LAFC/prog2025.html
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261212-kirris-lamb@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261212T193000
 SUMMARY:Kirris Riviere and the Delta du Bruit — Kirris Riviere and the Delta du Bruit
 LOCATION:The Lamb\, Surbiton
@@ -241,7 +196,7 @@ URL:https://www.facebook.com/events/1160398463167258/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261212-barndance@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261212T200000
 SUMMARY:Fiddlechicks — London Barndance with Fiddlechicks
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -250,7 +205,7 @@ URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261212-dompipkingreen@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261212T200000
 SUMMARY:Dom Pipkin — Dom Pipkin
 LOCATION:Green Note (Basement Bar)\, Camden\, London
@@ -259,7 +214,7 @@ URL:https://www.greennote.co.uk/production/dom-pipkin/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261212-tarahowley-icc@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261212T200000
 SUMMARY:Tara Howley — Tara Howley in Concert
 LOCATION:Irish Cultural Centre\, Hammersmith\, London
@@ -268,7 +223,7 @@ URL:https://irishculturalcentre.co.uk/event/tara-howley-in-concert/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261212-lochnagar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261212T200000
 SUMMARY:Lochnagar — London Ceilidh Club with Lochnagar
 LOCATION:London Scottish House\, Westminster\, London
@@ -277,7 +232,7 @@ URL:https://ceilidhclub.com/event/london-ceilidh-club-12-12-26-london-scottish-h
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261212-thumpingtommys@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261212T203000
 SUMMARY:The Thumping Tommys — The Thumping Tommys
 LOCATION:Green Note\, Camden\, London
@@ -286,7 +241,7 @@ URL:https://wegottickets.com/f/31664
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261212-amalgama-jamboree@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261212T204500
 SUMMARY:Amalgama — Amalgama
 LOCATION:Jamboree\, King's Cross\, London
@@ -295,7 +250,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-greek-music-in-london-9/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261212-dustmedown@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261212T210000
 SUMMARY:Dust Me Down Blues Band — Dust Me Down Blues Band
 LOCATION:Ram Jam Records at The Grey Horse\, Kingston
@@ -304,7 +259,7 @@ URL:https://www.ramjamrecords.co.uk/events/12-12-26-dust-me-down-blues-band
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261212-rhythmkitchen-winterswingball@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261212T213000
 SUMMARY:Pete Long's Rhythm Kitchen with Louise Cookman — Winter Swing Ball - Rhythm Kitchen with Louise Cookman
 LOCATION:Latymer Upper (Main Hall)\, Hammersmith\, London
@@ -313,7 +268,7 @@ URL:https://www.swingland.com/winter-swing-ball/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261213-tonyscriven-oldbarn@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261213T130000
 SUMMARY:Tony Scriven Sunshine Band — Tony Scriven Sunshine Band
 LOCATION:Old Barn Hall\, Great Bookham\, Surrey
@@ -322,7 +277,7 @@ URL:https://www.thejazzguide.co.uk/venues/listing/old-barn-hall
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261213-scandisession-theatreship@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261213T140000
 SUMMARY:Chris Dyer and London Scandi Session musicians — London Scandi Session
 LOCATION:Theatreship\, South Quay / Canary Wharf\, London
@@ -331,7 +286,7 @@ URL:https://www.eventbrite.co.uk/e/free-event-london-scandi-session-led-by-chris
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261213-shepherdsarise@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261213T143000
 SUMMARY:Shepherds Arise! Quire and Band — Shepherds Arise! – Old Sussex Carols
 LOCATION:St Nicholas Church\, Arundel\, West Sussex
@@ -340,7 +295,7 @@ URL:https://arundelmuseum.org/events/shepherds-arise/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261213-prospective@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261213T150000
 SUMMARY:Prospective Collective — Afternoon Show: Prospective Collective
 LOCATION:Jamboree\, King's Cross\, London
@@ -349,7 +304,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-lond
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261213-manospuestas-lamb@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261213T163000
 SUMMARY:Manos Puestas Trio + Franc Cinelli — Manos Puestas Trio + Franc Cinelli
 LOCATION:The Lamb\, Surbiton
@@ -358,7 +313,7 @@ URL:https://www.facebook.com/events/898063110035130/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261213-harrydiplock@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261213T200000
 SUMMARY:Harry Diplock + guest gypsy-jazz musicians — Harry Diplock Sessions
 LOCATION:Green Note (Basement Bar)\, Camden\, London
@@ -367,7 +322,7 @@ URL:https://wegottickets.com/f/27034
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261213-savannah-country-christmas@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261213T200000
 SUMMARY:Savannah Gardner & The Recovering Good Girls — Savannah Gardner's Country Christmas Show
 LOCATION:Green Note\, Camden\, London
@@ -376,7 +331,7 @@ URL:https://wegottickets.com/f/30045
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261214-tjjohnsonspice@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261214T123000
 SUMMARY:T.J. Johnson — T.J. Johnson (lunchtime session)
 LOCATION:The Spice of Life\, Soho\, London
@@ -385,7 +340,7 @@ URL:https://www.spiceoflifesoho.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261214-harrystrutters-epsom@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261214T133000
 SUMMARY:Harry Strutter's Hot 6 with Marlene — Harry Strutter's Hot 6 with Marlene
 LOCATION:Epsom Hot Jazz Club (St Joseph's Church Hall)\, Epsom\, Surrey
@@ -394,7 +349,7 @@ URL:https://www.thejazzguide.co.uk/gigs-and-events/gigs-concerts/listing/harry-s
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261214-ewanbleach-boheme@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261214T160000
 SUMMARY:Ewan Bleach — Ewan Bleach
 LOCATION:Café Bohème\, Soho\, London
@@ -403,7 +358,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261214-savannah-country-christmas@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261214T200000
 SUMMARY:Savannah Gardner & The Recovering Good Girls — Savannah Gardner's Country Christmas Show
 LOCATION:Green Note\, Camden\, London
@@ -412,7 +367,7 @@ URL:https://wegottickets.com/f/30049
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261214-petrie@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261214T201500
 SUMMARY:Ian Petrie Trio — Ian Petrie Trio
 LOCATION:Croydon Folk Club at Ruskin House\, Croydon\, South London
@@ -421,7 +376,7 @@ URL:https://wegottickets.com/f/31761
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261215-cutashine@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261215T190000
 SUMMARY:Cut A Shine — Cut A Shine Christmas Ceilidh
 LOCATION:Fox and Firkin\, Lewisham\, London
@@ -430,7 +385,7 @@ URL:https://foxfirkin.com/event/cutashine-christmas-ceilidh-15th-december-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261215-sacredharp-oto@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261215T193000
 SUMMARY:London Sacred Harp — London Sacred Harp at Cafe OTO
 LOCATION:Cafe OTO\, Dalston\, London
@@ -439,7 +394,7 @@ URL:https://www.cafeoto.co.uk/events/london-sacred-harp-dec-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261215-yanavlaeva-greennote@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261215T200000
 SUMMARY:Yana Vlaeva with Ned Cartwright & guests — Yana Vlaeva with Ned Cartwright & guests
 LOCATION:Green Note\, Camden\, London
@@ -448,7 +403,7 @@ URL:https://wegottickets.com/f/30050
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261215-celticsession@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261215T203000
 SUMMARY:Jamboree Celtic session musicians — Traditional Irish & Celtic Session
 LOCATION:Jamboree\, King's Cross\, London
@@ -457,7 +412,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-irish-and-celtic-folk-music-in-l
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261215-shirttailstompers-bedford@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261215T203000
 SUMMARY:The Shirt Tail Stompers — C Jam Christmas Party - The Shirt Tail Stompers
 LOCATION:The Bedford (upstairs ballroom)\, Balham\, London
@@ -466,7 +421,7 @@ URL:https://www.swingland.com/c-jam/schedule/20261215/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261216-tjjohnsonjamboree@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261216T150000
 SUMMARY:TJ Johnson — Afternoon Show: TJ Johnson's Peak of the Week
 LOCATION:Jamboree\, King's Cross\, London
@@ -475,7 +430,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-95/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261216-savannahgardner-boheme@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261216T160000
 SUMMARY:Savannah Gardner — Savannah Gardner
 LOCATION:Café Bohème\, Soho\, London
@@ -484,7 +439,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261216-cutashine@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261216T190000
 SUMMARY:Cut A Shine — Cut A Shine Christmas Ceilidh
 LOCATION:Fox and Firkin\, Lewisham\, London
@@ -493,7 +448,7 @@ URL:https://foxfirkin.com/event/cutashine-christmas-ceilidh-16th-december-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261216-winter-union-cecil-sharp@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261216T193000
 SUMMARY:A Winter Union — A Winter Union
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -502,7 +457,7 @@ URL:https://www.efdss.org/whats-on/26-gigs/16009-a-winter-union-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261216-danimilano-nightjar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261216T210000
 SUMMARY:Dani Milano — Dani Milano
 LOCATION:Nightjar Shoreditch\, Shoreditch\, London
@@ -511,7 +466,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/dani-milano-live
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261217-bellbird-boheme@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261217T150000
 SUMMARY:Caroline and the Bellbird Boy (Laurence Corns) — Caroline and the Bellbird Boy (Laurence Corns)
 LOCATION:Café Bohème\, Soho\, London
@@ -520,7 +475,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261217-islington-singaround@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261217T200000
 SUMMARY:Islington Folk Club singers and musicians — Islington Folk Club Christmas Party and Singaround
 LOCATION:Islington Folk Club at Brewhouse & Kitchen\, Highbury\, London
@@ -529,7 +484,7 @@ URL:https://www.islingtonfolkclub.co.uk/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261217-cablestreet@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261217T203000
 SUMMARY:Ewan Bleach & The Cable Street Rag Band — Limehouse de Reverie with The Cable Street Rag Band
 LOCATION:Jamboree\, King's Cross\, London
@@ -538,7 +493,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-jazz-and-swing-in-london-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261218-grahamhughes-boheme@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261218T150000
 SUMMARY:Graham Hughes — Graham Hughes
 LOCATION:Café Bohème\, Soho\, London
@@ -547,7 +502,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261218-dftcoxford@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261218T193000
 SUMMARY:Down for the Count Swing Orchestra — Swing Into Christmas — Down for the Count Swing Orchestra
 LOCATION:Olivier Hall\, Oxford
@@ -556,7 +511,7 @@ URL:https://www.downforthecount.co.uk/live-dates/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261218-runnymede@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261218T193000
 SUMMARY:Peter Rudforth Jazz Band — Peter Rudforth Jazz Band
 LOCATION:Runnymede Jazz Club at The Addlestone Centre\, Addlestone\, Surrey
@@ -565,7 +520,7 @@ URL:https://runnymedejazzclub.chessck.co.uk/ForthcomingBands
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261218-sassenachs-grandjunction@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261218T193000
 SUMMARY:The Sassenachs Ceilidh Band — London Ceilidh Club with The Sassenachs
 LOCATION:Grand Junction\, Paddington\, London
@@ -574,7 +529,7 @@ URL:https://ceilidhclub.com/event/london-ceilidh-club-18-12-26-grand-junction-pa
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261218-threepennybit-ceilidh@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261218T200000
 SUMMARY:Threepenny Bit\; caller Phil Bassindale — Knees Up Cecil Sharp Ceilidh - Threepenny Bit
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -583,7 +538,7 @@ URL:https://www.kneesupcecilsharp.co.uk/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261218-sean-mckenna-icc@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261218T200000
 SUMMARY:Seán McKenna — Sean McKenna in Concert
 LOCATION:Irish Cultural Centre\, Hammersmith\, London
@@ -592,7 +547,7 @@ URL:https://irishculturalcentre.co.uk/event/sean-mckenna-in-concert/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261218-bohemehotclub@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261218T200000
 SUMMARY:The Bohème Hot Club — The Bohème Hot Club
 LOCATION:Karamel\, Wood Green\, London
@@ -601,7 +556,7 @@ URL:https://www.musicglue.com/karamel/events/2026-12-18-the-boheme-hot-club-kara
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261218-mazaika-greennote@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261218T203000
 SUMMARY:Mazaika — Mazaika - seasonal concert
 LOCATION:Green Note\, Camden\, London
@@ -610,7 +565,7 @@ URL:https://wegottickets.com/f/28314
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261219-cutashinefamily@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261219T130000
 SUMMARY:Cut A Shine with Mini Folk — Festive Family Barn Dance
 LOCATION:Round Chapel\, Hackney\, London
@@ -619,7 +574,7 @@ URL:https://www.cutashine.co.uk/events/festive-family-barn-dance
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261219-flotsam-jamboree@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261219T133000
 SUMMARY:Flotsam Sessions — Afternoon Flotsam Folk Sessions
 LOCATION:Jamboree\, King’s Cross\, London
@@ -628,7 +583,7 @@ URL:https://www.jamboreevenue.co.uk/events/afternoon-show-flotsam-folk-sessions-
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261219-bowbellows-greennote@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261219T143000
 SUMMARY:Bow & Bellows — Bow & Bellows - matinee
 LOCATION:Green Note\, Camden\, London
@@ -637,7 +592,7 @@ URL:https://events.liveit.io/folk-and-roots/bow-bellows-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261219-twobadpennies-boheme@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261219T150000
 SUMMARY:Two Bad Pennies — Two Bad Pennies
 LOCATION:Café Bohème\, Soho\, London
@@ -646,7 +601,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261219-bishopsgate@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261219T190000
 SUMMARY:Live swing band TBA — Bishopsgate Swing Live! Christmas Party
 LOCATION:Bishopsgate Institute (Great Hall)\, Liverpool St\, London
@@ -655,7 +610,7 @@ URL:https://www.swingpatrol.co.uk/events/bishopsgate-swing-live-christmas-party-
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261219-rscds-christmas@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261219T190000
 SUMMARY:Ian Robertson and His Band — RSCDS London Christmas Dance
 LOCATION:St Columba's Church Hall\, Pont Street\, London
@@ -664,7 +619,7 @@ URL:https://www.rscdslondon.org.uk/christmas-dance
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261219-hollington-lewes@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261219T193000
 SUMMARY:Hollington Tipteerers and club singers — Hollington Tipteerers and club singers at Lewes Saturday Folk Club
 LOCATION:Cliffe Hall\, Lewes\, East Sussex
@@ -673,7 +628,7 @@ URL:http://www.lewessaturdayfolkclub.org/LAFC/prog2025.html
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261219-jazznoel@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261219T194500
 SUMMARY:TBC ensemble — Jazz Noël — A Swinging Christmas Show
 LOCATION:artsdepot Studio Theatre\, North Finchley\, London
@@ -682,7 +637,7 @@ URL:https://halibuts.com/events/eventdetail/152506-340017-jazz_nol__a_swinging_c
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261219-whippoorwills@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261219T200000
 SUMMARY:The Whippoorwills — The Whippoorwills
 LOCATION:Green Note (Basement Bar)\, Camden\, London
@@ -691,7 +646,7 @@ URL:https://www.greennote.co.uk/production/the-whippoorwills/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261219-aishakhan-oriole@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261219T200000
 SUMMARY:Aisha Khan & Her Rajas — Aisha Khan & Her Rajas - Live Swing and Blues
 LOCATION:Oriole Bar\, Covent Garden\, London
@@ -700,7 +655,7 @@ URL:https://www.oriolebar.com/oriole-music/aisha-khan-trio-oriole
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261219-cutashine@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261219T200000
 SUMMARY:Cut A Shine — Winter Ceilidh
 LOCATION:Round Chapel\, Hackney\, London
@@ -709,7 +664,7 @@ URL:https://www.cutashine.co.uk/events/winter-ceilidh-the-round-chapel
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261219-pinstripesuit-nightjar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261219T210000
 SUMMARY:Pinstripe Suit — Pinstripe Suit at Nightjar
 LOCATION:Nightjar\, Shoreditch\, London
@@ -718,7 +673,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/pinstripe-suit-live
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261219-raygelato@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261224
 SUMMARY:Ray Gelato & The Giants — Ray Gelato & The Giants — Christmas run
@@ -728,7 +683,7 @@ URL:https://www.ronniescotts.co.uk/find-a-show
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261220-fleetingparadise@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261220T123000
 SUMMARY:Ewan Bleach & The Fleeting Paradise Orchestra — A Lunch Gig with Ewan Bleach & The Fleeting Paradise Orchestra
 LOCATION:Jamboree\, King's Cross\, London
@@ -737,7 +692,7 @@ URL:https://wegottickets.com/f/27265
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261220-goldeneagle-oldbarn@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261220T130000
 SUMMARY:Golden Eagle Jazz Band — Golden Eagle Jazz Band
 LOCATION:Old Barn Hall\, Great Bookham\, Surrey
@@ -746,7 +701,7 @@ URL:https://www.thejazzguide.co.uk/venues/listing/old-barn-hall
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261220-prospective@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261220T150000
 SUMMARY:Prospective Collective — Afternoon Show: Prospective Collective
 LOCATION:Jamboree\, King's Cross\, London
@@ -755,7 +710,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-lond
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261220-doolally@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261220T160000
 SUMMARY:Doolally Tap — Doolally Tap at The Ivy House
 LOCATION:The Ivy House\, Nunhead\, London
@@ -764,7 +719,7 @@ URL:https://doolallytap.net/upcoming-gigs
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261220-younguns-cecil-sharp@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261220T193000
 SUMMARY:The Young'uns — The Young'uns - festive concert
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -773,7 +728,7 @@ URL:https://www.efdss.org/whats-on/26-gigs/16005-the-younguns-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261220-antama-jamboree@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261220T203000
 SUMMARY:ANTAMA with Hara Ioannidou — ANTAMA with Hara Ioannidou
 LOCATION:Jamboree\, King's Cross\, London
@@ -782,7 +737,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-greek-music-in-london-10/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261220-kimberleys-walthamstow@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:The Kimberleys — A Christmas Party with The Kimberleys
@@ -792,7 +747,7 @@ URL:https://wegottickets.com/f/22744
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261221-fleetingparadise-spice@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261221T123000
 SUMMARY:Ewan Bleach's Fleeting Paradise Orchestra — Ewan Bleach's Fleeting Paradise Orchestra at The Spice of Life
 LOCATION:The Spice of Life\, Soho\, London
@@ -801,7 +756,7 @@ URL:https://www.spiceoflifesoho.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261221-tjjohnson-boheme@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261221T160000
 SUMMARY:TJ Johnson — TJ Johnson
 LOCATION:Café Bohème\, Soho\, London
@@ -810,7 +765,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261221-dftccambridge@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261221T193000
 SUMMARY:Down for the Count Swing Orchestra — Swing Into Christmas — Down for the Count Swing Orchestra
 LOCATION:Cambridge Corn Exchange\, Cambridge
@@ -819,7 +774,7 @@ URL:https://www.downforthecount.co.uk/live-dates/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261221-ansususo@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261221T193000
 SUMMARY:Ansu Suso — Ansu Suso
 LOCATION:The Magic Garden\, Battersea\, London
@@ -828,7 +783,7 @@ URL:https://magicgardenpub.com/event/world-music-method-presents-ansu-suso-gambi
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261222-louisebalkwill-boheme@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261222T160000
 SUMMARY:Louise Balkwill — Louise Balkwill
 LOCATION:Café Bohème\, Soho\, London
@@ -837,7 +792,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261222-quaggymorris@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261222T190000
 SUMMARY:Quaggy Morris — Quagmas pub tour
 LOCATION:Skehans\, Earl of Derby and Beer Rebellion\, Telegraph Hill and Peckham\, London
@@ -846,7 +801,7 @@ URL:https://www.quaggymorris.co.uk/events.html
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261222-ericranzoni@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261222T210000
 SUMMARY:Eric Ranzoni — Eric Ranzoni at Nightjar
 LOCATION:Nightjar\, Shoreditch\, London
@@ -855,7 +810,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/eric-ranzoni-w498p
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261223-remibanklyn-boheme@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261223T160000
 SUMMARY:Remi Bankyln — Remi Bankyln
 LOCATION:Café Bohème\, Soho\, London
@@ -864,7 +819,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261224-southbank@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261224T130000
 SUMMARY:Five Go Jiving — Christmas Eve Dance — Five Go Jiving
 LOCATION:Southbank Centre\, South Bank\, London
@@ -873,7 +828,7 @@ URL:https://swingdanceuk.com/socials/special-events/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261227-christianharmony@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261227T140000
 SUMMARY:London Sacred Harp — Boxing Day +1 Christian Harmony singing
 LOCATION:Heath Street Baptist Church\, Hampstead\, London
@@ -882,7 +837,7 @@ URL:https://londonsacredharp.org/upcoming-singings/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261227-kasparmia-lamb@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261227T163000
 SUMMARY:Kaspar and Mia — Kaspar and Mia
 LOCATION:The Lamb\, Surbiton
@@ -891,7 +846,7 @@ URL:https://www.facebook.com/events/1096847086713025/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261228-hughcrozier-spice@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261228T123000
 SUMMARY:Hugh Crozier's Incomparables — Hugh Crozier's Incomparables at The Spice of Life
 LOCATION:The Spice of Life\, Soho\, London
@@ -900,7 +855,7 @@ URL:https://www.spiceoflifesoho.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261228-johndrain-boheme@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261228T160000
 SUMMARY:John Drain — John Drain
 LOCATION:Café Bohème\, Soho\, London
@@ -909,7 +864,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261228-mosiconde@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261228T193000
 SUMMARY:Mosi Conde — Mosi Conde
 LOCATION:The Magic Garden\, Battersea\, London
@@ -918,7 +873,7 @@ URL:https://magicgardenpub.com/event/world-music-method-presents-mosi-conde-guin
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261228-benmartyn@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261228T210000
 SUMMARY:Ben Martyn — Ben Martyn at Nightjar
 LOCATION:Nightjar\, Shoreditch\, London
@@ -927,7 +882,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/ben-martyn-solo-blues-piano-
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261229-laurencecorns-boheme@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261229T160000
 SUMMARY:Laurence Corns — Laurence Corns
 LOCATION:Café Bohème\, Soho\, London
@@ -936,7 +891,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261229-cadogan@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261229T190000
 SUMMARY:Down for the Count Swing Orchestra — Swing Into Christmas — Down for the Count Swing Orchestra
 LOCATION:Cadogan Hall\, Sloane Square\, SW London
@@ -945,7 +900,7 @@ URL:https://cadoganhall.com/whats-on/swing-into-christmas-with-the-down-for-the-
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261230-celebratingdjango-boheme@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261230T160000
 SUMMARY:Celebrating Django
 LOCATION:Café Bohème\, Soho\, London
@@ -954,7 +909,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261230-tjjohnson@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261230T210000
 SUMMARY:TJ Johnson — TJ Johnson at Nightjar
 LOCATION:Nightjar\, Shoreditch\, London
@@ -963,7 +918,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/tj-johnson-duo
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261231-fifilamer-boheme@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261231T150000
 SUMMARY:FiFi La Mer — FiFi La Mer
 LOCATION:Café Bohème\, Soho\, London
@@ -972,7 +927,7 @@ URL:https://www.cafeboheme.co.uk/live-music
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261231-swinglandnye@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261231T200000
 SUMMARY:Louise Messenger & Her Savoy Swing — The 1931 Club New Year's Eve Dance Party
 LOCATION:The Bedford (upstairs ballroom)\, Balham\, London
@@ -981,7 +936,7 @@ URL:https://www.swingland.com/the1931club/schedule/20261231/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261231-brownboots-nye-cecilsharp@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261231T203000
 SUMMARY:Brown Boots Boogie Band\; caller Tina Morris — New Year's Eve Ceilidh
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -990,7 +945,7 @@ URL:https://www.efdss.org/whats-on/27-dances/16010-31-12-26-nyeceilidh
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261231-fiddleparadiddle-hogmanay@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20261231T213000
 SUMMARY:Fiddle Paradiddle — Fiddle Paradiddle - Hogmanay Hootenanny
 LOCATION:St Thomas Church\, Balham\, London
@@ -998,8 +953,17 @@ DESCRIPTION:Genres: folk dance / ceilidh · Scottish folk\nCost: ?50 early / ?60
 URL:https://popupceilidh.co.uk/dates/hogmannay-hootenanny-2026/
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270102-balkanromajam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270102T140000
+SUMMARY:Members of shunTA! — Afternoon Show: Balkan and Roma Jam
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nGuided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-13/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-13/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270103-fleetingparadise@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270103T123000
 SUMMARY:Ewan Bleach & The Fleeting Paradise Orchestra — A Lunch Gig with Ewan Bleach & The Fleeting Paradise Orchestra
 LOCATION:Jamboree\, King's Cross\, London
@@ -1008,7 +972,7 @@ URL:https://wegottickets.com/f/32465
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270103-prospective@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270103T150000
 SUMMARY:Prospective Collective — Afternoon Show: Prospective Collective
 LOCATION:Jamboree\, King's Cross\, London
@@ -1017,7 +981,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-lond
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270103-twickfolksing@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270103T194500
 SUMMARY:TwickFolk singers and musicians — Singaround: informal unplugged song circle
 LOCATION:The Cabbage Patch (Patchworks)\, Twickenham
@@ -1026,7 +990,7 @@ URL:https://www.twickfolk.co.uk/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270104-daiprice-nightjar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270104T210000
 SUMMARY:Dai Price & Al Dunn — Dai Price with Al Dunn at Nightjar
 LOCATION:Nightjar\, Shoreditch\, London
@@ -1035,7 +999,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/dai-price-live
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270105-celticsession@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270105T203000
 SUMMARY:Jamboree Celtic session musicians — Traditional Irish & Celtic Session
 LOCATION:Jamboree\, King's Cross\, London
@@ -1044,7 +1008,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-irish-and-celtic-folk-music-in-l
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270106-tjjohnsonjamboree@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270106T150000
 SUMMARY:TJ Johnson — Afternoon Show: TJ Johnson's Peak of the Week
 LOCATION:Jamboree\, King's Cross\, London
@@ -1053,7 +1017,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-97/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270106-guildfordwassail@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270106T191500
 SUMMARY:Pilgrim Morris — Guildford Twelfth Night Wassail
 LOCATION:The Star Inn and town-centre pubs\, Guildford\, Surrey
@@ -1062,7 +1026,7 @@ URL:https://www.pilgrimmorris.org.uk/twelfth-night/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270106-zeeya-jamboree@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270106T203000
 SUMMARY:Zeeya — Zeeya — pre-war rebetiko and Greek folk
 LOCATION:Jamboree\, King’s Cross\, London
@@ -1071,7 +1035,7 @@ URL:https://wegottickets.com/f/32432
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270106-ranzoni@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270106T210000
 SUMMARY:Eric Ranzoni — Boogie blues and rhythm piano
 LOCATION:Nightjar Shoreditch\, Shoreditch\, London
@@ -1080,7 +1044,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/eric-ranzoni-piano-duo
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270107-sacredharp-southwark@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270107T193000
 SUMMARY:London Sacred Harp — Sacred Harp singing in Southwark
 LOCATION:Christ Church Southwark\, Southwark\, London
@@ -1089,7 +1053,7 @@ URL:https://londonsacredharp.org/upcoming-singings/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270107-cablestreet@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270107T203000
 SUMMARY:Ewan Bleach & The Cable Street Rag Band — Limehouse de Reverie with The Cable Street Rag Band
 LOCATION:Jamboree\, King's Cross\, London
@@ -1098,7 +1062,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-jazz-and-swing-in-london-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270107-louisemessenger-nightjar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270107T210000
 SUMMARY:Louise Messenger Duo — Louise Messenger Duo
 LOCATION:Nightjar Shoreditch\, Shoreditch\, London
@@ -1107,7 +1071,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/louise-messenger-session
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270107-carolineloftus-nightjar-late@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270107T233000
 SUMMARY:Caroline Loftus & Her Bellbird Boys — Caroline Loftus & Her Bellbird Boys — late set
 LOCATION:Nightjar Shoreditch\, Shoreditch\, London
@@ -1116,7 +1080,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/louise-messenger-session
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270108-sassenachs-cecilsharp@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270108T200000
 SUMMARY:The Sassenachs Ceilidh Band — London Ceilidh Club with The Sassenachs
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -1125,7 +1089,7 @@ URL:https://ceilidhclub.com/event/london-ceilidh-club-8-1-27-cecil-sharp-house/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270108-dunajska@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270108T203000
 SUMMARY:Dunajska Kapelye — Dunajska Kapelye
 LOCATION:Green Note\, Camden\, London
@@ -1134,7 +1098,7 @@ URL:https://wegottickets.com/f/32555
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270108-timpenn-secondline@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270108T210000
 SUMMARY:Tim Penn & The Second Line — Tim Penn & The Second Line at Nightjar
 LOCATION:Nightjar\, Shoreditch\, London
@@ -1143,7 +1107,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/tim-penn-the-second-line-bp9
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270108-gnawavan@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270108T210000
 SUMMARY:Gnawavan — Gnawavan
 LOCATION:The Magic Garden\, Battersea\, London
@@ -1152,7 +1116,7 @@ URL:https://magicgardenpub.com/event/the-neghma-band-the-magic-garden-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270109-copperfamily-lewes@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270109T193000
 SUMMARY:The Copper Family — The Copper Family at Lewes Saturday Folk Club
 LOCATION:Cliffe Hall\, Lewes\, East Sussex
@@ -1161,7 +1125,7 @@ URL:http://www.lewessaturdayfolkclub.org/LAFC/prog2025.html
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270109-londonbarndance@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270109T200000
 SUMMARY:King Kontra String Band — London Barndance with King Kontra String Band
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -1170,7 +1134,7 @@ URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270109-tim-penn-green-note@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270109T203000
 SUMMARY:Tim Penn & The Second Line — Tim Penn & The Second Line
 LOCATION:Green Note\, Camden\, London
@@ -1179,7 +1143,7 @@ URL:https://wegottickets.com/f/29756
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270109-amaraterra-jamboree@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Amaraterra — Tarantella Beats Party with Amaraterra
@@ -1189,7 +1153,7 @@ URL:https://wegottickets.com/f/32433
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270110-familybarndance@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270110T150000
 SUMMARY:Lewis Wood & Mitch Keely with caller Steph West — Family Barn Dance
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -1197,8 +1161,17 @@ DESCRIPTION:Genres: folk dance / ceilidh\nCost: £11 adults\, £9 under 18\, £2
 URL:https://www.folkengland.org/whats-on/27-dances/16305-10-01-27-familybarndance
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270110-prospective@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270110T150000
+SUMMARY:Prospective Collective — Afternoon Show: Swing With The Prospective Collective
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: swing\nCost: Free / donations\nSmall-band vintage swing from 15:00 to 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-26/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-26/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270110-counters-creek-twickfolk@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270110T200000
 SUMMARY:Counter's Creek — Counter's Creek
 LOCATION:TwickFolk at The Cabbage Patch\, Twickenham
@@ -1207,7 +1180,7 @@ URL:https://wegottickets.com/f/24391
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270110-harrydiplock@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270110T200000
 SUMMARY:Harry Diplock and guests — Harry Diplock Sessions
 LOCATION:The Basement at Green Note\, Camden\, London
@@ -1216,7 +1189,7 @@ URL:https://wegottickets.com/f/32816
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270110-timpenn-chrisproctor@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270110T210000
 SUMMARY:Tim Penn & Chris Proctor — Tim Penn & Chris Proctor at Nightjar
 LOCATION:Nightjar\, Shoreditch\, London
@@ -1225,7 +1198,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/tim-penn-duo-nightjar-rcjxn
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270110-agsconnolly@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Ags Connolly — Ags Connolly
@@ -1235,7 +1208,7 @@ URL:https://www.agsconnolly.com/shows
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270111-wee4epsom@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270111T130000
 SUMMARY:Wee 4 with Megs Etherington — Wee 4 with Megs Etherington
 LOCATION:Epsom Hot Jazz Club (St Joseph's Church Hall)\, Epsom\, Surrey
@@ -1244,7 +1217,7 @@ URL:https://www.thejazzguide.co.uk/gigs-and-events/gigs-concerts/listing/wee-4-w
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270112-celticsession@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270112T203000
 SUMMARY:Jamboree Celtic session musicians — Traditional Irish & Celtic Session
 LOCATION:Jamboree\, King's Cross\, London
@@ -1253,7 +1226,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-irish-and-celtic-folk-music-in-l
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270113-tjjohnsonjamboree@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270113T150000
 SUMMARY:TJ Johnson — Afternoon Show: TJ Johnson's Peak of the Week
 LOCATION:Jamboree\, King's Cross\, London
@@ -1262,7 +1235,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-98/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270113-leecollinson@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270113T203000
 SUMMARY:Lee Collinson — Lee Collinson
 LOCATION:Dorking Folk Club at Dorking Golf Club\, Dorking\, Surrey
@@ -1271,7 +1244,7 @@ URL:https://dorkingfolkclub.org.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270113-benmartyn-nightjar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270113T210000
 SUMMARY:Ben Martyn — Ben Martyn
 LOCATION:Nightjar\, Shoreditch\, London
@@ -1280,7 +1253,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/ben-martyn-new-orleans-jazz
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270114-londonklezmer-islington@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270114T200000
 SUMMARY:London Klezmer Quartet — London Klezmer Quartet
 LOCATION:Islington Folk Club at Brewhouse & Kitchen\, Highbury\, London
@@ -1289,7 +1262,7 @@ URL:https://www.islingtonfolkclub.co.uk/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270114-klezmervillage@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270114T200000
 SUMMARY:The Klezmer Village Band — The Klezmer Village Band
 LOCATION:Green Note (Basement Bar)\, Camden\, London
@@ -1298,7 +1271,7 @@ URL:https://wegottickets.com/f/32296
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270114-cablestreet@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270114T203000
 SUMMARY:Ewan Bleach & The Cable Street Rag Band — Limehouse de Reverie with The Cable Street Rag Band
 LOCATION:Jamboree\, King's Cross\, London
@@ -1307,7 +1280,7 @@ URL:https://wegottickets.com/f/32467
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270115-swinglive@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270115T190000
 SUMMARY:Live swing band TBA — Bishopsgate Swing Live!
 LOCATION:Bishopsgate Institute (Great Hall)\, Liverpool St\, London
@@ -1316,7 +1289,7 @@ URL:https://www.bishopsgate.org.uk/whats-on/activity/swing-live-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270115-kneesup-belver@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Belver with Fee Lock — Knees Up Cecil Sharp Ceilidh - Belver
@@ -1326,7 +1299,7 @@ URL:https://www.kneesupcecilsharp.co.uk/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270116-sussexsingaround@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270116T110000
 SUMMARY:Lewes Saturday Folk Club and visiting singers — Sussex All-Day Singaround
 LOCATION:The Royal Oak\, Barcombe\, East Sussex
@@ -1334,8 +1307,17 @@ DESCRIPTION:Genres: English folk\nCost: Free\, £1 suggested collection\nJoin-in
 URL:http://www.lewessaturdayfolkclub.org/LAFC/prog2025.html
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270116-flotsam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270116T133000
+SUMMARY:Flotsam Sessions — Afternoon Show: Flotsam Folk Sessions
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: folk\nCost: Free\nSong workshop followed by an acoustic jam drawing on British\, Balkan and Middle Eastern traditions.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-10/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-10/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270116-rscds-burns@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270116T190000
 SUMMARY:Antonia McClintock — RSCDS London Burns Ceilidh and Supper
 LOCATION:St Columba's Church Hall\, Pont Street\, London
@@ -1344,7 +1326,7 @@ URL:https://www.rscdslondon.org.uk/burns-ceilidh
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270116-breabachventdunord@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270116T193000
 SUMMARY:Breabach & Le Vent du Nord — Breabach & Le Vent du Nord
 LOCATION:Kings Place (Hall One)\, King's Cross\, London
@@ -1353,7 +1335,7 @@ URL:https://www.kingsplace.co.uk/whats-on/folk/breabach-le-vent-du-nord/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270116-pinstripe-nightjar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270116T210000
 SUMMARY:Pinstripe Suit — Pinstripe Suit
 LOCATION:Nightjar\, Shoreditch\, London
@@ -1362,7 +1344,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/pinstripe-suit-shoreditch
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270117-fleetingparadise@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270117T123000
 SUMMARY:Ewan Bleach & The Fleeting Paradise Orchestra — A Lunch Gig with Ewan Bleach & The Fleeting Paradise Orchestra
 LOCATION:Jamboree\, King's Cross\, London
@@ -1370,8 +1352,26 @@ DESCRIPTION:Genres: hot jazz · swing · Kansas City swing\nCost: £14.90 standa
 URL:https://wegottickets.com/f/32469
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270117-prospective@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270117T150000
+SUMMARY:Prospective Collective — Afternoon Show: Swing With The Prospective Collective
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: swing\nCost: Free / donations\nSmall-band vintage swing from 15:00 to 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-27/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270117-doolally@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270117T160000
+SUMMARY:Doolally Tap — Doolally Tap at The Ivy House
+LOCATION:The Ivy House\, Nunhead\, London
+DESCRIPTION:Genres: New Orleans / trad jazz · hot jazz · swing\nCost: Free\nFree afternoon New Orleans jazz. The pub welcomes accompanied children until 20:00.\nhttps://www.doolallytap.net/go/events/6840044?feature_id=99258&occurrence_id=791502210&popup=1
+URL:https://www.doolallytap.net/go/events/6840044?feature_id=99258&occurrence_id=791502210&popup=1
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270117-errollintonjamboree@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270117T203000
 SUMMARY:The Errol Linton Band — The Errol Linton Band
 LOCATION:Jamboree\, King’s Cross\, London
@@ -1379,8 +1379,17 @@ DESCRIPTION:Genres: blues\nCost: £13.20 / £8.80 concession including fee\nHarm
 URL:https://wegottickets.com/f/33351
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270118-fidelio@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270118T193000
+SUMMARY:Ray Rafols\, Cornelius Corkery\, Sol Grimshaw and Toby Yapp — Django at the Cafe
+LOCATION:Fidelio Cafe\, Clerkenwell\, London
+DESCRIPTION:Genres: gypsy jazz · swing\nCost: £25\nViolin\, two guitars and bass play Hot Club swing downstairs. One ticket covers the 19:30 and 20:30 sets.\nhttps://www.fideliocafe.com/whats-on/django-at-the-cafe-10-august-9nf22-995zy-7hjb4-ssz77
+URL:https://www.fideliocafe.com/whats-on/django-at-the-cafe-10-august-9nf22-995zy-7hjb4-ssz77
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270118-dovesvagaries@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270118T201500
 SUMMARY:Dove’s Vagaries — Dove’s Vagaries
 LOCATION:Croydon Folk Club at Ruskin House\, Croydon\, South London
@@ -1389,7 +1398,7 @@ URL:https://wegottickets.com/f/32730
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270119-celticsession@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270119T203000
 SUMMARY:Jamboree Celtic session musicians — Traditional Irish & Celtic Session
 LOCATION:Jamboree\, King's Cross\, London
@@ -1398,7 +1407,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-irish-and-celtic-folk-music-in-l
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270120-tjjohnsonjamboree@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270120T150000
 SUMMARY:TJ Johnson — Afternoon Show: TJ Johnson's Peak of the Week
 LOCATION:Jamboree\, King's Cross\, London
@@ -1407,7 +1416,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-99/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270120-jimcausley-wassail@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270120T193000
 SUMMARY:Jim Causley — Wassail with Jim Causley
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -1416,7 +1425,7 @@ URL:https://www.folkengland.org/whats-on/26-gigs/16382-wassail-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270121-cutashine@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270121T194500
 SUMMARY:Cut A Shine — Burns Night Ceilidh
 LOCATION:Round Chapel\, Hackney\, London
@@ -1425,7 +1434,7 @@ URL:https://www.cutashine.co.uk/events/burns-night-ceilidh-thurs-21st
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270121-chisholmmcgoldrick@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270121T200000
 SUMMARY:Duncan Chisholm\, Michael McGoldrick\, Gerry O'Connor & Tony Byrne — Duncan Chisholm\, Michael McGoldrick\, Gerry O'Connor & Tony Byrne
 LOCATION:Kings Place (Hall One)\, King's Cross\, London
@@ -1434,7 +1443,7 @@ URL:https://www.kingsplace.co.uk/whats-on/folk/chisholm-mcgoldrick-o-connor-and-
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270121-cablestreet@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270121T203000
 SUMMARY:Ewan Bleach & The Cable Street Rag Band — Limehouse de Reverie with The Cable Street Rag Band
 LOCATION:Jamboree\, King's Cross\, London
@@ -1443,7 +1452,7 @@ URL:https://wegottickets.com/f/32470
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270122-sassenachsparty@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270122T184500
 SUMMARY:The Sassenachs — Burns Night Ceilidh and Party
 LOCATION:Big Penny Social\, Walthamstow\, London
@@ -1452,7 +1461,7 @@ URL:https://bigpennysocial.co.uk/whats-on/burns-night-party
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270122-fiddleparadiddle-burns@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270122T191500
 SUMMARY:Fiddle Paradiddle — Fiddle Paradiddle - Burns Night Ceilidh and Supper
 LOCATION:St Thomas Church\, Balham\, London
@@ -1461,7 +1470,7 @@ URL:https://popupceilidh.co.uk/dates/burns-night-ceilidh-and-supper-22-jan-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270122-cutashine@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270122T194500
 SUMMARY:Cut A Shine — Burns Night Ceilidh
 LOCATION:Round Chapel\, Hackney\, London
@@ -1470,7 +1479,7 @@ URL:https://www.cutashine.co.uk/events/burns-night-barn-dance-friday
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270122-daiprice-aldunn@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270122T200000
 SUMMARY:Dai Price & Al Dunn — Dai Price & Al Dunn
 LOCATION:Green Note (Basement Bar)\, Camden\, London
@@ -1479,7 +1488,7 @@ URL:https://wegottickets.com/f/32230
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270122-porchesterburns@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270122T200000
 SUMMARY:London Ceilidh Club live band and piper — Burns supper and ceilidh at Porchester Hall
 LOCATION:Porchester Hall\, Bayswater\, London
@@ -1488,7 +1497,7 @@ URL:https://ceilidhclub.com/event/ceilidh-club-burns-night-london-22-1-27-porche
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270122-lochnagar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270122T200000
 SUMMARY:Lochnagar — London Ceilidh Club with Lochnagar
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -1497,7 +1506,7 @@ URL:https://ceilidhclub.com/event/london-ceilidh-club-22-1-27-cecil-sharp-house/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270123-sassenachsfamily1530@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270123T153000
 SUMMARY:The Sassenachs — Family Burns Night Ceilidh – 15:30 session
 LOCATION:Big Penny Social\, Walthamstow\, London
@@ -1506,7 +1515,7 @@ URL:https://bigpennysocial.co.uk/whats-on/family-burns-night-ceilidh
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270123-sassenachs1900@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270123T190000
 SUMMARY:The Sassenachs — Burns Night Ceilidh – 19:00 session
 LOCATION:Big Penny Social\, Walthamstow\, London
@@ -1515,7 +1524,7 @@ URL:https://bigpennysocial.co.uk/whats-on/burns-night-party-saturday
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270123-cutashine@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270123T194500
 SUMMARY:Cut A Shine — Burns Night Ceilidh
 LOCATION:Round Chapel\, Hackney\, London
@@ -1524,7 +1533,7 @@ URL:https://www.cutashine.co.uk/events/burns-night-barn-dance-saturday-22nd-jan
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270123-teada-icc@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270123T200000
 SUMMARY:Téada — Teada in Concert
 LOCATION:Irish Cultural Centre\, Hammersmith\, London
@@ -1533,7 +1542,7 @@ URL:https://irishculturalcentre.co.uk/event/teada-in-concert/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270123-porchesterburns@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270123T200000
 SUMMARY:London Ceilidh Club live band and piper — Burns supper and ceilidh at Porchester Hall
 LOCATION:Porchester Hall\, Bayswater\, London
@@ -1542,7 +1551,7 @@ URL:https://ceilidhclub.com/event/ceilidh-club-burns-night-london-23-1-27-porche
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270123-lochnagar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270123T200000
 SUMMARY:Lochnagar — London Ceilidh Club with Lochnagar
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -1551,7 +1560,7 @@ URL:https://ceilidhclub.com/event/london-ceilidh-club-23-1-27-cecil-sharp-house/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270123-sassenachs2030@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270123T203000
 SUMMARY:The Sassenachs — Burns Night Ceilidh – 20:30 session
 LOCATION:Big Penny Social\, Walthamstow\, London
@@ -1560,7 +1569,7 @@ URL:https://bigpennysocial.co.uk/whats-on/burns-night-party-saturday
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270123-sassenachs2200@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270123T220000
 SUMMARY:The Sassenachs — Burns Night Ceilidh – 22:00 session
 LOCATION:Big Penny Social\, Walthamstow\, London
@@ -1569,7 +1578,7 @@ URL:https://bigpennysocial.co.uk/whats-on/burns-night-party-saturday
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270123-stroma@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Stroma — Burns supper and ceilidh with Stroma
@@ -1579,7 +1588,7 @@ URL:https://www.weemovers.co.uk/shopfront/p/evening-ceilidh-and-burns-supper-ind
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270124-sassenachsfamily1300@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270124T130000
 SUMMARY:The Sassenachs — Family Burns Night Ceilidh – 13:00 session
 LOCATION:Big Penny Social\, Walthamstow\, London
@@ -1588,7 +1597,7 @@ URL:https://bigpennysocial.co.uk/whats-on/family-burns-night-ceilidh
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270124-goodman@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270124T150000
 SUMMARY:Jazz Repertory Company (Pete Long and His Goodmen) — The Benny Goodman Orchestra's famous 1938 Carnegie Hall Concert
 LOCATION:Cadogan Hall\, Sloane Square\, SW London
@@ -1596,8 +1605,17 @@ DESCRIPTION:Genres: swing\nPromoted from watchlist now on sale — complete 1938
 URL:https://cadoganhall.com/whats-on/the-benny-goodman-orchestras-famous-1938-carnegie-hall-concert-2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270124-prospective@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270124T150000
+SUMMARY:Prospective Collective — Afternoon Show: Swing With The Prospective Collective
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: swing\nCost: Free / donations\nSmall-band vintage swing from 15:00 to 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-28/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-28/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270124-sassenachsfamily1530@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270124T153000
 SUMMARY:The Sassenachs — Family Burns Night Ceilidh – 15:30 session
 LOCATION:Big Penny Social\, Walthamstow\, London
@@ -1606,7 +1624,7 @@ URL:https://bigpennysocial.co.uk/whats-on/family-burns-night-ceilidh
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270124-mairtinoconnor-icc@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270124T193000
 SUMMARY:Máirtín O’Connor\, Cathal Hayden & Séamie O’Dowd — The Máirtín O’Connor Trio
 LOCATION:Irish Cultural Centre\, Hammersmith\, London
@@ -1615,7 +1633,7 @@ URL:https://irishculturalcentre.co.uk/event/the-mairtin-oconnor-trio/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270124-cutashine@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270124T194500
 SUMMARY:Cut A Shine — Burns Night Ceilidh
 LOCATION:Round Chapel\, Hackney\, London
@@ -1624,7 +1642,7 @@ URL:https://www.cutashine.co.uk/events/burns-night-ceilidh-sunday-24th
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270124-twickfolkbirthday@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270124T194500
 SUMMARY:TwickFolk performers past and present — TwickFolk 44th birthday concert
 LOCATION:The Cabbage Patch\, Twickenham\, London
@@ -1633,7 +1651,7 @@ URL:https://www.twickfolk.co.uk/events/twickfolk-birthday-concert-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270124-dai-nightjar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270124T210000
 SUMMARY:Dai Price — Dai Price at Nightjar
 LOCATION:Nightjar Shoreditch\, Shoreditch\, London
@@ -1642,7 +1660,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/dai-price-session
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270125-swandyer@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270125T201500
 SUMMARY:Vicki Swan & Jonny Dyer — Vicki Swan & Jonny Dyer
 LOCATION:Croydon Folk Club at Ruskin House\, Croydon\, South London
@@ -1651,7 +1669,7 @@ URL:https://wegottickets.com/f/32731
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270125-sassenachssupper@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270125T203000
 SUMMARY:The Sassenachs — Burns supper and ceilidh
 LOCATION:Big Penny Social\, Walthamstow\, London
@@ -1660,7 +1678,7 @@ URL:https://bigpennysocial.co.uk/whats-on/burns-night-supper
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270126-celticsession@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270126T203000
 SUMMARY:Jamboree Celtic session musicians — Traditional Irish & Celtic Session
 LOCATION:Jamboree\, King's Cross\, London
@@ -1669,7 +1687,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-irish-and-celtic-folk-music-in-l
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270127-tjjohnsonjamboree@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270127T150000
 SUMMARY:TJ Johnson — Afternoon Show: TJ Johnson's Peak of the Week
 LOCATION:Jamboree\, King's Cross\, London
@@ -1678,7 +1696,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-100/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270127-danimilano-nightjar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270127T210000
 SUMMARY:Dani Milano — Dani Milano
 LOCATION:Nightjar Shoreditch\, Shoreditch\, London
@@ -1687,7 +1705,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/dani-milano-duo
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270128-ceilidhliberation@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270128T183000
 SUMMARY:Ceilidh Liberation Front — Burns Night Ceilidh
 LOCATION:Grand Junction\, Paddington\, London
@@ -1696,7 +1714,7 @@ URL:https://grandjunction.org.uk/events/nest-collective-burns-night-ceilidh/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270128-scottishnight-islington@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270128T200000
 SUMMARY:Duncan Menzies\, Adam Beattie and Will Chamberlain — Islington Folk Club - Scottish evening
 LOCATION:Islington Folk Club at Brewhouse & Kitchen\, Highbury\, London
@@ -1705,7 +1723,7 @@ URL:https://www.islingtonfolkclub.co.uk/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270128-dibrassspora-greennote@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270128T203000
 SUMMARY:DiBrassspora — DiBrassspora
 LOCATION:Green Note\, Camden\, London
@@ -1714,7 +1732,7 @@ URL:https://wegottickets.com/f/31258
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270128-cablestreet@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270128T203000
 SUMMARY:Ewan Bleach & The Cable Street Rag Band — Limehouse de Reverie with The Cable Street Rag Band
 LOCATION:Jamboree\, King's Cross\, London
@@ -1723,7 +1741,7 @@ URL:https://wegottickets.com/f/32471
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270129-ceilidhliberation@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270129T183000
 SUMMARY:Ceilidh Liberation Front — Burns Night Ceilidh
 LOCATION:Grand Junction\, Paddington\, London
@@ -1732,7 +1750,7 @@ URL:https://grandjunction.org.uk/events/nest-collective-burns-night-ceilidh/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270129-runnymede@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270129T193000
 SUMMARY:Graham Smith's Shades of Jazz — Graham Smith's Shades of Jazz
 LOCATION:Runnymede Jazz Club at The Addlestone Centre\, Addlestone\, Surrey
@@ -1741,7 +1759,7 @@ URL:https://runnymedejazzclub.chessck.co.uk/ForthcomingBands
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270129-tamsinelliott@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270129T200000
 SUMMARY:Tamsin Elliott Trio — Tamsin Elliott Trio
 LOCATION:Kings Place (Hall Two)\, King's Cross\, London
@@ -1750,7 +1768,7 @@ URL:https://www.kingsplace.co.uk/whats-on/folk/tamsin-elliott-trio-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270129-mattholborn@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270129T200000
 SUMMARY:Matt Holborn Trio — Matt Holborn Trio
 LOCATION:Green Note (Basement Bar)\, Camden\, London
@@ -1759,7 +1777,7 @@ URL:https://wegottickets.com/f/32232
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270129-joewebb-kingsplace@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270129T200000
 SUMMARY:Joe Webb’s 7-A-Side — Joe Webb’s 7-A-Side
 LOCATION:Kings Place\, Hall One\, King’s Cross\, London
@@ -1768,7 +1786,7 @@ URL:https://www.kingsplace.co.uk/whats-on/jazz/joe-webbs-7-a-side/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270130-quaggymorris@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270130T133000
 SUMMARY:Quaggy Morris — Penge orchard wassail
 LOCATION:Orchard\, Alexandra Recreation Ground\, Penge\, South London
@@ -1776,8 +1794,17 @@ DESCRIPTION:Genres: English folk · folk dance / ceilidh\nAn hour of traditional
 URL:https://www.quaggymorris.co.uk/events.html
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270130-klezjammers@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270130T140000
+SUMMARY:The Klezjammers — Afternoon Show: Klezmer Jam!
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nKlezmer tunes and Yiddish songs until 17:00. Families can listen or dance.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270130-familyceilidh@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270130T150000
 SUMMARY:Ceilidh Liberation Front — Burns Family Ceilidh
 LOCATION:Grand Junction\, Paddington\, London
@@ -1786,7 +1813,7 @@ URL:https://thenestcollective.co.uk/events/burns-family-ceilidh
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270130-ceilidhliberation@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270130T183000
 SUMMARY:Ceilidh Liberation Front — Burns Night Ceilidh
 LOCATION:Grand Junction\, Paddington\, London
@@ -1795,7 +1822,7 @@ URL:https://grandjunction.org.uk/events/nest-collective-burns-night-ceilidh/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270130-cadillac-kings-green-note@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270130T203000
 SUMMARY:The Cadillac Kings — The Cadillac Kings
 LOCATION:Green Note\, Camden\, London
@@ -1804,7 +1831,7 @@ URL:https://wegottickets.com/f/29573
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270131-ladeferlance@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270131T150000
 SUMMARY:La Déferlance — La Déferlance
 LOCATION:Kings Place (Hall Two)\, King's Cross\, London
@@ -1812,8 +1839,17 @@ DESCRIPTION:Genres: folk\nCost: £22 + booking fee\nQuebec traditional music wit
 URL:https://www.kingsplace.co.uk/whats-on/folk/la-deferlance/
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270131-prospective@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270131T150000
+SUMMARY:Prospective Collective — Afternoon Show: Swing With The Prospective Collective
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: swing\nCost: Free / donations\nSmall-band vintage swing from 15:00 to 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-29/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-29/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270131-twickfolksing@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270131T194500
 SUMMARY:TwickFolk singers and musicians — Singaround: informal unplugged song circle
 LOCATION:The Cabbage Patch (Patchworks)\, Twickenham
@@ -1822,7 +1858,7 @@ URL:https://www.twickfolk.co.uk/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270201-elsie-franklin-rockettes@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270201T203000
 SUMMARY:Elsie Franklin and the Rockettes — Elsie Franklin and the Rockettes
 LOCATION:Green Note\, Camden\, London
@@ -1831,7 +1867,7 @@ URL:https://wegottickets.com/f/29887
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270202-celticsession@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270202T203000
 SUMMARY:Jamboree Celtic session musicians — Traditional Irish & Celtic Session
 LOCATION:Jamboree\, King's Cross\, London
@@ -1840,7 +1876,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-irish-and-celtic-folk-music-in-l
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270203-tjjohnsonjamboree@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270203T150000
 SUMMARY:TJ Johnson — Afternoon Show: TJ Johnson's Peak of the Week
 LOCATION:Jamboree\, King's Cross\, London
@@ -1849,7 +1885,7 @@ URL:https://www.jamboreevenue.co.uk/events/page/2/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270203-fiddleparadiddle-bedford@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270203T193000
 SUMMARY:Fiddle Paradiddle — Fiddle Paradiddle Pop-up Ceilidh
 LOCATION:The Bedford Ballroom\, Balham\, London
@@ -1858,7 +1894,7 @@ URL:https://popupceilidh.co.uk/dates/pop-up-ceilidh-the-bedford-3-2027-02-03/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270203-alistairanderson@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270203T193000
 SUMMARY:Alistair Anderson — Alistair Anderson
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -1867,7 +1903,7 @@ URL:https://www.folkengland.org/whats-on/26-gigs/16388-alistair-anderson-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270203-eric-nightjar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270203T210000
 SUMMARY:Eric Ranzoni — Eric Ranzoni at Nightjar
 LOCATION:Nightjar Shoreditch\, Shoreditch\, London
@@ -1876,7 +1912,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/eric-ranzoni-session
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270204-sacredharp-southwark@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270204T193000
 SUMMARY:London Sacred Harp — Sacred Harp singing in Southwark
 LOCATION:Christ Church Southwark\, Southwark\, London
@@ -1885,7 +1921,7 @@ URL:https://londonsacredharp.org/upcoming-singings/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270204-cablestreet@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270204T203000
 SUMMARY:Ewan Bleach & The Cable Street Rag Band — Limehouse de Reverie with The Cable Street Rag Band
 LOCATION:Jamboree\, King's Cross\, London
@@ -1894,7 +1930,7 @@ URL:https://wegottickets.com/f/32472
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270205-claras-guildford@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270205T193000
 SUMMARY:The Claras — The Claras at the GI Music Lounge
 LOCATION:The Guildford Institute\, Guildford\, Surrey
@@ -1903,7 +1939,7 @@ URL:https://www.guildford-institute.org.uk/event/the-claras-we021/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270205-the-nightjar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270205T210000
 SUMMARY:The Fallen Heroes — The Fallen Heroes at Nightjar
 LOCATION:Nightjar Shoreditch\, Shoreditch\, London
@@ -1911,8 +1947,17 @@ DESCRIPTION:Genres: New Orleans / trad jazz · swing\nCost: £10 cover\nThe Mart
 URL:https://www.barnightjar.com/shoreditch-listings/the-fallen-heroes-quartet
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270206-balkanromajam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270206T140000
+SUMMARY:Members of shunTA! — Afternoon Show: Balkan and Roma Jam
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nGuided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-14/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-14/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270206-squarepeg@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270206T200000
 SUMMARY:Square Peg — Square Peg
 LOCATION:Green Note (Basement Bar)\, Camden\, London
@@ -1921,7 +1966,7 @@ URL:https://wegottickets.com/f/32234
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270207-fleetingparadise@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270207T123000
 SUMMARY:Ewan Bleach & The Fleeting Paradise Orchestra — A Lunch Gig with Ewan Bleach & The Fleeting Paradise Orchestra
 LOCATION:Jamboree\, King's Cross\, London
@@ -1929,8 +1974,17 @@ DESCRIPTION:Genres: hot jazz · swing · Kansas City swing\nCost: £14.90 standa
 URL:https://wegottickets.com/f/32473
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270207-prospective@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270207T150000
+SUMMARY:Prospective Collective — Afternoon Show: Swing With The Prospective Collective
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: swing\nCost: Free / donations\nSmall-band vintage swing from 15:00 to 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-30/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-30/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270207-benji-kirkpatrick-twickfolk@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270207T194500
 SUMMARY:Benji Kirkpatrick — Benji Kirkpatrick
 LOCATION:The Cabbage Patch\, Twickenham
@@ -1939,7 +1993,7 @@ URL:https://www.twickfolk.co.uk/events/benji-kirkpatrick/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270207-harrydiplock@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270207T200000
 SUMMARY:Harry Diplock and guests — Harry Diplock Sessions
 LOCATION:The Basement at Green Note\, Camden\, London
@@ -1948,7 +2002,7 @@ URL:https://wegottickets.com/f/32817
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270208-sunshineepsom@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270208T130000
 SUMMARY:Tony Scriven’s Sunshine Band — Tony Scriven’s Sunshine Band
 LOCATION:Epsom Hot Jazz Club (St Joseph’s Church Hall)\, Epsom\, Surrey
@@ -1957,7 +2011,7 @@ URL:https://www.thejazzguide.co.uk/venues/listing/epsom-hot-jazz-club-new-venue
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270209-celticsession@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270209T203000
 SUMMARY:Jamboree Celtic session musicians — Traditional Irish & Celtic Session
 LOCATION:Jamboree\, King's Cross\, London
@@ -1966,7 +2020,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-irish-and-celtic-folk-music-in-l
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270210-tjjohnsonjamboree@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270210T150000
 SUMMARY:TJ Johnson — Afternoon Show: TJ Johnson's Peak of the Week
 LOCATION:Jamboree\, King's Cross\, London
@@ -1975,7 +2029,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-102/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270210-brookswilliams@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270210T203000
 SUMMARY:Brooks Williams — Brooks Williams
 LOCATION:Dorking Folk Club at Dorking Golf Club\, Dorking\, Surrey
@@ -1984,7 +2038,7 @@ URL:https://dorkingfolkclub.org.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270211-cablestreet@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270211T203000
 SUMMARY:Ewan Bleach & The Cable Street Rag Band — Limehouse de Reverie with The Cable Street Rag Band
 LOCATION:Jamboree\, King's Cross\, London
@@ -1993,7 +2047,7 @@ URL:https://wegottickets.com/f/32474
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270212-swinglive@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270212T190000
 SUMMARY:Live swing band TBA — Bishopsgate Swing Live!
 LOCATION:Bishopsgate Institute (Great Hall)\, Liverpool St\, London
@@ -2002,7 +2056,7 @@ URL:https://www.bishopsgate.org.uk/whats-on/activity/swing-live-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270213-mckennafamily@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270213T200000
 SUMMARY:The McKenna Family — The McKenna Family in Concert
 LOCATION:Irish Cultural Centre\, Hammersmith\, London
@@ -2011,7 +2065,7 @@ URL:https://irishculturalcentre.co.uk/event/the-mckenna-family-in-concert/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270213-londonbarndance@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270213T200000
 SUMMARY:Fiddlechicks — London Barndance with Fiddlechicks
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2020,7 +2074,7 @@ URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270213-hotfootspecials@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270213T200000
 SUMMARY:The Hotfoot Specials — The Hotfoot Specials
 LOCATION:Lewes Con Club\, Lewes\, East Sussex
@@ -2028,8 +2082,26 @@ DESCRIPTION:Genres: cajun\nCost: £10\nFiddle and accordion-led Louisiana dance 
 URL:https://www.eventbrite.co.uk/e/the-hotfoot-specials-tickets-2005143438000
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270214-prospective@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270214T150000
+SUMMARY:Prospective Collective — Afternoon Show: Swing With The Prospective Collective
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: swing\nCost: Free / donations\nSmall-band vintage swing from 15:00 to 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-31/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-31/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270214-doolally@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270214T193000
+SUMMARY:Doolally Tap — Doolally Tap at Colchester Jazz Club
+LOCATION:Marks Tey Parish Hall\, Marks Tey\, Essex
+DESCRIPTION:Genres: New Orleans / trad jazz · hot jazz · swing\nFor this evening trip\, cross London to Liverpool Street for Marks Tey and check the last train home. Tickets on the door.\nhttps://www.doolallytap.net/go/events/6840051?feature_id=99258&occurrence_id=791502229&popup=1
+URL:https://www.doolallytap.net/go/events/6840051?feature_id=99258&occurrence_id=791502229&popup=1
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270215-jovanabackovic-greennote@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270215T203000
 SUMMARY:Jovana Backovic — Folk and Roots presents Jovana Backovic
 LOCATION:Green Note\, Camden\, London
@@ -2038,7 +2110,7 @@ URL:https://events.liveit.io/folk-and-roots/jovana-backovic/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270216-celticsession@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270216T203000
 SUMMARY:Jamboree Celtic session musicians — Traditional Irish & Celtic Session
 LOCATION:Jamboree\, King's Cross\, London
@@ -2047,7 +2119,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-irish-and-celtic-folk-music-in-l
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270217-tjjohnsonjamboree@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270217T150000
 SUMMARY:TJ Johnson — Afternoon Show: TJ Johnson's Peak of the Week
 LOCATION:Jamboree\, King's Cross\, London
@@ -2056,7 +2128,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-103/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270218-cablestreet@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270218T203000
 SUMMARY:Ewan Bleach & The Cable Street Rag Band — Limehouse de Reverie with The Cable Street Rag Band
 LOCATION:Jamboree\, King's Cross\, London
@@ -2065,7 +2137,7 @@ URL:https://wegottickets.com/f/32475
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270219-kneesup-folkcampspartyband@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Folk Camps Party Band with Sheena Masson — Knees Up Cecil Sharp Ceilidh - Folk Camps Party Band
@@ -2074,8 +2146,17 @@ DESCRIPTION:Genres: folk dance / ceilidh · English folk\nCost: ?15\; ?10 conces
 URL:https://www.kneesupcecilsharp.co.uk/programme.html
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270220-flotsam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270220T133000
+SUMMARY:Flotsam Sessions — Afternoon Show: Flotsam Folk Sessions
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: folk\nCost: Free\nSong workshop followed by an acoustic jam drawing on British\, Balkan and Middle Eastern traditions.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-11/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-11/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270220-queerfolk@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270220T200000
 SUMMARY:Queer Folk — Queer Ceilidh Dance Party
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2084,7 +2165,7 @@ URL:https://www.folkengland.org/whats-on/27-dances/16391-queer-ceilidh-dance-par
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270220-pinstripe-nightjar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270220T210000
 SUMMARY:Pinstripe Suit — Pinstripe Suit
 LOCATION:Nightjar\, Shoreditch\, London
@@ -2093,7 +2174,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/pinstripe-suit-quartet
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270221-fleetingparadise@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270221T123000
 SUMMARY:Ewan Bleach & The Fleeting Paradise Orchestra — A Lunch Gig with Ewan Bleach & The Fleeting Paradise Orchestra
 LOCATION:Jamboree\, King's Cross\, London
@@ -2101,8 +2182,26 @@ DESCRIPTION:Genres: hot jazz · swing · Kansas City swing\nCost: £14.90 standa
 URL:https://wegottickets.com/f/32476
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270221-prospective@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270221T150000
+SUMMARY:Prospective Collective — Afternoon Show: Swing With The Prospective Collective
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: swing\nCost: Free / donations\nSmall-band vintage swing from 15:00 to 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-32/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-32/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270221-doolally@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270221T160000
+SUMMARY:Doolally Tap — Doolally Tap at The Ivy House
+LOCATION:The Ivy House\, Nunhead\, London
+DESCRIPTION:Genres: New Orleans / trad jazz · hot jazz · swing\nCost: Free\nFree afternoon New Orleans jazz. The pub welcomes accompanied children until 20:00.\nhttps://www.doolallytap.net/go/events/6840044?feature_id=99258&occurrence_id=791502211&popup=1
+URL:https://www.doolallytap.net/go/events/6840044?feature_id=99258&occurrence_id=791502211&popup=1
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270221-the-kimberleys-twickfolk@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270221T200000
 SUMMARY:The Kimberleys — The Kimberleys
 LOCATION:TwickFolk at The Cabbage Patch\, Twickenham
@@ -2110,8 +2209,17 @@ DESCRIPTION:Genres: British folk\nCost: £12 + 10% fee / £15 door\nTraditional 
 URL:https://wegottickets.com/f/26965
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270222-fidelio@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270222T193000
+SUMMARY:Ray Rafols\, Cornelius Corkery\, Sol Grimshaw and Toby Yapp — Django at the Cafe
+LOCATION:Fidelio Cafe\, Clerkenwell\, London
+DESCRIPTION:Genres: gypsy jazz · swing\nCost: £25\nViolin\, two guitars and bass play Hot Club swing downstairs. One ticket covers the 19:30 and 20:30 sets.\nhttps://www.fideliocafe.com/whats-on/django-at-the-cafe-10-august-9nf22-995zy-7hjb4-ssz77-4ftma
+URL:https://www.fideliocafe.com/whats-on/django-at-the-cafe-10-august-9nf22-995zy-7hjb4-ssz77-4ftma
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270222-ainsley-hamill-water-rats@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270222T200000
 SUMMARY:Ainsley Hamill — Ainsley Hamill
 LOCATION:The Water Rats\, King's Cross\, London
@@ -2120,7 +2228,7 @@ URL:https://events.liveit.io/folk-and-roots/ainsley-hamill-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270222-harpguitar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270222T201500
 SUMMARY:Chris Newman & Máire Ní Chathasaigh — Chris Newman & Máire Ní Chathasaigh
 LOCATION:Croydon Folk Club at Ruskin House\, Croydon\, South London
@@ -2129,7 +2237,7 @@ URL:https://wegottickets.com/f/32736
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270223-martinharley@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270223T201500
 SUMMARY:Martin Harley — Martin Harley solo
 LOCATION:Green Note\, Camden\, London
@@ -2138,7 +2246,7 @@ URL:https://wegottickets.com/f/32785
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270223-celticsession@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270223T203000
 SUMMARY:Jamboree Celtic session musicians — Traditional Irish & Celtic Session
 LOCATION:Jamboree\, King's Cross\, London
@@ -2147,7 +2255,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-irish-and-celtic-folk-music-in-l
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270224-tjjohnsonjamboree@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270224T150000
 SUMMARY:TJ Johnson — Afternoon Show: TJ Johnson's Peak of the Week
 LOCATION:Jamboree\, King's Cross\, London
@@ -2156,7 +2264,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-104/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270224-martinharley@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270224T201500
 SUMMARY:Martin Harley — Martin Harley solo
 LOCATION:Green Note\, Camden\, London
@@ -2165,7 +2273,7 @@ URL:https://wegottickets.com/f/32786
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270224-bobwood@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270224T203000
 SUMMARY:Bob Wood — Bob Wood
 LOCATION:Dorking Folk Club at Dorking Golf Club\, Dorking\, Surrey
@@ -2174,7 +2282,7 @@ URL:https://dorkingfolkclub.org.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270225-swandyer@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270225T200000
 SUMMARY:Vicki Swan & Jonny Dyer — Vicki Swan & Jonny Dyer
 LOCATION:Islington Folk Club at Brewhouse & Kitchen\, Islington\, London
@@ -2183,7 +2291,7 @@ URL:https://www.swan-dyer.co.uk/gigs/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270225-cablestreet@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270225T203000
 SUMMARY:Ewan Bleach & The Cable Street Rag Band — Limehouse de Reverie with The Cable Street Rag Band
 LOCATION:Jamboree\, King's Cross\, London
@@ -2192,7 +2300,7 @@ URL:https://wegottickets.com/f/32477
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270226-runnymede@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270226T193000
 SUMMARY:Dave Browning's Jazz Cats — Dave Browning's Jazz Cats
 LOCATION:Runnymede Jazz Club at The Addlestone Centre\, Addlestone\, Surrey
@@ -2201,7 +2309,7 @@ URL:https://runnymedejazzclub.chessck.co.uk/ForthcomingBands
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270226-cohenbraithwaite@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270226T200000
 SUMMARY:Cohen Braithwaite-Kilcoyne — Cohen Braithwaite-Kilcoyne
 LOCATION:Kings Place (Hall Two)\, King's Cross\, London
@@ -2209,8 +2317,17 @@ DESCRIPTION:Genres: English folk\nCost: £15.50 + booking fee\nTraditional Engli
 URL:https://www.kingsplace.co.uk/whats-on/folk/cohen-braithwaite-kilcoyne-3/
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270227-klezjammers@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270227T140000
+SUMMARY:The Klezjammers — Afternoon Show: Klezmer Jam!
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nKlezmer tunes and Yiddish songs until 17:00. Families can listen or dance.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-2/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270227-errollinton@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270227T203000
 SUMMARY:Errol Linton with Adam Blake and Lance Rose — Errol Linton
 LOCATION:Green Note\, Camden\, London
@@ -2219,7 +2336,7 @@ URL:https://wegottickets.com/f/31484
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270228-familybarndance@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270228T150000
 SUMMARY:Tina Morris (caller) with live musicians — Family Barn Dance
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2227,8 +2344,17 @@ DESCRIPTION:Genres: folk dance / ceilidh\nCost: £11 adults\, £9 under 18\, £2
 URL:https://www.folkengland.org/whats-on/27-dances/16306-28-02-27-familybarndance
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270228-prospective@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270228T150000
+SUMMARY:Prospective Collective — Afternoon Show: Swing With The Prospective Collective
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: swing\nCost: Free / donations\nSmall-band vintage swing from 15:00 to 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-33/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-33/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270228-twickfolksing@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270228T194500
 SUMMARY:TwickFolk singers and musicians — Singaround: informal unplugged song circle
 LOCATION:The Cabbage Patch (Patchworks)\, Twickenham
@@ -2237,7 +2363,7 @@ URL:https://www.twickfolk.co.uk/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270302-celticsession@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270302T203000
 SUMMARY:Jamboree Celtic session musicians — Traditional Irish & Celtic Session
 LOCATION:Jamboree\, King's Cross\, London
@@ -2246,7 +2372,7 @@ URL:https://www.jamboreevenue.co.uk/events/celtic-session-70/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270303-fiddleparadiddle-bedford@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270303T193000
 SUMMARY:Fiddle Paradiddle — Fiddle Paradiddle Pop-up Ceilidh
 LOCATION:The Bedford Ballroom\, Balham\, London
@@ -2255,7 +2381,7 @@ URL:https://popupceilidh.co.uk/dates/pop-up-ceilidh-the-bedford-3-2027-02-03-202
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270303-mazoconnor-slaughtered@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270303T201500
 SUMMARY:Maz O’Connor — Maz O’Connor
 LOCATION:The Slaughtered Lamb\, Clerkenwell\, London
@@ -2264,7 +2390,7 @@ URL:https://events.liveit.io/folk-and-roots/maz-oconnor-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270303-eric-nightjar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270303T210000
 SUMMARY:Eric Ranzoni — Eric Ranzoni at Nightjar
 LOCATION:Nightjar Shoreditch\, Shoreditch\, London
@@ -2273,7 +2399,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/eric-ranzoni-live
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270305-mcgoldrick-icc@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270305T200000
 SUMMARY:Mike McGoldrick\, John McCusker & John Doyle — McGoldrick McCusker Doyle Tour 2027
 LOCATION:Irish Cultural Centre\, Hammersmith\, London
@@ -2282,7 +2408,7 @@ URL:https://irishculturalcentre.co.uk/event/mcgoldrick-mccusker-doyle-tour-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270305-ewanbleach@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270305T200000
 SUMMARY:Ewan Bleach — Ewan Bleach in the Basement
 LOCATION:The Basement at Green Note\, Camden\, London
@@ -2291,7 +2417,7 @@ URL:https://wegottickets.com/f/32821
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270305-tim-nightjar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270305T210000
 SUMMARY:Tim Penn & The Second Line — Tim Penn & The Second Line at Nightjar
 LOCATION:Nightjar Shoreditch\, Shoreditch\, London
@@ -2299,8 +2425,17 @@ DESCRIPTION:Genres: rhythm and blues · blues\nCost: £10 cover\nPiano-led band 
 URL:https://www.barnightjar.com/shoreditch-listings/tim-penn-the-second-line-live
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270306-balkanromajam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270306T140000
+SUMMARY:Members of shunTA! — Afternoon Show: Balkan and Roma Jam
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nGuided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-15/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-15/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270308-mcgillivrayburke@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270308T201500
 SUMMARY:Fran McGillivray & Mike Burke — Fran McGillivray & Mike Burke
 LOCATION:Croydon Folk Club at Ruskin House\, Croydon\, South London
@@ -2309,7 +2444,7 @@ URL:https://wegottickets.com/f/32737
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270309-celticsession@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270309T203000
 SUMMARY:Jamboree Celtic session musicians — Traditional Irish & Celtic Session
 LOCATION:Jamboree\, King's Cross\, London
@@ -2318,7 +2453,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-irish-and-celtic-folk-music-in-l
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270310-hentyenglish@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270310T203000
 SUMMARY:Henty and English — Henty and English
 LOCATION:Dorking Folk Club at Dorking Golf Club\, Dorking\, Surrey
@@ -2327,7 +2462,7 @@ URL:https://dorkingfolkclub.org.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270310-ben-nightjar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270310T210000
 SUMMARY:Ben Martyn — Ben Martyn at Nightjar
 LOCATION:Nightjar Shoreditch\, Shoreditch\, London
@@ -2335,8 +2470,17 @@ DESCRIPTION:Genres: roots jazz · rhythm and blues\nCost: £6 cover\nThe Fallen 
 URL:https://www.barnightjar.com/shoreditch-listings/ben-martyn-solo
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270311-doolally@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270311T193000
+SUMMARY:Doolally Tap — Doolally Tap at Sidcup Jazz Club
+LOCATION:Footscray Social Club\, Sidcup\, Kent
+DESCRIPTION:Genres: New Orleans / trad jazz · hot jazz · swing\nTake Southeastern from Waterloo East to Sidcup\, then allow time for the bus to Foots Cray. Tickets on the door.\nhttps://www.doolallytap.net/go/events/6840046?feature_id=99258&occurrence_id=791502220&popup=1
+URL:https://www.doolallytap.net/go/events/6840046?feature_id=99258&occurrence_id=791502220&popup=1
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270311-davismcmullen@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270311T200000
 SUMMARY:Rachel Davis & Darren McMullen — Rachel Davis & Darren McMullen
 LOCATION:Kings Place (Hall Two)\, King's Cross\, London
@@ -2345,7 +2489,7 @@ URL:https://www.kingsplace.co.uk/whats-on/folk/rachel-davis-darren-mcmullen/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270312-pokeylafarge@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270312T190000
 SUMMARY:Pokey LaFarge — Pokey LaFarge
 LOCATION:Islington Assembly Hall\, Islington\, London
@@ -2354,7 +2498,7 @@ URL:https://dice.fm/event/3o7mgx-pokey-lafarge-12th-mar-islington-assembly-hall-
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270312-mcgoldrick@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270312T200000
 SUMMARY:Mike McGoldrick\, John McCusker & John Doyle — McGoldrick\, McCusker & Doyle
 LOCATION:Irish Cultural Centre\, Hammersmith\, London
@@ -2363,7 +2507,7 @@ URL:https://irishculturalcentre.co.uk/whats-on/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270312-domglynn-greennote@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270312T203000
 SUMMARY:Dom Glynn & His Sunday Best — Dom Glynn & His Sunday Best
 LOCATION:Green Note\, Camden\, London
@@ -2372,7 +2516,7 @@ URL:https://wegottickets.com/f/32294
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270313-londonbarndance@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270313T200000
 SUMMARY:Vertical Expression — London Barndance with Vertical Expression
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2381,7 +2525,7 @@ URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270313-porchswingblues@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270313T200000
 SUMMARY:Porch Swing Blues — Porch Swing Blues
 LOCATION:The Basement at Green Note\, Camden\, London
@@ -2390,7 +2534,7 @@ URL:https://wegottickets.com/f/32824
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270314-familybarndance@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270314T150000
 SUMMARY:Family Barn Dance
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2399,7 +2543,7 @@ URL:https://www.folkengland.org/whats-on/27-dances/16307-14-03-27-familybarndanc
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270314-tim-nightjar@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270314T210000
 SUMMARY:Tim Penn & Chris Proctor — Tim Penn & Chris Proctor at Nightjar
 LOCATION:Nightjar Shoreditch\, Shoreditch\, London
@@ -2408,7 +2552,7 @@ URL:https://www.barnightjar.com/shoreditch-listings/tim-penn-duo-shoreditch
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270316-celticsession@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270316T203000
 SUMMARY:Jamboree Celtic session musicians — Traditional Irish & Celtic Session
 LOCATION:Jamboree\, King's Cross\, London
@@ -2417,7 +2561,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-irish-and-celtic-folk-music-in-l
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270319-runnymede@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270319T193000
 SUMMARY:McQuaid's Melodians — McQuaid's Melodians
 LOCATION:Runnymede Jazz Club at The Addlestone Centre\, Addlestone\, Surrey
@@ -2426,7 +2570,7 @@ URL:https://runnymedejazzclub.chessck.co.uk/ForthcomingBands
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270319-kneesup-polekats@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Polekats with Michael Catovsky — Knees Up Cecil Sharp Ceilidh - Polekats
@@ -2435,8 +2579,17 @@ DESCRIPTION:Genres: folk dance / ceilidh · English folk\nCost: ?15\; ?10 conces
 URL:https://www.kneesupcecilsharp.co.uk/programme.html
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270320-flotsam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270320T133000
+SUMMARY:Flotsam Sessions — Afternoon Show: Flotsam Folk Sessions
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: folk\nCost: Free\nSong workshop followed by an acoustic jam drawing on British\, Balkan and Middle Eastern traditions.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-12/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-12/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270320-andyirvine-icc@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270320T200000
 SUMMARY:Andy Irvine — Andy Irvine in Concert
 LOCATION:Irish Cultural Centre\, Hammersmith\, London
@@ -2444,8 +2597,17 @@ DESCRIPTION:Genres: Irish trad · Balkan / klezmer\nCost: £22 / £20\nIrish tra
 URL:https://irishculturalcentre.co.uk/event/andy-irvine-in-concert-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270321-doolally@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270321T160000
+SUMMARY:Doolally Tap — Doolally Tap at The Ivy House
+LOCATION:The Ivy House\, Nunhead\, London
+DESCRIPTION:Genres: New Orleans / trad jazz · hot jazz · swing\nCost: Free\nFree afternoon New Orleans jazz. The pub welcomes accompanied children until 20:00.\nhttps://www.doolallytap.net/go/events/6840044?feature_id=99258&occurrence_id=791502212&popup=1
+URL:https://www.doolallytap.net/go/events/6840044?feature_id=99258&occurrence_id=791502212&popup=1
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270321-harrydiplock@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270321T200000
 SUMMARY:Harry Diplock and guests — Harry Diplock Sessions
 LOCATION:The Basement at Green Note\, Camden\, London
@@ -2453,8 +2615,17 @@ DESCRIPTION:Genres: gypsy jazz\nCost: £14.90 including fee\nDjango Reinhardt an
 URL:https://wegottickets.com/f/32818
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270322-fidelio@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270322T193000
+SUMMARY:Ray Rafols\, Cornelius Corkery\, Sol Grimshaw and Toby Yapp — Django at the Cafe
+LOCATION:Fidelio Cafe\, Clerkenwell\, London
+DESCRIPTION:Genres: gypsy jazz · swing\nCost: £25\nViolin\, two guitars and bass play Hot Club swing downstairs. One ticket covers the 19:30 and 20:30 sets.\nhttps://www.fideliocafe.com/whats-on/django-at-the-cafe-10-august-9nf22-995zy-7hjb4-ssz77-4ftma-fcd5b
+URL:https://www.fideliocafe.com/whats-on/django-at-the-cafe-10-august-9nf22-995zy-7hjb4-ssz77-4ftma-fcd5b
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270323-celticsession@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270323T203000
 SUMMARY:Jamboree Celtic session musicians — Traditional Irish & Celtic Session
 LOCATION:Jamboree\, King's Cross\, London
@@ -2463,7 +2634,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-irish-and-celtic-folk-music-in-l
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270324-jimcausley-tradnight@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270324T193000
 SUMMARY:Jim Causley — Trad Night: Jim Causley
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2472,7 +2643,7 @@ URL:https://sales.efdss.org/efdss/api/v3/events/134001ABBMJVJKSGQLCJCDQCJTKMMPGD
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270324-gregbrice-greennote@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270324T200000
 SUMMARY:Greg Brice Duo — Greg Brice Duo
 LOCATION:Green Note Basement Bar\, Camden\, London
@@ -2481,7 +2652,7 @@ URL:https://events.liveit.io/folk-and-roots/greg-brice-duo/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270324-cohenbk@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270324T203000
 SUMMARY:Cohen Braithwaite-Kilcoyne — Cohen Braithwaite-Kilcoyne
 LOCATION:Dorking Folk Club at Dorking Golf Club\, Dorking\, Surrey
@@ -2489,8 +2660,17 @@ DESCRIPTION:Genres: English folk\nCost: £15\nEnglish and Caribbean traditional 
 URL:https://dorkingfolkclub.org.uk/
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270327-klezjammers@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270327T140000
+SUMMARY:The Klezjammers — Afternoon Show: Klezmer Jam!
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nKlezmer tunes and Yiddish songs until 17:00. Families can listen or dance.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-3/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-3/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270330-celticsession@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270330T203000
 SUMMARY:Jamboree Celtic session musicians — Traditional Irish & Celtic Session
 LOCATION:Jamboree\, King's Cross\, London
@@ -2499,7 +2679,7 @@ URL:https://www.jamboreevenue.co.uk/events/live-irish-and-celtic-folk-music-in-l
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270401-ewanbleachquartet@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270401T183000
 SUMMARY:Ewan Bleach Quartet — Ewan Bleach Quartet at Crazy Coqs
 LOCATION:Crazy Coqs at Brasserie Zédel\, Piccadilly\, London
@@ -2507,8 +2687,17 @@ DESCRIPTION:Genres: hot jazz · swing\nAn hour with the early-jazz clarinettist 
 URL:https://www.ewanbleach.com/events/2027/4/1/ewan-bleach-quartet-crazy-coqs
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270403-balkanromajam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270403T140000
+SUMMARY:Members of shunTA! — Afternoon Show: Balkan and Roma Jam
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nGuided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-16/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-16/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270404-twickfolksing@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270404T194500
 SUMMARY:TwickFolk singers and musicians — Singaround: informal unplugged song circle
 LOCATION:The Cabbage Patch (Patchworks)\, Twickenham
@@ -2517,7 +2706,7 @@ URL:https://www.twickfolk.co.uk/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270407-fiddleparadiddle-bedford@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270407T193000
 SUMMARY:Fiddle Paradiddle — Fiddle Paradiddle Pop-up Ceilidh
 LOCATION:The Bedford Ballroom\, Balham\, London
@@ -2526,7 +2715,7 @@ URL:https://popupceilidh.co.uk/dates/pop-up-ceilidh-the-bedford-3-2027-02-03-202
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270409-daoirifarrell-icc@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270409T200000
 SUMMARY:Daoirí Farrell — Daoirí Farrell
 LOCATION:Irish Cultural Centre\, Hammersmith\, London
@@ -2535,7 +2724,7 @@ URL:https://irishculturalcentre.co.uk/event/daoiri-farrell-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270410-daoirifarrell-icc@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270410T200000
 SUMMARY:Daoirí Farrell — Daoirí Farrell
 LOCATION:Irish Cultural Centre\, Hammersmith\, London
@@ -2544,7 +2733,7 @@ URL:https://irishculturalcentre.co.uk/event/daoiri-farrell-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270410-londonbarndance@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270410T200000
 SUMMARY:Bearded Dragons — London Barndance with Bearded Dragons
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2553,7 +2742,7 @@ URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270416-kneesup-hekety@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Hekety with Martin Clarke — Knees Up Cecil Sharp Ceilidh - Hekety
@@ -2562,8 +2751,17 @@ DESCRIPTION:Genres: folk dance / ceilidh · English folk\nCost: ?15\; ?10 conces
 URL:https://www.kneesupcecilsharp.co.uk/programme.html
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270417-flotsam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270417T133000
+SUMMARY:Flotsam Sessions — Afternoon Show: Flotsam Folk Sessions
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: folk\nCost: Free\nSong workshop followed by an acoustic jam drawing on British\, Balkan and Middle Eastern traditions.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-13/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-13/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270417-chilledceilidh@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270417T163000
 SUMMARY:Queer Folk — Chilled Queer Ceilidh
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2572,7 +2770,7 @@ URL:https://www.folkengland.org/whats-on/27-dances/16395-chilled-queer-ceilidh-a
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270417-queerfolk@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270417T200000
 SUMMARY:Queer Folk — Queer Ceilidh Dance Party
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2581,7 +2779,7 @@ URL:https://www.folkengland.org/whats-on/27-dances/16393-queer-ceilidh-dance-par
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270418-tickell-mcauley@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270418T160000
 SUMMARY:Kathryn Tickell & Mick McAuley — Kathryn Tickell & Mick McAuley
 LOCATION:Kings Place\, Hall Two\, King’s Cross\, London
@@ -2589,8 +2787,17 @@ DESCRIPTION:Genres: English folk · Irish trad\nCost: £25 + booking fee\, limit
 URL:https://www.kingsplace.co.uk/whats-on/folk/kathryn-tickell-mick-mcauley/
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270418-doolally@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270418T160000
+SUMMARY:Doolally Tap — Doolally Tap at The Ivy House
+LOCATION:The Ivy House\, Nunhead\, London
+DESCRIPTION:Genres: New Orleans / trad jazz · hot jazz · swing\nCost: Free\nFree afternoon New Orleans jazz. The pub welcomes accompanied children until 20:00.\nhttps://www.doolallytap.net/go/events/6840044?feature_id=99258&occurrence_id=791502213&popup=1
+URL:https://www.doolallytap.net/go/events/6840044?feature_id=99258&occurrence_id=791502213&popup=1
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270418-george-sansome-matt-quinn-twickfolk@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270418T200000
 SUMMARY:George Sansome & Matt Quinn — George Sansome & Matt Quinn
 LOCATION:TwickFolk at The Cabbage Patch\, Twickenham
@@ -2599,7 +2806,7 @@ URL:https://wegottickets.com/f/27959
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270422-klezmerfoygl@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270422T203000
 SUMMARY:Klezmer Foygl — Klezmer Foygl
 LOCATION:Green Note\, Camden\, London
@@ -2607,8 +2814,17 @@ DESCRIPTION:Genres: Balkan / klezmer\nCost: £16.50 including fee\nClarinettist 
 URL:https://wegottickets.com/f/32553
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270424-klezjammers@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270424T140000
+SUMMARY:The Klezjammers — Afternoon Show: Klezmer Jam!
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nKlezmer tunes and Yiddish songs until 17:00. Families can listen or dance.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-4/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-4/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270424-northofhere@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270424T200000
 SUMMARY:Mary Dillon\, Dónal O’Connor & Neil Martin — North of Here – London album launch
 LOCATION:Irish Cultural Centre\, Hammersmith\, London
@@ -2617,7 +2833,7 @@ URL:https://irishculturalcentre.co.uk/event/mary-dillon-donal-oconnor-neil-marti
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270425-tarren-twickfolk@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270425T200000
 SUMMARY:Tarren — Tarren
 LOCATION:TwickFolk at The Cabbage Patch\, Twickenham
@@ -2626,7 +2842,7 @@ URL:https://wegottickets.com/f/28337
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270427-changeling@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270427T200000
 SUMMARY:Changeling — Changeling
 LOCATION:Green Note\, Camden\, London
@@ -2635,7 +2851,7 @@ URL:https://wegottickets.com/f/31849
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270428-nickhart-tradnight@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270428T193000
 SUMMARY:Nick Hart — Trad Night: Nick Hart
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2644,7 +2860,7 @@ URL:https://sales.efdss.org/efdss/api/v3/events/133601ACLQGPDCGCPHTJDVHLNVCVTHCS
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270430-artfuldodgers-runnymede@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270430T193000
 SUMMARY:Tom 'Spats' Langham’s Hot Fingers — Tom 'Spats' Langham’s Hot Fingers
 LOCATION:The Addlestone Centre\, Addlestone\, Surrey
@@ -2652,8 +2868,17 @@ DESCRIPTION:Genres: New Orleans / trad jazz · swing\nThe club names Hot Fingers
 URL:https://runnymedejazzclub.chessck.co.uk/Programme
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270501-balkanromajam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270501T140000
+SUMMARY:Members of shunTA! — Afternoon Show: Balkan and Roma Jam
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nGuided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-17/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-17/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270502-twickfolk-singaround@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270502T194500
 SUMMARY:TwickFolk singers and musicians — TwickFolk singaround
 LOCATION:The Cabbage Patch\, Twickenham
@@ -2662,7 +2887,7 @@ URL:https://www.twickfolk.co.uk/events/singaround-informal-unplugged-song-circle
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270505-fiddleparadiddle-bedford@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270505T193000
 SUMMARY:Fiddle Paradiddle — Fiddle Paradiddle Pop-up Ceilidh
 LOCATION:The Bedford Ballroom\, Balham\, London
@@ -2671,7 +2896,7 @@ URL:https://popupceilidh.co.uk/dates/pop-up-ceilidh-the-bedford-3-2027-02-03-202
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270507-fobojugband-marigolds@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:The FoBo Jug Band — The FoBo Jug Band at Music at Marigolds
@@ -2681,7 +2906,7 @@ URL:https://musicatmarigolds.co.uk/pages/gigs.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270508-londonbarndance@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270508T200000
 SUMMARY:Audrey Leigh Jaber & friends — London Barndance with Audrey Leigh Jaber & friends
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2690,7 +2915,7 @@ URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270508-nothing-rambling-kaspar-lucy@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270508T203000
 SUMMARY:Nothing in Rambling\; Kaspar and Lucy — Nothing in Rambling + Kaspar and Lucy
 LOCATION:Green Note\, Camden\, London
@@ -2699,7 +2924,7 @@ URL:https://wegottickets.com/f/30283
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270509-maypole@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270509T133000
 SUMMARY:Deb Chalmers & Will Allen with caller Alison Rowley — Family Barn Dance: Maypole Special
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2708,7 +2933,7 @@ URL:https://www.folkengland.org/whats-on/27-dances/16308-09-05-27-maypole-specia
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270509-nothinginrambling-bromley@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270509T191000
 SUMMARY:Nothing in Rambling\; Kaspar & Lucy — Nothing in Rambling + Kaspar & Lucy
 LOCATION:Bromley Little Theatre\, Bromley\, London
@@ -2717,7 +2942,7 @@ URL:https://rockinrootsevents.co.uk/nothing-in-rambling-kaspar-lucy-bromley/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270509-giacomosmith-ragtime@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270509T193000
 SUMMARY:Giacomo Smith’s Routes In Ragtime — Giacomo Smith’s Routes In Ragtime
 LOCATION:Kings Place\, Hall One\, King’s Cross\, London
@@ -2726,7 +2951,7 @@ URL:https://www.kingsplace.co.uk/whats-on/jazz/giacomo-smiths-routes-in-ragtime/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270509-martinsimpson-twickfolk@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270509T200000
 SUMMARY:Martin Simpson — Martin Simpson at TwickFolk
 LOCATION:TwickFolk at The Cabbage Patch\, Twickenham
@@ -2735,7 +2960,7 @@ URL:https://wegottickets.com/f/29522
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270512-shaer-moss-warnock@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270512T193000
 SUMMARY:Toby Shaer\, Archie Moss & Jack Warnock — Toby Shaer\, Archie Moss and Jack Warnock
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2744,7 +2969,7 @@ URL:https://www.folkengland.org/whats-on/26-gigs/16404-toby-shaer-archie-moss-ja
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270512-savannahgardner@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270512T200000
 SUMMARY:Savannah Gardner — Savannah Gardner Live Aboard The Golden Hinde
 LOCATION:The Golden Hinde\, Bankside\, London
@@ -2752,8 +2977,17 @@ DESCRIPTION:Genres: old-school country · Americana\nCost: £18\nClassic country
 URL:https://www.goldenhinde.co.uk/whats-on/10-music/849-savannah-gardner-live-aboard-the-golden-hinde
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270515-flotsam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270515T133000
+SUMMARY:Flotsam Sessions — Afternoon Show: Flotsam Folk Sessions
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: folk\nCost: Free\nSong workshop followed by an acoustic jam drawing on British\, Balkan and Middle Eastern traditions.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-14/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-14/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270518-griffinzango@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270518T203000
 SUMMARY:Kate Griffin & Matchume Zango — Kate Griffin & Matchume Zango
 LOCATION:Green Note\, Camden\, London
@@ -2762,7 +2996,7 @@ URL:https://www.greennote.co.uk/production/kate-griffin-matchume-zango/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270519-jackieoates-tradnight@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270519T193000
 SUMMARY:Jackie Oates — Trad Night: Jackie Oates
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2771,7 +3005,7 @@ URL:https://sales.efdss.org/efdss/api/v3/events/133401AHDMMGQBTTTSSGCKNGJPJTJHKB
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270521-kneesup-geckoes@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:Geckoes with caller to be announced — Knees Up Cecil Sharp Ceilidh - Geckoes
@@ -2781,7 +3015,7 @@ URL:https://www.kneesupcecilsharp.co.uk/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270523-bracejutz@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270523T194500
 SUMMARY:Eric Brace & Thomm Jutz — Eric Brace & Thomm Jutz at TwickFolk
 LOCATION:The Cabbage Patch (Patchworks)\, Twickenham
@@ -2790,7 +3024,7 @@ URL:https://www.twickfolk.co.uk/events/eric-brace-thomm-jutz/
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270523-brooks-williams-sally-barker@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270523T203000
 SUMMARY:Brooks Williams & Sally Barker — Brooks Williams & Sally Barker - The Singer's Tour
 LOCATION:Green Note\, Camden\, London
@@ -2799,7 +3033,7 @@ URL:https://wegottickets.com/f/30586
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270527-georgejackson-greennote@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270527T203000
 SUMMARY:George Jackson — George Jackson
 LOCATION:Green Note\, Camden\, London
@@ -2808,7 +3042,7 @@ URL:https://wegottickets.com/f/30056
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270528-harrystrutters-runnymede@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Harry Strutters Hot Seven — Harry Strutters Hot Seven
@@ -2817,8 +3051,17 @@ DESCRIPTION:Genres: New Orleans / trad jazz · swing\nRunnymede Jazz Club explic
 URL:https://runnymedejazzclub.chessck.co.uk/ForthcomingBands
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270529-klezjammers@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270529T140000
+SUMMARY:The Klezjammers — Afternoon Show: Klezmer Jam!
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nKlezmer tunes and Yiddish songs until 17:00. Families can listen or dance.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-5/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-5/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270530-twicksingaround@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270530T194500
 SUMMARY:TwickFolk singers and players — TwickFolk singaround
 LOCATION:The Cabbage Patch (Patchworks)\, Twickenham
@@ -2827,7 +3070,7 @@ URL:https://www.twickfolk.co.uk/events/singaround-informal-unplugged-song-circle
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270530-murphycampbell-greennote@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270530T203000
 SUMMARY:Murphy Campbell — Murphy Campbell
 LOCATION:Green Note\, Camden\, London
@@ -2835,8 +3078,35 @@ DESCRIPTION:Genres: old-time · folk\nCost: ?15 + ?1.50 booking fee\nAppalachian
 URL:https://wegottickets.com/f/29773
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270603-doolally@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270603T193000
+SUMMARY:Doolally Tap — Doolally Tap at Sidcup Jazz Club
+LOCATION:Footscray Social Club\, Sidcup\, Kent
+DESCRIPTION:Genres: New Orleans / trad jazz · hot jazz · swing\nTake Southeastern from Waterloo East to Sidcup\, then allow time for the bus to Foots Cray. Tickets on the door.\nhttps://www.doolallytap.net/go/events/6840047?feature_id=99258&occurrence_id=791502222&popup=1
+URL:https://www.doolallytap.net/go/events/6840047?feature_id=99258&occurrence_id=791502222&popup=1
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270604-seasongsessions@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270604T190000
+SUMMARY:Jon Boden\, Seth Lakeman\, Ben Nicholls\, Emily Portman and Jack Rutter — Sea Song Sessions: Turn Again Home
+LOCATION:Union Chapel\, Islington\, London
+DESCRIPTION:Genres: British folk\nMaritime ballads\, hymns and new songs from the five-piece folk ensemble. Doors at 19:00. Ages 14+\, with an adult required for under-16s.\nhttps://go.crosstownconcerts.com/sea-song-sessions-2027/london
+URL:https://go.crosstownconcerts.com/sea-song-sessions-2027/london
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270605-balkanromajam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270605T140000
+SUMMARY:Members of shunTA! — Afternoon Show: Balkan and Roma Jam
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nGuided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-18/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-18/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270612-londonbarndance@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270612T200000
 SUMMARY:WillPower — London Barndance with WillPower
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2845,7 +3115,7 @@ URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270613-kelly-francis@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270613T200000
 SUMMARY:Sam Kelly & Jamie Francis — Sam Kelly & Jamie Francis
 LOCATION:TwickFolk at The Cabbage Patch\, Twickenham
@@ -2854,7 +3124,7 @@ URL:https://wegottickets.com/f/33730
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270614-swandyer@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270614T200000
 SUMMARY:Vicki Swan & Jonny Dyer — Vicki Swan & Jonny Dyer
 LOCATION:The Cellar Upstairs at The Alpaca\, Islington\, London
@@ -2862,8 +3132,17 @@ DESCRIPTION:Genres: folk\nThe duo’s diary confirms the date. The club advertis
 URL:https://www.swan-dyer.co.uk/gigs/
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270619-flotsam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270619T133000
+SUMMARY:Flotsam Sessions — Afternoon Show: Flotsam Folk Sessions
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: folk\nCost: Free\nSong workshop followed by an acoustic jam drawing on British\, Balkan and Middle Eastern traditions.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-15/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-15/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270625-excelsior-runnymede@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270625T193000
 SUMMARY:The Excelsior Vintage Jazz Band — The Excelsior Vintage Jazz Band
 LOCATION:The Addlestone Centre\, Addlestone\, Surrey
@@ -2871,8 +3150,26 @@ DESCRIPTION:Genres: New Orleans / trad jazz\nTraditional jazz club concert. Chan
 URL:https://runnymedejazzclub.chessck.co.uk/Programme
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270626-klezjammers@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270626T140000
+SUMMARY:The Klezjammers — Afternoon Show: Klezmer Jam!
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nKlezmer tunes and Yiddish songs until 17:00. Families can listen or dance.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-6/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-6/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270703-balkanromajam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270703T140000
+SUMMARY:Members of shunTA! — Afternoon Show: Balkan and Roma Jam
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nGuided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-19/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-19/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270704-jennbutterworth@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270704T200000
 SUMMARY:Jenn Butterworth — Jenn Butterworth
 LOCATION:TwickFolk at The Cabbage Patch\, Twickenham
@@ -2881,7 +3178,7 @@ URL:https://wegottickets.com/f/33737
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270710-londonbarndance@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270710T200000
 SUMMARY:Linda Game Band — London Barndance with Linda Game Band
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2889,8 +3186,17 @@ DESCRIPTION:Genres: folk dance / ceilidh\nJack Kanutin calls the contra dances t
 URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270717-flotsam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270717T133000
+SUMMARY:Flotsam Sessions — Afternoon Show: Flotsam Folk Sessions
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: folk\nCost: Free\nSong workshop followed by an acoustic jam drawing on British\, Balkan and Middle Eastern traditions.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-16/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-16/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270730-sarahspencer-runnymede@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270730T193000
 SUMMARY:Sarah Spencer’s Transatlantic Band — Sarah Spencer’s Transatlantic Band
 LOCATION:The Addlestone Centre\, Addlestone\, Surrey
@@ -2898,8 +3204,35 @@ DESCRIPTION:Genres: New Orleans / trad jazz\nTraditional jazz club concert. Chan
 URL:https://runnymedejazzclub.chessck.co.uk/Programme
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270731-klezjammers@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270731T140000
+SUMMARY:The Klezjammers — Afternoon Show: Klezmer Jam!
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nKlezmer tunes and Yiddish songs until 17:00. Families can listen or dance.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-7/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-7/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270807-balkanromajam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270807T140000
+SUMMARY:Members of shunTA! — Afternoon Show: Balkan and Roma Jam
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nGuided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-20/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-20/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270815-doolally@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270815T150000
+SUMMARY:Doolally Tap — Doolally Tap at Riverside Jazz Club
+LOCATION:Dunton Green Social Club\, Dunton Green\, Kent
+DESCRIPTION:Genres: New Orleans / trad jazz · hot jazz · swing\nAfternoon day trip via London Bridge and Sevenoaks. Check Sunday connections to Dunton Green. Tickets on the door.\nhttps://www.doolallytap.net/go/events/6840053?feature_id=99258&occurrence_id=791502233&popup=1
+URL:https://www.doolallytap.net/go/events/6840053?feature_id=99258&occurrence_id=791502233&popup=1
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270820-travellingriverside@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270820T203000
 SUMMARY:Remi Harris & Roger Keenan — The Travelling Riverside Blues Show
 LOCATION:Green Note\, Camden\, London
@@ -2907,8 +3240,35 @@ DESCRIPTION:Genres: country blues · blues\nCost: £19.80 including booking fee\
 URL:https://wegottickets.com/f/30844
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270821-flotsam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270821T133000
+SUMMARY:Flotsam Sessions — Afternoon Show: Flotsam Folk Sessions
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: folk\nCost: Free\nSong workshop followed by an acoustic jam drawing on British\, Balkan and Middle Eastern traditions.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-17/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-17/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270828-klezjammers@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270828T140000
+SUMMARY:The Klezjammers — Afternoon Show: Klezmer Jam!
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nKlezmer tunes and Yiddish songs until 17:00. Families can listen or dance.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-8/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-8/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270904-balkanromajam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270904T140000
+SUMMARY:Members of shunTA! — Afternoon Show: Balkan and Roma Jam
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nGuided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-21/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-21/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270910-bulgarianvoices@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270910T200000
 SUMMARY:Le Mystère des Voix Bulgares & Quarto Quartet — Le Mystère des Voix Bulgares: Voices and Strings
 LOCATION:Barbican Hall\, City of London
@@ -2917,7 +3277,7 @@ URL:https://www.barbican.org.uk/whats-on/2027/event/le-mystere-des-voix-bulgares
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270911-londonbarndance@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270911T200000
 SUMMARY:Stomping Ground — London Barndance with Stomping Ground
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2925,8 +3285,35 @@ DESCRIPTION:Genres: folk dance / ceilidh\nNicola Scott calls the contra dances t
 URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270916-doolally@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270916T193000
+SUMMARY:Doolally Tap — Doolally Tap at Sidcup Jazz Club
+LOCATION:Footscray Social Club\, Sidcup\, Kent
+DESCRIPTION:Genres: New Orleans / trad jazz · hot jazz · swing\nTake Southeastern from Waterloo East to Sidcup\, then allow time for the bus to Foots Cray. Tickets on the door.\nhttps://www.doolallytap.net/go/events/6840048?feature_id=99258&occurrence_id=791502224&popup=1
+URL:https://www.doolallytap.net/go/events/6840048?feature_id=99258&occurrence_id=791502224&popup=1
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270918-flotsam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270918T133000
+SUMMARY:Flotsam Sessions — Afternoon Show: Flotsam Folk Sessions
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: folk\nCost: Free\nSong workshop followed by an acoustic jam drawing on British\, Balkan and Middle Eastern traditions.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-18/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270919-doolally@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270919T160000
+SUMMARY:Doolally Tap — Doolally Tap at The Ivy House
+LOCATION:The Ivy House\, Nunhead\, London
+DESCRIPTION:Genres: New Orleans / trad jazz · hot jazz · swing\nCost: Free\nFree afternoon New Orleans jazz. The pub welcomes accompanied children until 20:00.\nhttps://www.doolallytap.net/go/events/6840045?feature_id=99258&occurrence_id=791502215&popup=1
+URL:https://www.doolallytap.net/go/events/6840045?feature_id=99258&occurrence_id=791502215&popup=1
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270924-storyville-runnymede@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20270924T193000
 SUMMARY:The Storyville Jassband — The Storyville Jassband
 LOCATION:The Addlestone Centre\, Addlestone\, Surrey
@@ -2934,8 +3321,26 @@ DESCRIPTION:Genres: New Orleans / trad jazz\nTraditional jazz club concert. Chan
 URL:https://runnymedejazzclub.chessck.co.uk/Programme
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270925-klezjammers@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20270925T140000
+SUMMARY:The Klezjammers — Afternoon Show: Klezmer Jam!
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nKlezmer tunes and Yiddish songs until 17:00. Families can listen or dance.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-9/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-9/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20271002-balkanromajam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20271002T140000
+SUMMARY:Members of shunTA! — Afternoon Show: Balkan and Roma Jam
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nGuided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-22/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-22/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20271007-bobwoodislington@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20271007
 DTEND;VALUE=DATE:20271008
 SUMMARY:Bob Wood — Bob Wood at Islington Folk Club
@@ -2945,7 +3350,7 @@ URL:https://www.bobwood.uk/dates
 END:VEVENT
 BEGIN:VEVENT
 UID:g20271009-londonbarndance@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20271009T200000
 SUMMARY:Crooked — London Barndance with Crooked
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2953,8 +3358,35 @@ DESCRIPTION:Genres: folk dance / ceilidh\nLindsey Dono calls the contra dances t
 URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
+UID:g20271016-flotsam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20271016T133000
+SUMMARY:Flotsam Sessions — Afternoon Show: Flotsam Folk Sessions
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: folk\nCost: Free\nSong workshop followed by an acoustic jam drawing on British\, Balkan and Middle Eastern traditions.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-19/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20271017-doolally@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20271017T160000
+SUMMARY:Doolally Tap — Doolally Tap at The Ivy House
+LOCATION:The Ivy House\, Nunhead\, London
+DESCRIPTION:Genres: New Orleans / trad jazz · hot jazz · swing\nCost: Free\nFree afternoon New Orleans jazz. The pub welcomes accompanied children until 20:00.\nhttps://www.doolallytap.net/go/events/6840045?feature_id=99258&occurrence_id=791502216&popup=1
+URL:https://www.doolallytap.net/go/events/6840045?feature_id=99258&occurrence_id=791502216&popup=1
+END:VEVENT
+BEGIN:VEVENT
+UID:g20271024-doolally@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20271024T193000
+SUMMARY:Doolally Tap — Doolally Tap at Colchester Jazz Club
+LOCATION:Marks Tey Parish Hall\, Marks Tey\, Essex
+DESCRIPTION:Genres: New Orleans / trad jazz · hot jazz · swing\nFor this evening trip\, cross London to Liverpool Street for Marks Tey and check the last train home. Tickets on the door.\nhttps://www.doolallytap.net/go/events/6840052?feature_id=99258&occurrence_id=791502231&popup=1
+URL:https://www.doolallytap.net/go/events/6840052?feature_id=99258&occurrence_id=791502231&popup=1
+END:VEVENT
+BEGIN:VEVENT
 UID:g20271029-alnichols-runnymede@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20271029T193000
 SUMMARY:Al Nichols Band — Al Nichols Band
 LOCATION:The Addlestone Centre\, Addlestone\, Surrey
@@ -2962,8 +3394,26 @@ DESCRIPTION:Genres: New Orleans / trad jazz\nTraditional jazz club concert. Chan
 URL:https://runnymedejazzclub.chessck.co.uk/Programme
 END:VEVENT
 BEGIN:VEVENT
+UID:g20271030-klezjammers@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20271030T140000
+SUMMARY:The Klezjammers — Afternoon Show: Klezmer Jam!
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nKlezmer tunes and Yiddish songs until 17:00. Families can listen or dance.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-10/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20271106-balkanromajam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20271106T140000
+SUMMARY:Members of shunTA! — Afternoon Show: Balkan and Roma Jam
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nGuided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-23/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-23/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20271113-londonbarndance@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20271113T200000
 SUMMARY:Contrasaurus — London Barndance with Contrasaurus
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2971,8 +3421,26 @@ DESCRIPTION:Genres: folk dance / ceilidh\nRhodri Davies calls the contra dances 
 URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
+UID:g20271120-flotsam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20271120T133000
+SUMMARY:Flotsam Sessions — Afternoon Show: Flotsam Folk Sessions
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: folk\nCost: Free\nSong workshop followed by an acoustic jam drawing on British\, Balkan and Middle Eastern traditions.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-20/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-20/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20271121-doolally@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20271121T160000
+SUMMARY:Doolally Tap — Doolally Tap at The Ivy House
+LOCATION:The Ivy House\, Nunhead\, London
+DESCRIPTION:Genres: New Orleans / trad jazz · hot jazz · swing\nCost: Free\nFree afternoon New Orleans jazz. The pub welcomes accompanied children until 20:00.\nhttps://www.doolallytap.net/go/events/6840045?feature_id=99258&occurrence_id=791502217&popup=1
+URL:https://www.doolallytap.net/go/events/6840045?feature_id=99258&occurrence_id=791502217&popup=1
+END:VEVENT
+BEGIN:VEVENT
 UID:g20271126-foresthillowls-runnymede@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20271126T193000
 SUMMARY:Forest Hill Owls — Forest Hill Owls
 LOCATION:The Addlestone Centre\, Addlestone\, Surrey
@@ -2980,8 +3448,26 @@ DESCRIPTION:Genres: New Orleans / trad jazz\nTraditional jazz club concert. Chan
 URL:https://runnymedejazzclub.chessck.co.uk/Programme
 END:VEVENT
 BEGIN:VEVENT
+UID:g20271127-klezjammers@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20271127T140000
+SUMMARY:The Klezjammers — Afternoon Show: Klezmer Jam!
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nKlezmer tunes and Yiddish songs until 17:00. Families can listen or dance.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-11/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-klezmer-music-in-london-11-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20271204-balkanromajam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20271204T140000
+SUMMARY:Members of shunTA! — Afternoon Show: Balkan and Roma Jam
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: Balkan / klezmer\nCost: Free\nGuided Balkan and Roma tunes with members of shunTA! Listeners welcome until 17:00.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-24/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-balkan-and-roma-music-in-london-24/
+END:VEVENT
+BEGIN:VEVENT
 UID:g20271204-londonbarndance@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20271204T200000
 SUMMARY:Box of Frogs — London Barndance with Box of Frogs
 LOCATION:Cecil Sharp House\, Camden\, London
@@ -2989,12 +3475,39 @@ DESCRIPTION:Genres: folk dance / ceilidh\nAndrew Swaine calls the contra dances 
 URL:https://www.barndance.org/programme.html
 END:VEVENT
 BEGIN:VEVENT
+UID:g20271216-doolally@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20271216T193000
+SUMMARY:Doolally Tap — Doolally Tap at Sidcup Jazz Club
+LOCATION:Footscray Social Club\, Sidcup\, Kent
+DESCRIPTION:Genres: New Orleans / trad jazz · hot jazz · swing\nTake Southeastern from Waterloo East to Sidcup\, then allow time for the bus to Foots Cray. Tickets on the door.\nhttps://www.doolallytap.net/go/events/6840050?feature_id=99258&occurrence_id=791502227&popup=1
+URL:https://www.doolallytap.net/go/events/6840050?feature_id=99258&occurrence_id=791502227&popup=1
+END:VEVENT
+BEGIN:VEVENT
 UID:g20271217-kevingrenfell-runnymede@local-events-gig-radar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART:20271217T193000
 SUMMARY:Kevin Grenfell’s Jazz Giants — Kevin Grenfell’s Jazz Giants
 LOCATION:The Addlestone Centre\, Addlestone\, Surrey
 DESCRIPTION:Genres: New Orleans / trad jazz\nTraditional jazz club concert. Change at Weybridge for Addlestone and walk to the centre. Check return trains after the 21:45 finish.\nhttps://runnymedejazzclub.chessck.co.uk/Programme
 URL:https://runnymedejazzclub.chessck.co.uk/Programme
+END:VEVENT
+BEGIN:VEVENT
+UID:g20271218-flotsam@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20271218T133000
+SUMMARY:Flotsam Sessions — Afternoon Show: Flotsam Folk Sessions
+LOCATION:Jamboree\, King's Cross\, London
+DESCRIPTION:Genres: folk\nCost: Free\nSong workshop followed by an acoustic jam drawing on British\, Balkan and Middle Eastern traditions.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-21/
+URL:https://www.jamboreevenue.co.uk/events/live-afternoon-folk-music-in-london-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20271219-doolally@local-events-gig-radar
+DTSTAMP:20261210T000000Z
+DTSTART:20271219T160000
+SUMMARY:Doolally Tap — Doolally Tap at The Ivy House
+LOCATION:The Ivy House\, Nunhead\, London
+DESCRIPTION:Genres: New Orleans / trad jazz · hot jazz · swing\nCost: Free\nFree afternoon New Orleans jazz. The pub welcomes accompanied children until 20:00.\nhttps://www.doolallytap.net/go/events/6840045?feature_id=99258&occurrence_id=791502218&popup=1
+URL:https://www.doolallytap.net/go/events/6840045?feature_id=99258&occurrence_id=791502218&popup=1
 END:VEVENT
 END:VCALENDAR
