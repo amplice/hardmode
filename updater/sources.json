@@ -1,744 +1,744 @@
 {
-    "knownSources":  [
-                         {
-                             "name":  "Surbiton Partnership / The Good Life",
-                             "url":  "https://surbitonpartnership.co.uk/whats-on/",
-                             "checkFor":  [
-                                              "Surbiton events",
-                                              "The Lamb",
-                                              "cornerHOUSE",
-                                              "farmers market",
-                                              "local talks",
-                                              "family events",
-                                              "during festival periods, crawl/open the main all-categories What's On page as well as category/date routes; do not rely only on selected categories",
-                                              "cross-check recent News/blog posts because festival roundups can highlight easy-to-miss local events"
-                                          ]
-                         },
-                         {
-                             "name":  "Surbiton Partnership homepage / project posts",
-                             "url":  "https://surbitonpartnership.co.uk/",
-                             "checkFor":  [
-                                              "recent Celebrate Surbiton posts",
-                                              "Seething / Sardine / village fete / festival roundups",
-                                              "local family-friendly public events missing from Tribe What's On"
-                                          ]
-                         },
-                         {
-                             "name":  "Rose Theatre",
-                             "url":  "https://www.rosetheatre.org/whats-on",
-                             "checkFor":  [
-                                              "theatre",
-                                              "family theatre",
-                                              "free cafe music",
-                                              "daytime music",
-                                              "comedy",
-                                              "talks",
-                                              "2026-10-31: direct detail HTML works again. JSON-LD establishes years, but series start/end spans are envelopes: split only the selected dates explicitly listed in the body."
-                                          ]
-                         },
-                         {
-                             "name":  "The Lamb Surbiton",
-                             "url":  "https://www.lambsurbiton.co.uk/live-music-surbiton",
-                             "checkFor":  [
-                                              "live music",
-                                              "Irish folk sessions",
-                                              "life drawing"
-                                          ]
-                         },
-                         {
-                             "name":  "Whelan\u0027s Kingston",
-                             "url":  "https://whelanspubs.co.uk/whelans-irish-traditional/whelans-kingston/",
-                             "checkFor":  [
-                                              "Irish trad night",
-                                              "traditional Irish music"
-                                          ]
-                         },
-                         {
-                             "name":  "Hampton Court Palace / Historic Royal Palaces",
-                             "url":  "https://www.hrp.org.uk/hampton-court-palace/whats-on/",
-                             "checkFor":  [
-                                              "family events",
-                                              "member events",
-                                              "music",
-                                              "outdoor events",
-                                              "heritage",
-                                              "FETCH (25 Jul 2026): curl with a browser UA returns 200 (WebFetch 403s), but the whats-on grid is JS-paginated - static HTML carries only the first ~9 of ~56 cards; per-card dates/times sit after each js-link anchor; probe the load-more XHR for the rest"
-                                          ]
-                         },
-                         {
-                             "name":  "Hampton Court Palace Festival",
-                             "url":  "https://hamptoncourtpalacefestival.com/",
-                             "checkFor":  [
-                                              "open-air music",
-                                              "major concerts"
-                                          ]
-                         },
-                         {
-                             "name":  "Malden DSME / Thames Ditton Miniature Railway",
-                             "url":  "https://malden-dsme.org/",
-                             "checkFor":  [
-                                              "public running days",
-                                              "gala days",
-                                              "family railway days",
-                                              "MACHINE FEED (22 Jul 2026): full events JSON embedded in www.malden-dsme.org/Events/Calendar inside div#events-data (titles, dates, times, members-only flags); Santa Special usually first Sun of Dec, tickets ~2 weeks ahead"
-                                          ]
-                         },
-                         {
-                             "name":  "Canbury Bandstand Concerts",
-                             "url":  "https://www.facebook.com/CanburyBandstandConcerts/",
-                             "checkFor":  [
-                                              "free bandstand concerts",
-                                              "Sunday music",
-                                              "outdoor music"
-                                          ]
-                         },
-                         {
-                             "name":  "Kingston Libraries",
-                             "url":  "https://kingston.events.mylibrary.digital/",
-                             "checkFor":  [
-                                              "kids",
-                                              "music",
-                                              "craft",
-                                              "author talks",
-                                              "library events"
-                                          ]
-                         },
-                         {
-                             "name":  "Kingston Heritage",
-                             "url":  "https://www.kingstonheritage.org.uk/",
-                             "checkFor":  [
-                                              "Athelstan",
-                                              "heritage festivals",
-                                              "museum events",
-                                              "family heritage"
-                                          ]
-                         },
-                         {
-                             "name":  "Surbiton Festival",
-                             "url":  "https://www.surbitonfestival.com/",
-                             "checkFor":  [
-                                              "Surbiton Festival",
-                                              "market day",
-                                              "parade",
-                                              "music"
-                                          ]
-                         },
-                         {
-                             "name":  "The Fighting Cocks / Ents24",
-                             "url":  "https://www.ents24.com/kingston-upon-thames-events/the-fighting-cocks-cockpit",
-                             "checkFor":  [
-                                              "only explicit roots/trad exceptions: hot jazz, Cajun, country, old-time, Irish trad, western swing, bluegrass, skiffle, zydeco, rockabilly; otherwise skip this venue"
-                                          ]
-                         },
-                         {
-                             "name":  "Banquet Records",
-                             "url":  "https://www.banquetrecords.com/events",
-                             "checkFor":  [
-                                              "Kingston music",
-                                              "album release shows",
-                                              "UPDATE 22 Jul 2026: ?w=\u003cISO week\u003e pagination WORKS again (e.g. ?w=45 returns the full run, then through 23 Nov); if it re-breaks, note that Songkick/dice.fm have no Banquet inventory (self-ticketed)"
-                                          ]
-                         },
-                         {
-                             "name":  "the cornerHOUSE",
-                             "url":  "https://www.thecornerhouse.org/",
-                             "checkFor":  [
-                                              "theatre",
-                                              "music",
-                                              "talks",
-                                              "family events"
-                                          ]
-                         },
-                         {
-                             "name":  "Kingston First / Visit Kingston",
-                             "url":  "https://www.visitkingston.co.uk/",
-                             "checkFor":  [
-                                              "festivals",
-                                              "town centre events",
-                                              "markets",
-                                              "family days"
-                                          ]
-                         },
-                         {
-                             "name":  "Southbank Centre family listings",
-                             "url":  "https://www.southbankcentre.co.uk/whats-on/?artform-filter=family-young-people",
-                             "checkFor":  [
-                                              "Waterloo",
-                                              "South Bank",
-                                              "family events",
-                                              "under-5s",
-                                              "free family music",
-                                              "children\u0027s theatre",
-                                              "interactive installations"
-                                          ]
-                         },
-                         {
-                             "name":  "Coin Street / Gabriel's Wharf events",
-                             "url":  "https://www.coinstreet.org/whats-on",
-                             "checkFor":  [
-                                              "Gabriel's Wharf festivals",
-                                              "free daytime music",
-                                              "all-ages arts events",
-                                              "family workshops",
-                                              "Waterloo and South Bank events"
-                                          ]
-                         },
-                         {
-                             "name":  "Polka Theatre Wimbledon",
-                             "url":  "https://polkatheatre.com/shows/",
-                             "checkFor":  [
-                                              "Wimbledon",
-                                              "children\u0027s theatre",
-                                              "early years theatre",
-                                              "family theatre",
-                                              "toddler-friendly shows"
-                                          ]
-                         },
-                         {
-                             "name":  "National Trust - Morden Hall Park",
-                             "url":  "https://www.nationaltrust.org.uk/visit/london/morden-hall-park/events",
-                             "checkFor":  [
-                                              "outdoor family theatre",
-                                              "family trails",
-                                              "under-5s outdoor events",
-                                              "Morden",
-                                              "Wimbledon edge"
-                                          ]
-                         },
-                         {
-                             "name":  "Abundance Wimbledon",
-                             "url":  "https://www.abundancewimbledon.com/",
-                             "checkFor":  [
-                                              "Fruit Day",
-                                              "family food festival",
-                                              "apple pressing",
-                                              "children\u0027s activities",
-                                              "Wimbledon"
-                                          ]
-                         },
-                         {
-                             "name":  "the cornerHOUSE event-detail pages",
-                             "url":  "https://www.thecornerhouse.org/whats-on/",
-                             "checkFor":  [
-                                              "Folk@thecornerHOUSE series",
-                                              "family musicals",
-                                              "comedy nights",
-                                              "performance/cabaret",
-                                              "exact 2026 dates/times/prices via /event-details/ pages"
-                                          ]
-                         },
-                         {
-                             "name":  "All Saints Kingston lunchtime music",
-                             "url":  "https://allsaintskingston.co.uk/choir",
-                             "checkFor":  [
-                                              "free Monday lunchtime recitals",
-                                              "Friday organ recitals",
-                                              "daytime classical music",
-                                              "autumn series dates"
-                                          ]
-                         },
-                         {
-                             "name":  "Eltham Palace and Gardens (English Heritage)",
-                             "url":  "https://www.english-heritage.org.uk/visit/places/eltham-palace-and-gardens/",
-                             "checkFor":  [
-                                              "Sunday music",
-                                              "family summer programme",
-                                              "jousting",
-                                              "outdoor family events (note: far side of London, borderline travel)"
-                                          ]
-                         },
-                         {
-                             "name":  "Thames Concerts (St Andrew\u0027s Church, Surbiton)",
-                             "url":  "https://www.thamesconcerts.com/",
-                             "checkFor":  [
-                                              "Surbiton chamber music recitals",
-                                              "Saturday evening concerts",
-                                              "autumn/spring season dates",
-                                              "violin/cello/piano programmes (start times often need confirming)"
-                                          ]
-                         },
-                         {
-                             "name":  "Friends of Canbury Gardens / Bandstand",
-                             "url":  "https://friendsofcanburygardens.org/bandstand/",
-                             "checkFor":  [
-                                              "free Sunday bandstand concert lineup",
-                                              "performer names once the 2026 season is published (often late)"
-                                          ]
-                         },
-                         {
-                             "name":  "CARA (Canbury \u0026 Riverside Association) Kingston",
-                             "url":  "https://www.carakingston.org/bandstand-concerts",
-                             "checkFor":  [
-                                              "Canbury Bandstand concert organiser",
-                                              "official 2026 \u0027Summer Sundays\u0027 season poster (embedded as an image - OCR it for the full Sunday lineup of dates + performer names)",
-                                              "Sunday 15:00-17:00 free concerts"
-                                          ]
-                         },
-                         {
-                             "name":  "Kingston Nub News (what\u0027s on / local news roundups)",
-                             "url":  "https://kingston.nub.news/news/local-news",
-                             "checkFor":  [
-                                              "seasonal what\u0027s-on roundups",
-                                              "Canbury Bandstand season announcements",
-                                              "Hampton Court ice rink / festive dates",
-                                              "new family events"
-                                          ]
-                         },
-                         {
-                             "name":  "Kingston Council events (RBK)",
-                             "url":  "https://www.kingston.gov.uk/events",
-                             "checkFor":  [
-                                              "Saxon Fayre / Kingston heritage family days",
-                                              "community picnics and park reopenings",
-                                              "nature/rewilding/swift/bat walks",
-                                              "free town-centre family events",
-                                              "server-rendered and readable when VisitKingston/KingstonFirst are blocked",
-                                              "UPDATE 25 Jul 2026: the old ?page=N pagination quirk is GONE - bare /events now returns the full listing in one page and ?page=N returns empty",
-                                              "2026-10-31: pagination is active again; inspect ?page=1 after the initial page."
-                                          ]
-                         },
-                         {
-                             "name":  "Ram Jam Records / The Grey Horse (Kingston)",
-                             "url":  "https://www.ramjamrecords.co.uk/events",
-                             "checkFor":  [
-                                              "dated live music gigs - jazz, blues, funk, soul, New Orleans, roots",
-                                              "Sunday afternoon daytime sessions and the Jazz Jam",
-                                              "Crack Comedy Kingston (weekly Fri) and Wednesday open mic",
-                                              "a fetchable, explicitly-dated Kingston music calendar (a reliable fill for the social-only Lamb wall)",
-                                              "MACHINE FEED (UPDATE 25 Jul 2026): /events?format=json now returns only the current month - fetch per month via /events?month=August-2026\u0026format=json; epoch timestamps are UTC (add 1h during BST) and contain occasional typos (an 06:15 \u0027evening\u0027 gig) - sanity-check absurd times; URL slugs contain date typos, never trust slugs"
-                                          ]
-                         },
-                         {
-                             "name":  "Kingston Choral Society",
-                             "url":  "https://kingstonchoralsociety.org.uk/events/",
-                             "checkFor":  [
-                                              "public choral concerts at Kingston Parish Church / St Andrew\u0027s Surbiton",
-                                              "seasonal concerts (Creation Nov, Christmas carol concert Dec, Spring, Summer)",
-                                              "explicitly 2026/2027-dated Saturday 19:30 concerts (prices sometimes need confirming)"
-                                          ]
-                         },
-                         {
-                             "name":  "Kingston Christmas Market (official)",
-                             "url":  "https://www.kingstonchristmasmarket.co.uk/plan-your-visit/",
-                             "checkFor":  [
-                                              "Ancient Market Place festive market dates and opening hours",
-                                              "Kingston Christmas lights, festive family events",
-                                              "annual mid-Nov to early-Jan run"
-                                          ]
-                         },
-                         {
-                             "name":  "LibraryOn (Kingston libraries public frontend)",
-                             "url":  "https://libraryon.org/libraries/kingston-upon-thames/surbiton-library",
-                             "checkFor":  [
-                                              "fetchable under-5s Rhyme Time / Once Upon a Beat / Dancing Books sessions when mylibrary.digital backend 403s",
-                                              "NOTE: URL pattern changed Jul 2026 to libraryon.org/libraries/kingston-upon-thames/\u003cbranch-slug\u003e (also tolworth-community-library, kingston-library, hook-chessington-library)",
-                                              "Surbiton, Tolworth and Kingston branch weekly patterns",
-                                              "summer-holiday children\u0027s programme (individual August dates often truncated behind \u0027+N more\u0027)"
-                                          ]
-                         },
-                         {
-                             "name":  "Surbiton Partnership events calendar (Tribe)",
-                             "url":  "https://surbitonpartnership.co.uk/events/category/music-and-live-performance/list/",
-                             "checkFor":  [
-                                              "the fetchable dated calendar behind the whats-on page - filterable by category and ?tribe-bar-date=YYYY-MM-DD",
-                                              "The Lamb (life drawing), Elm Tree jazz nights, ExCellar gigs, Waggon \u0026 Horses comedy",
-                                              "cornerHOUSE music/comedy, church concerts, free St Andrew\u0027s market-morning concerts",
-                                              "individual /event/ pages carry exact times, prices and venue addresses"
-                                          ]
-                         },
-                         {
-                             "name":  "Skiddle - ExCellar Surbiton venue page",
-                             "url":  "https://www.skiddle.com/whats-on/Kingston-Upon-Thames/Excellar/",
-                             "checkFor":  [
-                                              "dated blues/soul/roots gigs at ExCellar, 18 Brighton Road",
-                                              "year sometimes missing on list page - open individual event pages to confirm",
-                                              "The Lamb Skiddle page exists but has been empty (watch it)"
-                                          ]
-                         },
-                         {
-                             "name":  "Bach to Baby - Surbiton",
-                             "url":  "https://www.bachtobaby.com/surbiton",
-                             "checkFor":  [
-                                              "classical concerts for babies/toddlers at St Mark\u0027s Church, usually Tuesdays 11:00",
-                                              "half-term and Christmas specials",
-                                              "GBP 16 pre-booked / GBP 18 door, adult ticket includes up to 2 children"
-                                          ]
-                         },
-                         {
-                             "name":  "Twickenham Choral",
-                             "url":  "https://twickenhamchoral.org.uk/events/",
-                             "checkFor":  [
-                                              "choral concerts at All Saints Kingston and nearby churches",
-                                              "explicit 2026/2027 dates and programmes; prices often only on ticket pages"
-                                          ]
-                         },
-                         {
-                             "name":  "ExCellar Surbiton (official site)",
-                             "url":  "https://www.excellar.co.uk/surbiton",
-                             "checkFor":  [
-                                              "monthly \u0027Ex Cellar Jazz\u0027 Friday series (residents Pete Roth \u0026 Stefan Redtenbacher) and touring blues/roots acts",
-                                              "dated gig announcements on blog pages (www.excellar.co.uk/blog/...)",
-                                              "MUST use the www subdomain - the apex domain excellar.co.uk refuses connections",
-                                              "cross-check times/prices on the Skiddle ExCellar venue page"
-                                          ]
-                         },
-                         {
-                             "name":  "Stanley Picker Gallery (Kingston University)",
-                             "url":  "https://www.stanleypickergallery.org/programme/",
-                             "checkFor":  [
-                                              "free contemporary art exhibitions with explicit dated runs",
-                                              "family/children workshops via /participation/ (Saturday Art Club ages 7-11)",
-                                              "public closing/opening events"
-                                          ]
-                         },
-                         {
-                             "name":  "OSO Arts Centre Barnes (Ticketsolve XML feed)",
-                             "url":  "https://osoarts.ticketsolve.com/shows.xml",
-                             "checkFor":  [
-                                              "full season as machine-readable XML with ISO datetimes, categories and per-show URLs - the best-structured source in the list",
-                                              "music (jazz/folk/classical), comedy, family shows, Christmas panto",
-                                              "fetch with a browser User-Agent (plain requests to the HTML /shows get a JS shell; osoarts.org.uk main site 403s)",
-                                              "prices only on per-show pages; Barnes is ~30 min from Surbiton - include destination-worthy shows"
-                                          ]
-                         },
-                         {
-                             "name":  "Landmark Arts Centre Teddington",
-                             "url":  "https://www.landmarkartscentre.org/shows-and-events/",
-                             "checkFor":  [
-                                              "folk/roots/classical concerts, comedy, opera, art fairs in the Victorian church",
-                                              "NOTE: /whats-on/ is 404 - the real listing path is /shows-and-events/ (paginated, re-crawl for later months)",
-                                              "BETTER (25 Jul 2026): /events-diary/ server-renders the full 12-month diary with dates, times and genres in one page",
-                                              "times/prices only on individual /shows/ pages - confirm before clearing verify flags"
-                                          ]
-                         },
-                         {
-                             "name":  "Hampton Hill Theatre (Teddington Theatre Club)",
-                             "url":  "https://www.hamptonhilltheatre.org.uk/whats-on/upcoming",
-                             "checkFor":  [
-                                              "family musicals, panto/Christmas children\u0027s shows, big-name comedy nights, community drama",
-                                              "MUST fetch with a browser User-Agent (plain WebFetch 403s; curl -A works)",
-                                              "list page has date ranges only - times/prices need show pages"
-                                          ]
-                         },
-                         {
-                             "name":  "Eel Pie Island Museum / Artists",
-                             "url":  "https://www.eelpiemuseum.co.uk/",
-                             "checkFor":  [
-                                              "music-heritage museum open Thu-Sun 12:00-17:30 (GBP 5)",
-                                              "twice-yearly Artists Open Studios weekends (eelpieislandartists.co.uk) - rare public access to the island",
-                                              "occasional talks/tours via their Eventbrite organiser page"
-                                          ]
-                         },
-                         {
-                             "name":  "Vera Fletcher Hall via Datathistle",
-                             "url":  "https://www.datathistle.com/place/110344-vera-fletcher-hall-thames-ditton/",
-                             "checkFor":  [
-                                              "Thames Ditton community-hall shows: music, comedy, film nights, family",
-                                              "venue\u0027s own site (verafletcherhall.co.uk) is reCAPTCHA-walled and TicketSource is JS-blocked - this aggregator page is the only fetchable proxy (sparse/laggy, verify:true)"
-                                          ]
-                         },
-                         {
-                             "name":  "Orange Tree Theatre Richmond (+ Spektrix feed)",
-                             "url":  "https://orangetreetheatre.co.uk/whats-on/",
-                             "checkFor":  [
-                                              "theatre runs, outdoor summer Shakespeare (OT on the Hill), Sunday morning coffee concerts and the Richmond Concert Series chamber programme at St Mary Magdalene Church",
-                                              "MACHINE FEED: https://system.spektrix.com/orangetree/api/v3/events - public JSON of the whole season with first/last instance datetimes"
-                                          ]
-                         },
-                         {
-                             "name":  "Rose Theatre Spektrix feed",
-                             "url":  "https://system.spektrix.com/rosetheatrekingston/api/v3/events",
-                             "checkFor":  [
-                                              "public JSON feed of the full Rose season incl. shows not yet surfaced on paginated /whats-on (Wind in the Willows Christmas run, Jan 2027 season)",
-                                              "CAUTION: feed contains historic/test events back to 2015 - always filter by date"
-                                          ]
-                         },
-                         {
-                             "name":  "Exchange Twickenham",
-                             "url":  "https://www.exchangetwickenham.co.uk/whats-on/",
-                             "checkFor":  [
-                                              "folk (Fairport Convention, Joni Mitchell tributes), jazz, family shows, panto - full listing with times fetches cleanly",
-                                              "skip the tribute-rock acts, cinema relays and yoga"
-                                          ]
-                         },
-                         {
-                             "name":  "TwickFolk (The Cabbage Patch, Twickenham)",
-                             "url":  "https://www.twickfolk.co.uk/events/",
-                             "checkFor":  [
-                                              "weekly Sunday folk club with full dated diary + prices (a top-tier folk source)",
-                                              "closures: summer break ~19 Jul-30 Aug; rugby-day closures (2026: 8 Nov, 29 Nov)"
-                                          ]
-                         },
-                         {
-                             "name":  "EFDSS / Cecil Sharp House, Camden",
-                             "url":  "https://www.efdss.org/whats-on",
-                             "checkFor":  [
-                                              "destination folk gigs, ceilidhs, barn dances, family barn dances",
-                                              "FETCH: 403 to WebFetch - use curl with a browser User-Agent; the page embeds the entire season as a JS variable eeVents (JSON, ~127 events with exact dates/times/links)"
-                                          ]
-                         },
-                         {
-                             "name":  "thesession.org JSON API",
-                             "url":  "https://thesession.org/sessions/search?q=kingston\u0026format=json",
-                             "checkFor":  [
-                                              "Irish trad sessions near Kingston/Surbiton; session pages give schedule day + dated user comments to confirm a session is alive",
-                                              "FETCH: 403 to WebFetch, works via curl; append ?format=json to search and detail endpoints"
-                                          ]
-                         },
-                         {
-                             "name":  "Folk London club guide",
-                             "url":  "https://www.folklondon.co.uk/club-guide/",
-                             "checkFor":  [
-                                              "recurring folk clubs/sessions table for SW London (TwickFolk, cornerHOUSE folk, Sultan Wimbledon sessions)",
-                                              "FETCH: 403 to WebFetch, 200 via curl; dated diary is print-only"
-                                          ]
-                         },
-                         {
-                             "name":  "Polka Theatre Spektrix feed",
-                             "url":  "https://system.spektrix.com/polka/api/v3/events",
-                             "checkFor":  [
-                                              "public JSON of the full Polka season (74+ events) with AgeRange attributes - the best route to early-years shows and runs not yet on the paginated /whats-on",
-                                              "client name is \u0027polka\u0027 (not polkatheatre)"
-                                          ]
-                         },
-                         {
-                             "name":  "Richmond Theatre (ATG)",
-                             "url":  "https://www.atgtickets.com/venues/richmond-theatre/",
-                             "checkFor":  [
-                                              "big-name comedy, quality theatre runs, Christmas panto, monthly \u0027Storytime \u0026 Twirling Toddlers\u0027 sessions (toddler theatre)",
-                                              "FETCH: curl with a browser User-Agent works cleanly (no bot wall); paginate /whats-on/?page=2,3",
-                                              "list page has dates only - times/prices on individual show pages"
-                                          ]
-                         },
-                         {
-                             "name":  "Strawberry Hill House, Twickenham",
-                             "url":  "https://www.strawberryhillhouse.org.uk/whats-on/",
-                             "checkFor":  [
-                                              "open-air summer concerts (incl. trad-jazz bookings like Pasadena Roof Orchestra), outdoor theatre, Flower Festival (Sep), heritage/family events",
-                                              "fetches cleanly via WebFetch"
-                                          ]
-                         },
-                         {
-                             "name":  "The National Archives, Kew",
-                             "url":  "https://www.nationalarchives.gov.uk/whats-on/",
-                             "checkFor":  [
-                                              "free exhibitions, weekly Time Travel Tots under-5s sessions, holiday craft clubs, talks",
-                                              "use the /whats-on/ redirect target"
-                                          ]
-                         },
-                         {
-                             "name":  "Wimbledon BookFest",
-                             "url":  "https://www.wimbledonbookfest.org/whats-on/",
-                             "checkFor":  [
-                                              "October literary festival (2026: 15-25 Oct) - author talks, comedy, family events across Wimbledon venues",
-                                              "crawl all numbered /whats-on/ pages; per-event pages carry times, prices and age guidance, but split only distinctive family/high-value highlights into dated rows"
-                                          ]
-                         },
-                         {
-                             "name":  "Watermans Arts Centre Brentford (+ Bell Square outdoor)",
-                             "url":  "https://watermans.ticketsolve.com/shows.xml",
-                             "checkFor":  [
-                                              "free Bell Square outdoor arts season (circus, dance, outdoor theatre - very family-friendly daytime shows)",
-                                              "autumn/Christmas family theatre once on sale (empty as of 22 Jul 2026)",
-                                              "the Ticketsolve XML feed is the reliable machine source (ISO date_time per performance); HTML listing pages are JS-lite and sparse",
-                                              "skip cinema and SEN-registration-only Short Breaks events; ~35-45 min from Surbiton so destination-worthy shows only"
-                                          ]
-                         },
-                         {
-                             "name":  "Royal Parks what\u0027s on (Bushy Park)",
-                             "url":  "https://www.royalparks.org.uk/whats-on",
-                             "checkFor":  [
-                                              "Bushy Park family/nature events (site redesigned Jul 2026 - old per-park events URLs 404; paginate \u0026page=0..4, parks= filter is ignored server-side)",
-                                              "deer rut walks, winter/Christmas events once published"
-                                          ]
-                         },
-                         {
-                             "name":  "Kew Gardens what\u0027s on",
-                             "url":  "https://www.kew.org/kew-gardens/whats-on",
-                             "checkFor":  [
-                                              "destination family programmes (Tom Gates-style summer trails), open-air theatre, Henry Moore-scale exhibitions, Christmas at Kew (mid-Nov to early Jan)",
-                                              "FETCH: kew.org 403s WebFetch - curl with a browser UA works; listing shows only the first 12 of ~46 events (JS load-more) but detail pages are fully server-rendered with dates/times/prices",
-                                              "outer edge (~45 min) - only destination-worthy highlights"
-                                          ]
-                         },
-                         {
-                             "name":  "Sofar Sounds (open GraphQL API)",
-                             "url":  "https://www.sofarsounds.com/api/v2/graphql",
-                             "checkFor":  [
-                                              "Kingston upon Thames shows: query events(city:\"kingston-upon-thames\", upcoming:true, published:true, excludeCancelled:true){events{localStartsAt neighborhood{title}}}",
-                                              "city is active (id 1054) but had ZERO upcoming Kingston shows as of 25 Jul 2026 - cheap monthly recheck"
-                                          ]
-                         },
-                         {
-                             "name":  "Landmark Arts Centre Ticketsolve XML feed",
-                             "url":  "https://landmarkartscentre.ticketsolve.com/shows.xml",
-                             "checkFor":  [
-                                              "machine-readable season incl. shows not yet on the listing page; per-event .xml has exact date_time, opening_time and all price tiers",
-                                              "fetch with a browser User-Agent (same trick as the OSO feed)"
-                                          ]
-                         },
-                         {
-                             "name":  "Puppet Theatre Barge",
-                             "url":  "https://www.puppetbarge.com/",
-                             "checkFor":  [
-                                              "Richmond summer mooring dates and family puppet productions",
-                                              "cross-check the homepage, location page and Ticket Tailor occurrences because the published Richmond end date conflicted in August 2026"
-                                          ]
-                         },
-                         {
-                             "name":  "RHS Garden Wisley",
-                             "url":  "https://www.rhs.org.uk/gardens/wisley",
-                             "checkFor":  [
-                                              "Glow, school-holiday family trails, garden festivals and seasonal outdoor events",
-                                              "use the official RHS ticket-session page for exact date ranges and entry windows",
-                                              "under-5 Welly Walk booking sessions and other preschool-specific activities"
-                                          ]
-                         },
-                         {
-                             "name":  "Maiastra chamber concerts",
-                             "url":  "https://maiastra.org/",
-                             "checkFor":  [
-                                              "free donation-supported chamber concerts at Riverhouse Barn, Twickenham and other accessible Surrey venues",
-                                              "split selected-date programmes into individual rows"
-                                          ]
-                         },
-                         {
-                             "name":  "Surbiton RBL Youth Marching Band",
-                             "url":  "https://www.surbitonrblband.com/events",
-                             "checkFor":  [
-                                              "Surbiton Festival appearances, station carols, parades and public Christmas concerts",
-                                              "dates are useful early leads but keep verify true until times and venues are published"
-                                          ]
-                         },
-                         {
-                             "name":  "The Elm Tree Surbiton / Lemonrock feed",
-                             "url":  "https://www.elmtreesurbiton.co.uk/livemusic",
-                             "checkFor":  [
-                                              "direct venue-linked Lemonrock CSV at https://www.lemonrock.com/csv.php?t=elmtreesurbiton\u0026y=5",
-                                              "free funk, soul, jazz and other distinctive live gigs; skip generic covers unless especially useful"
-                                          ]
-                         },
-                         {
-                             "name":  "South Side Theatre Academy",
-                             "url":  "https://www.southsidetheatre.com/",
-                             "checkFor":  [
-                                              "public end-of-course family musical performances in Surbiton and Kingston",
-                                              "summer and school-holiday productions with exact show dates, times and age guidance"
-                                          ]
-                         },
-                         {
-                             "name":  "All Saints Kingston events iCal",
-                             "url":  "https://allsaintskingston.co.uk/events/?ical=1",
-                             "checkFor":  [
-                                              "all saints chamber concerts",
-                                              "lively daytime organ recitals",
-                                              "kingston parish church listed dates",
-                                              "ical feed with DTSTART/DTEND"
-                                          ]
-                         },
-                         {
-                             "name":  "Kingston Philharmonia",
-                             "url":  "https://www.kingstonphilharmonia.org.uk/",
-                             "checkFor":  [
-                                              "local orchestral concerts at St Andrew's Church, Surbiton and nearby venues",
-                                              "use the official event detail page for exact times and the booking page for current prices",
-                                              "public concert listings are also exposed through the upcoming-events RSS feed"
-                                          ]
-                         },
-                         {
-                             "name":  "All Saints Kingston under-5 venue listings",
-                             "url":  "https://allsaintskingston.co.uk/venue/choir-vestry/",
-                             "checkFor":  [
-                                              "Little Singing Saints music and sensory sessions for ages 0-4",
-                                              "Once Upon a Play term-time stay-and-play sessions for ages 5 and under",
-                                              "crawl venue pagination because the short iCal window does not expose the full term"
-                                          ]
-                         },
-                         {
-                             "name":  "Wimbledon and Putney Commons events",
-                             "url":  "https://www.wpcc.org.uk/things-to-do/events",
-                             "checkFor":  [
-                                              "Commons Open Day family programme",
-                                              "dated pumpkin hunts and Christmas carols at the Windmill",
-                                              "use individual event pages when times and practical details are complete"
-                                          ]
-                         },
-                         {
-                             "name":  "Wimbledon International Music Festival",
-                             "url":  "https://wimbledonmusicfestival.co.uk/",
-                             "checkFor":  [
-                                              "family concerts with explicit age guidance",
-                                              "daytime classical music suitable for younger children",
-                                              "individual programme pages with performance times and prices"
-                                          ]
-                         },
-                         {
-                             "name":  "Momentum Children's Charity events",
-                             "url":  "https://www.tickettailor.com/events/momentumchildrenscharity",
-                             "checkFor":  [
-                                              "public charity concerts at Surbiton and Kingston venues",
-                                              "exact event times, accessibility and current ticket prices",
-                                              "exclude generic quizzes and unrelated outer-area fundraising events"
-                                          ]
-                         },
-                         {
-                             "name":  "Wimbledon Village events",
-                             "url":  "https://wimbledonvillage.com/whats-on/",
-                             "checkFor":  [
-                                              "specific family days, parades, stable open days and seasonal community events",
-                                              "use individual event pages for exact dates and schedules; verify activity costs when not stated"
-                                          ]
-                         },
-                         {
-                             "name":  "Claremont Landscape Garden events",
-                             "url":  "https://www.nationaltrust.org.uk/visit/surrey/claremont-landscape-garden/events",
-                             "checkFor":  [
-                                              "younger-child trails, free heritage weekends and distinctive outdoor family events",
-                                              "apply the outer-area threshold and prefer official detail pages with booking and accessibility guidance"
-                                          ]
-                         },
-                         {
-                             "name":  "Walton-on-Thames community events guide",
-                             "url":  "https://www.walton-on-thames.org/whats-on/",
-                             "checkFor":  [
-                                              "Riverhouse Barn daytime traditional jazz, chamber music and clearly age-suitable family shows",
-                                              "treat the guide as a discovery source and keep verify true until venue pricing or tickets are confirmed"
-                                          ]
-                         },
-                         {
-                             "name":  "Kingston Orpheus Choir",
-                             "url":  "https://www.kingstonorpheuschoir.com/concert-diary",
-                             "checkFor":  [
-                                              "local choral concerts with orchestra at St Andrew's Church, Surbiton",
-                                              "future dates are published well ahead; recheck for public ticket links and prices"
-                                          ]
-                         },
-                         {
-                             "name":  "Heritage Open Days local event directory",
-                             "url":  "https://www.heritageopendays.org.uk/whats-on/search-2026-events.html",
-                             "checkFor":  [
-                                              "free open days in Surbiton, Kingston, Thames Ditton and nearby priority areas",
-                                              "family-accessible churches, heritage buildings, music and practical tour age limits",
-                                              "use individual submission pages for exact dates, times and access details"
-                                          ]
-                         },
-                         {
-                             "name":  "Kingston Cycling Campaign family rides",
-                             "url":  "https://kingstoncycling.org.uk/rides-2/familyfriendlyrides/",
-                             "checkFor":  [
-                                              "free all-ages family rides with exact meeting points, distances and booking details",
-                                              "prefer easy local routes suitable for families rather than adult training rides"
-                                          ]
-                         },
-                         {
-                             "name":  "Colets Health and Fitness family events",
-                             "url":  "https://www.eventbrite.co.uk/e/colets-halloween-fireworks-spooktacular-2026-tickets-1995649279717",
-                             "checkFor":  [
-                                              "annual Thames Ditton family fireworks and other clearly child-friendly community events",
-                                              "early light-show timing for younger children, exact ticket prices and entry windows"
-                                          ]
-                         },
-                         {
+  "knownSources": [
+    {
+      "name": "Surbiton Partnership / The Good Life",
+      "url": "https://surbitonpartnership.co.uk/whats-on/",
+      "checkFor": [
+        "Surbiton events",
+        "The Lamb",
+        "cornerHOUSE",
+        "farmers market",
+        "local talks",
+        "family events",
+        "during festival periods, crawl/open the main all-categories What's On page as well as category/date routes; do not rely only on selected categories",
+        "cross-check recent News/blog posts because festival roundups can highlight easy-to-miss local events"
+      ]
+    },
+    {
+      "name": "Surbiton Partnership homepage / project posts",
+      "url": "https://surbitonpartnership.co.uk/",
+      "checkFor": [
+        "recent Celebrate Surbiton posts",
+        "Seething / Sardine / village fete / festival roundups",
+        "local family-friendly public events missing from Tribe What's On"
+      ]
+    },
+    {
+      "name": "Rose Theatre",
+      "url": "https://www.rosetheatre.org/whats-on",
+      "checkFor": [
+        "theatre",
+        "family theatre",
+        "free cafe music",
+        "daytime music",
+        "comedy",
+        "talks",
+        "2026-10-31: direct detail HTML works again. JSON-LD establishes years, but series start/end spans are envelopes: split only the selected dates explicitly listed in the body."
+      ]
+    },
+    {
+      "name": "The Lamb Surbiton",
+      "url": "https://www.lambsurbiton.co.uk/live-music-surbiton",
+      "checkFor": [
+        "live music",
+        "Irish folk sessions",
+        "life drawing"
+      ]
+    },
+    {
+      "name": "Whelan's Kingston",
+      "url": "https://whelanspubs.co.uk/whelans-irish-traditional/whelans-kingston/",
+      "checkFor": [
+        "Irish trad night",
+        "traditional Irish music"
+      ]
+    },
+    {
+      "name": "Hampton Court Palace / Historic Royal Palaces",
+      "url": "https://www.hrp.org.uk/hampton-court-palace/whats-on/",
+      "checkFor": [
+        "family events",
+        "member events",
+        "music",
+        "outdoor events",
+        "heritage",
+        "FETCH (25 Jul 2026): curl with a browser UA returns 200 (WebFetch 403s), but the whats-on grid is JS-paginated - static HTML carries only the first ~9 of ~56 cards; per-card dates/times sit after each js-link anchor; probe the load-more XHR for the rest"
+      ]
+    },
+    {
+      "name": "Hampton Court Palace Festival",
+      "url": "https://hamptoncourtpalacefestival.com/",
+      "checkFor": [
+        "open-air music",
+        "major concerts"
+      ]
+    },
+    {
+      "name": "Malden DSME / Thames Ditton Miniature Railway",
+      "url": "https://malden-dsme.org/",
+      "checkFor": [
+        "public running days",
+        "gala days",
+        "family railway days",
+        "MACHINE FEED (22 Jul 2026): full events JSON embedded in www.malden-dsme.org/Events/Calendar inside div#events-data (titles, dates, times, members-only flags); Santa Special usually first Sun of Dec, tickets ~2 weeks ahead"
+      ]
+    },
+    {
+      "name": "Canbury Bandstand Concerts",
+      "url": "https://www.facebook.com/CanburyBandstandConcerts/",
+      "checkFor": [
+        "free bandstand concerts",
+        "Sunday music",
+        "outdoor music"
+      ]
+    },
+    {
+      "name": "Kingston Libraries",
+      "url": "https://kingston.events.mylibrary.digital/",
+      "checkFor": [
+        "kids",
+        "music",
+        "craft",
+        "author talks",
+        "library events"
+      ]
+    },
+    {
+      "name": "Kingston Heritage",
+      "url": "https://www.kingstonheritage.org.uk/",
+      "checkFor": [
+        "Athelstan",
+        "heritage festivals",
+        "museum events",
+        "family heritage"
+      ]
+    },
+    {
+      "name": "Surbiton Festival",
+      "url": "https://www.surbitonfestival.com/",
+      "checkFor": [
+        "Surbiton Festival",
+        "market day",
+        "parade",
+        "music"
+      ]
+    },
+    {
+      "name": "The Fighting Cocks / Ents24",
+      "url": "https://www.ents24.com/kingston-upon-thames-events/the-fighting-cocks-cockpit",
+      "checkFor": [
+        "only explicit roots/trad exceptions: hot jazz, Cajun, country, old-time, Irish trad, western swing, bluegrass, skiffle, zydeco, rockabilly; otherwise skip this venue"
+      ]
+    },
+    {
+      "name": "Banquet Records",
+      "url": "https://www.banquetrecords.com/events",
+      "checkFor": [
+        "Kingston music",
+        "album release shows",
+        "UPDATE 22 Jul 2026: ?w=<ISO week> pagination WORKS again (e.g. ?w=45 returns the full run, then through 23 Nov); if it re-breaks, note that Songkick/dice.fm have no Banquet inventory (self-ticketed)"
+      ]
+    },
+    {
+      "name": "the cornerHOUSE",
+      "url": "https://www.thecornerhouse.org/",
+      "checkFor": [
+        "theatre",
+        "music",
+        "talks",
+        "family events"
+      ]
+    },
+    {
+      "name": "Kingston First / Visit Kingston",
+      "url": "https://www.visitkingston.co.uk/",
+      "checkFor": [
+        "festivals",
+        "town centre events",
+        "markets",
+        "family days"
+      ]
+    },
+    {
+      "name": "Southbank Centre family listings",
+      "url": "https://www.southbankcentre.co.uk/whats-on/?artform-filter=family-young-people",
+      "checkFor": [
+        "Waterloo",
+        "South Bank",
+        "family events",
+        "under-5s",
+        "free family music",
+        "children's theatre",
+        "interactive installations"
+      ]
+    },
+    {
+      "name": "Coin Street / Gabriel's Wharf events",
+      "url": "https://www.coinstreet.org/whats-on",
+      "checkFor": [
+        "Gabriel's Wharf festivals",
+        "free daytime music",
+        "all-ages arts events",
+        "family workshops",
+        "Waterloo and South Bank events"
+      ]
+    },
+    {
+      "name": "Polka Theatre Wimbledon",
+      "url": "https://polkatheatre.com/shows/",
+      "checkFor": [
+        "Wimbledon",
+        "children's theatre",
+        "early years theatre",
+        "family theatre",
+        "toddler-friendly shows"
+      ]
+    },
+    {
+      "name": "National Trust - Morden Hall Park",
+      "url": "https://www.nationaltrust.org.uk/visit/london/morden-hall-park/events",
+      "checkFor": [
+        "outdoor family theatre",
+        "family trails",
+        "under-5s outdoor events",
+        "Morden",
+        "Wimbledon edge"
+      ]
+    },
+    {
+      "name": "Abundance Wimbledon",
+      "url": "https://www.abundancewimbledon.com/",
+      "checkFor": [
+        "Fruit Day",
+        "family food festival",
+        "apple pressing",
+        "children's activities",
+        "Wimbledon"
+      ]
+    },
+    {
+      "name": "the cornerHOUSE event-detail pages",
+      "url": "https://www.thecornerhouse.org/whats-on/",
+      "checkFor": [
+        "Folk@thecornerHOUSE series",
+        "family musicals",
+        "comedy nights",
+        "performance/cabaret",
+        "exact 2026 dates/times/prices via /event-details/ pages"
+      ]
+    },
+    {
+      "name": "All Saints Kingston lunchtime music",
+      "url": "https://allsaintskingston.co.uk/choir",
+      "checkFor": [
+        "free Monday lunchtime recitals",
+        "Friday organ recitals",
+        "daytime classical music",
+        "autumn series dates"
+      ]
+    },
+    {
+      "name": "Eltham Palace and Gardens (English Heritage)",
+      "url": "https://www.english-heritage.org.uk/visit/places/eltham-palace-and-gardens/",
+      "checkFor": [
+        "Sunday music",
+        "family summer programme",
+        "jousting",
+        "outdoor family events (note: far side of London, borderline travel)"
+      ]
+    },
+    {
+      "name": "Thames Concerts (St Andrew's Church, Surbiton)",
+      "url": "https://www.thamesconcerts.com/",
+      "checkFor": [
+        "Surbiton chamber music recitals",
+        "Saturday evening concerts",
+        "autumn/spring season dates",
+        "violin/cello/piano programmes (start times often need confirming)"
+      ]
+    },
+    {
+      "name": "Friends of Canbury Gardens / Bandstand",
+      "url": "https://friendsofcanburygardens.org/bandstand/",
+      "checkFor": [
+        "free Sunday bandstand concert lineup",
+        "performer names once the 2026 season is published (often late)"
+      ]
+    },
+    {
+      "name": "CARA (Canbury & Riverside Association) Kingston",
+      "url": "https://www.carakingston.org/bandstand-concerts",
+      "checkFor": [
+        "Canbury Bandstand concert organiser",
+        "official 2026 'Summer Sundays' season poster (embedded as an image - OCR it for the full Sunday lineup of dates + performer names)",
+        "Sunday 15:00-17:00 free concerts"
+      ]
+    },
+    {
+      "name": "Kingston Nub News (what's on / local news roundups)",
+      "url": "https://kingston.nub.news/news/local-news",
+      "checkFor": [
+        "seasonal what's-on roundups",
+        "Canbury Bandstand season announcements",
+        "Hampton Court ice rink / festive dates",
+        "new family events"
+      ]
+    },
+    {
+      "name": "Kingston Council events (RBK)",
+      "url": "https://www.kingston.gov.uk/events",
+      "checkFor": [
+        "Saxon Fayre / Kingston heritage family days",
+        "community picnics and park reopenings",
+        "nature/rewilding/swift/bat walks",
+        "free town-centre family events",
+        "server-rendered and readable when VisitKingston/KingstonFirst are blocked",
+        "UPDATE 25 Jul 2026: the old ?page=N pagination quirk is GONE - bare /events now returns the full listing in one page and ?page=N returns empty",
+        "2026-10-31: pagination is active again; inspect ?page=1 after the initial page."
+      ]
+    },
+    {
+      "name": "Ram Jam Records / The Grey Horse (Kingston)",
+      "url": "https://www.ramjamrecords.co.uk/events",
+      "checkFor": [
+        "dated live music gigs - jazz, blues, funk, soul, New Orleans, roots",
+        "Sunday afternoon daytime sessions and the Jazz Jam",
+        "Crack Comedy Kingston (weekly Fri) and Wednesday open mic",
+        "a fetchable, explicitly-dated Kingston music calendar (a reliable fill for the social-only Lamb wall)",
+        "MACHINE FEED (UPDATE 25 Jul 2026): /events?format=json now returns only the current month - fetch per month via /events?month=August-2026&format=json; epoch timestamps are UTC (add 1h during BST) and contain occasional typos (an 06:15 'evening' gig) - sanity-check absurd times; URL slugs contain date typos, never trust slugs"
+      ]
+    },
+    {
+      "name": "Kingston Choral Society",
+      "url": "https://kingstonchoralsociety.org.uk/events/",
+      "checkFor": [
+        "public choral concerts at Kingston Parish Church / St Andrew's Surbiton",
+        "seasonal concerts (Creation Nov, Christmas carol concert Dec, Spring, Summer)",
+        "explicitly 2026/2027-dated Saturday 19:30 concerts (prices sometimes need confirming)"
+      ]
+    },
+    {
+      "name": "Kingston Christmas Market (official)",
+      "url": "https://www.kingstonchristmasmarket.co.uk/plan-your-visit/",
+      "checkFor": [
+        "Ancient Market Place festive market dates and opening hours",
+        "Kingston Christmas lights, festive family events",
+        "annual mid-Nov to early-Jan run"
+      ]
+    },
+    {
+      "name": "LibraryOn (Kingston libraries public frontend)",
+      "url": "https://libraryon.org/libraries/kingston-upon-thames/surbiton-library",
+      "checkFor": [
+        "fetchable under-5s Rhyme Time / Once Upon a Beat / Dancing Books sessions when mylibrary.digital backend 403s",
+        "NOTE: URL pattern changed Jul 2026 to libraryon.org/libraries/kingston-upon-thames/<branch-slug> (also tolworth-community-library, kingston-library, hook-chessington-library)",
+        "Surbiton, Tolworth and Kingston branch weekly patterns",
+        "summer-holiday children's programme (individual August dates often truncated behind '+N more')"
+      ]
+    },
+    {
+      "name": "Surbiton Partnership events calendar (Tribe)",
+      "url": "https://surbitonpartnership.co.uk/events/category/music-and-live-performance/list/",
+      "checkFor": [
+        "the fetchable dated calendar behind the whats-on page - filterable by category and ?tribe-bar-date=YYYY-MM-DD",
+        "The Lamb (life drawing), Elm Tree jazz nights, ExCellar gigs, Waggon & Horses comedy",
+        "cornerHOUSE music/comedy, church concerts, free St Andrew's market-morning concerts",
+        "individual /event/ pages carry exact times, prices and venue addresses"
+      ]
+    },
+    {
+      "name": "Skiddle - ExCellar Surbiton venue page",
+      "url": "https://www.skiddle.com/whats-on/Kingston-Upon-Thames/Excellar/",
+      "checkFor": [
+        "dated blues/soul/roots gigs at ExCellar, 18 Brighton Road",
+        "year sometimes missing on list page - open individual event pages to confirm",
+        "The Lamb Skiddle page exists but has been empty (watch it)"
+      ]
+    },
+    {
+      "name": "Bach to Baby - Surbiton",
+      "url": "https://www.bachtobaby.com/surbiton",
+      "checkFor": [
+        "classical concerts for babies/toddlers at St Mark's Church, usually Tuesdays 11:00",
+        "half-term and Christmas specials",
+        "GBP 16 pre-booked / GBP 18 door, adult ticket includes up to 2 children"
+      ]
+    },
+    {
+      "name": "Twickenham Choral",
+      "url": "https://twickenhamchoral.org.uk/events/",
+      "checkFor": [
+        "choral concerts at All Saints Kingston and nearby churches",
+        "explicit 2026/2027 dates and programmes; prices often only on ticket pages"
+      ]
+    },
+    {
+      "name": "ExCellar Surbiton (official site)",
+      "url": "https://www.excellar.co.uk/surbiton",
+      "checkFor": [
+        "monthly 'Ex Cellar Jazz' Friday series (residents Pete Roth & Stefan Redtenbacher) and touring blues/roots acts",
+        "dated gig announcements on blog pages (www.excellar.co.uk/blog/...)",
+        "MUST use the www subdomain - the apex domain excellar.co.uk refuses connections",
+        "cross-check times/prices on the Skiddle ExCellar venue page"
+      ]
+    },
+    {
+      "name": "Stanley Picker Gallery (Kingston University)",
+      "url": "https://www.stanleypickergallery.org/programme/",
+      "checkFor": [
+        "free contemporary art exhibitions with explicit dated runs",
+        "family/children workshops via /participation/ (Saturday Art Club ages 7-11)",
+        "public closing/opening events"
+      ]
+    },
+    {
+      "name": "OSO Arts Centre Barnes (Ticketsolve XML feed)",
+      "url": "https://osoarts.ticketsolve.com/shows.xml",
+      "checkFor": [
+        "full season as machine-readable XML with ISO datetimes, categories and per-show URLs - the best-structured source in the list",
+        "music (jazz/folk/classical), comedy, family shows, Christmas panto",
+        "fetch with a browser User-Agent (plain requests to the HTML /shows get a JS shell; osoarts.org.uk main site 403s)",
+        "prices only on per-show pages; Barnes is ~30 min from Surbiton - include destination-worthy shows"
+      ]
+    },
+    {
+      "name": "Landmark Arts Centre Teddington",
+      "url": "https://www.landmarkartscentre.org/shows-and-events/",
+      "checkFor": [
+        "folk/roots/classical concerts, comedy, opera, art fairs in the Victorian church",
+        "NOTE: /whats-on/ is 404 - the real listing path is /shows-and-events/ (paginated, re-crawl for later months)",
+        "BETTER (25 Jul 2026): /events-diary/ server-renders the full 12-month diary with dates, times and genres in one page",
+        "times/prices only on individual /shows/ pages - confirm before clearing verify flags"
+      ]
+    },
+    {
+      "name": "Hampton Hill Theatre (Teddington Theatre Club)",
+      "url": "https://www.hamptonhilltheatre.org.uk/whats-on/upcoming",
+      "checkFor": [
+        "family musicals, panto/Christmas children's shows, big-name comedy nights, community drama",
+        "MUST fetch with a browser User-Agent (plain WebFetch 403s; curl -A works)",
+        "list page has date ranges only - times/prices need show pages"
+      ]
+    },
+    {
+      "name": "Eel Pie Island Museum / Artists",
+      "url": "https://www.eelpiemuseum.co.uk/",
+      "checkFor": [
+        "music-heritage museum open Thu-Sun 12:00-17:30 (GBP 5)",
+        "twice-yearly Artists Open Studios weekends (eelpieislandartists.co.uk) - rare public access to the island",
+        "occasional talks/tours via their Eventbrite organiser page"
+      ]
+    },
+    {
+      "name": "Vera Fletcher Hall via Datathistle",
+      "url": "https://www.datathistle.com/place/110344-vera-fletcher-hall-thames-ditton/",
+      "checkFor": [
+        "Thames Ditton community-hall shows: music, comedy, film nights, family",
+        "venue's own site (verafletcherhall.co.uk) is reCAPTCHA-walled and TicketSource is JS-blocked - this aggregator page is the only fetchable proxy (sparse/laggy, verify:true)"
+      ]
+    },
+    {
+      "name": "Orange Tree Theatre Richmond (+ Spektrix feed)",
+      "url": "https://orangetreetheatre.co.uk/whats-on/",
+      "checkFor": [
+        "theatre runs, outdoor summer Shakespeare (OT on the Hill), Sunday morning coffee concerts and the Richmond Concert Series chamber programme at St Mary Magdalene Church",
+        "MACHINE FEED: https://system.spektrix.com/orangetree/api/v3/events - public JSON of the whole season with first/last instance datetimes"
+      ]
+    },
+    {
+      "name": "Rose Theatre Spektrix feed",
+      "url": "https://system.spektrix.com/rosetheatrekingston/api/v3/events",
+      "checkFor": [
+        "public JSON feed of the full Rose season incl. shows not yet surfaced on paginated /whats-on (Wind in the Willows Christmas run, Jan 2027 season)",
+        "CAUTION: feed contains historic/test events back to 2015 - always filter by date"
+      ]
+    },
+    {
+      "name": "Exchange Twickenham",
+      "url": "https://www.exchangetwickenham.co.uk/whats-on/",
+      "checkFor": [
+        "folk (Fairport Convention, Joni Mitchell tributes), jazz, family shows, panto - full listing with times fetches cleanly",
+        "skip the tribute-rock acts, cinema relays and yoga"
+      ]
+    },
+    {
+      "name": "TwickFolk (The Cabbage Patch, Twickenham)",
+      "url": "https://www.twickfolk.co.uk/events/",
+      "checkFor": [
+        "weekly Sunday folk club with full dated diary + prices (a top-tier folk source)",
+        "closures: summer break ~19 Jul-30 Aug; rugby-day closures (2026: 8 Nov, 29 Nov)"
+      ]
+    },
+    {
+      "name": "EFDSS / Cecil Sharp House, Camden",
+      "url": "https://www.efdss.org/whats-on",
+      "checkFor": [
+        "destination folk gigs, ceilidhs, barn dances, family barn dances",
+        "FETCH: 403 to WebFetch - use curl with a browser User-Agent; the page embeds the entire season as a JS variable eeVents (JSON, ~127 events with exact dates/times/links)"
+      ]
+    },
+    {
+      "name": "thesession.org JSON API",
+      "url": "https://thesession.org/sessions/search?q=kingston&format=json",
+      "checkFor": [
+        "Irish trad sessions near Kingston/Surbiton; session pages give schedule day + dated user comments to confirm a session is alive",
+        "FETCH: 403 to WebFetch, works via curl; append ?format=json to search and detail endpoints"
+      ]
+    },
+    {
+      "name": "Folk London club guide",
+      "url": "https://www.folklondon.co.uk/club-guide/",
+      "checkFor": [
+        "recurring folk clubs/sessions table for SW London (TwickFolk, cornerHOUSE folk, Sultan Wimbledon sessions)",
+        "FETCH: 403 to WebFetch, 200 via curl; dated diary is print-only"
+      ]
+    },
+    {
+      "name": "Polka Theatre Spektrix feed",
+      "url": "https://system.spektrix.com/polka/api/v3/events",
+      "checkFor": [
+        "public JSON of the full Polka season (74+ events) with AgeRange attributes - the best route to early-years shows and runs not yet on the paginated /whats-on",
+        "client name is 'polka' (not polkatheatre)"
+      ]
+    },
+    {
+      "name": "Richmond Theatre (ATG)",
+      "url": "https://www.atgtickets.com/venues/richmond-theatre/",
+      "checkFor": [
+        "big-name comedy, quality theatre runs, Christmas panto, monthly 'Storytime & Twirling Toddlers' sessions (toddler theatre)",
+        "FETCH: curl with a browser User-Agent works cleanly (no bot wall); paginate /whats-on/?page=2,3",
+        "list page has dates only - times/prices on individual show pages"
+      ]
+    },
+    {
+      "name": "Strawberry Hill House, Twickenham",
+      "url": "https://www.strawberryhillhouse.org.uk/whats-on/",
+      "checkFor": [
+        "open-air summer concerts (incl. trad-jazz bookings like Pasadena Roof Orchestra), outdoor theatre, Flower Festival (Sep), heritage/family events",
+        "fetches cleanly via WebFetch"
+      ]
+    },
+    {
+      "name": "The National Archives, Kew",
+      "url": "https://www.nationalarchives.gov.uk/whats-on/",
+      "checkFor": [
+        "free exhibitions, weekly Time Travel Tots under-5s sessions, holiday craft clubs, talks",
+        "use the /whats-on/ redirect target"
+      ]
+    },
+    {
+      "name": "Wimbledon BookFest",
+      "url": "https://www.wimbledonbookfest.org/whats-on/",
+      "checkFor": [
+        "October literary festival (2026: 15-25 Oct) - author talks, comedy, family events across Wimbledon venues",
+        "crawl all numbered /whats-on/ pages; per-event pages carry times, prices and age guidance, but split only distinctive family/high-value highlights into dated rows"
+      ]
+    },
+    {
+      "name": "Watermans Arts Centre Brentford (+ Bell Square outdoor)",
+      "url": "https://watermans.ticketsolve.com/shows.xml",
+      "checkFor": [
+        "free Bell Square outdoor arts season (circus, dance, outdoor theatre - very family-friendly daytime shows)",
+        "autumn/Christmas family theatre once on sale (empty as of 22 Jul 2026)",
+        "the Ticketsolve XML feed is the reliable machine source (ISO date_time per performance); HTML listing pages are JS-lite and sparse",
+        "skip cinema and SEN-registration-only Short Breaks events; ~35-45 min from Surbiton so destination-worthy shows only"
+      ]
+    },
+    {
+      "name": "Royal Parks what's on (Bushy Park)",
+      "url": "https://www.royalparks.org.uk/whats-on",
+      "checkFor": [
+        "Bushy Park family/nature events (site redesigned Jul 2026 - old per-park events URLs 404; paginate &page=0..4, parks= filter is ignored server-side)",
+        "deer rut walks, winter/Christmas events once published"
+      ]
+    },
+    {
+      "name": "Kew Gardens what's on",
+      "url": "https://www.kew.org/kew-gardens/whats-on",
+      "checkFor": [
+        "destination family programmes (Tom Gates-style summer trails), open-air theatre, Henry Moore-scale exhibitions, Christmas at Kew (mid-Nov to early Jan)",
+        "FETCH: kew.org 403s WebFetch - curl with a browser UA works; listing shows only the first 12 of ~46 events (JS load-more) but detail pages are fully server-rendered with dates/times/prices",
+        "outer edge (~45 min) - only destination-worthy highlights"
+      ]
+    },
+    {
+      "name": "Sofar Sounds (open GraphQL API)",
+      "url": "https://www.sofarsounds.com/api/v2/graphql",
+      "checkFor": [
+        "Kingston upon Thames shows: query events(city:\"kingston-upon-thames\", upcoming:true, published:true, excludeCancelled:true){events{localStartsAt neighborhood{title}}}",
+        "city is active (id 1054) but had ZERO upcoming Kingston shows as of 25 Jul 2026 - cheap monthly recheck"
+      ]
+    },
+    {
+      "name": "Landmark Arts Centre Ticketsolve XML feed",
+      "url": "https://landmarkartscentre.ticketsolve.com/shows.xml",
+      "checkFor": [
+        "machine-readable season incl. shows not yet on the listing page; per-event .xml has exact date_time, opening_time and all price tiers",
+        "fetch with a browser User-Agent (same trick as the OSO feed)"
+      ]
+    },
+    {
+      "name": "Puppet Theatre Barge",
+      "url": "https://www.puppetbarge.com/",
+      "checkFor": [
+        "Richmond summer mooring dates and family puppet productions",
+        "cross-check the homepage, location page and Ticket Tailor occurrences because the published Richmond end date conflicted in August 2026"
+      ]
+    },
+    {
+      "name": "RHS Garden Wisley",
+      "url": "https://www.rhs.org.uk/gardens/wisley",
+      "checkFor": [
+        "Glow, school-holiday family trails, garden festivals and seasonal outdoor events",
+        "use the official RHS ticket-session page for exact date ranges and entry windows",
+        "under-5 Welly Walk booking sessions and other preschool-specific activities"
+      ]
+    },
+    {
+      "name": "Maiastra chamber concerts",
+      "url": "https://maiastra.org/",
+      "checkFor": [
+        "free donation-supported chamber concerts at Riverhouse Barn, Twickenham and other accessible Surrey venues",
+        "split selected-date programmes into individual rows"
+      ]
+    },
+    {
+      "name": "Surbiton RBL Youth Marching Band",
+      "url": "https://www.surbitonrblband.com/events",
+      "checkFor": [
+        "Surbiton Festival appearances, station carols, parades and public Christmas concerts",
+        "dates are useful early leads but keep verify true until times and venues are published"
+      ]
+    },
+    {
+      "name": "The Elm Tree Surbiton / Lemonrock feed",
+      "url": "https://www.elmtreesurbiton.co.uk/livemusic",
+      "checkFor": [
+        "direct venue-linked Lemonrock CSV at https://www.lemonrock.com/csv.php?t=elmtreesurbiton&y=5",
+        "free funk, soul, jazz and other distinctive live gigs; skip generic covers unless especially useful"
+      ]
+    },
+    {
+      "name": "South Side Theatre Academy",
+      "url": "https://www.southsidetheatre.com/",
+      "checkFor": [
+        "public end-of-course family musical performances in Surbiton and Kingston",
+        "summer and school-holiday productions with exact show dates, times and age guidance"
+      ]
+    },
+    {
+      "name": "All Saints Kingston events iCal",
+      "url": "https://allsaintskingston.co.uk/events/?ical=1",
+      "checkFor": [
+        "all saints chamber concerts",
+        "lively daytime organ recitals",
+        "kingston parish church listed dates",
+        "ical feed with DTSTART/DTEND"
+      ]
+    },
+    {
+      "name": "Kingston Philharmonia",
+      "url": "https://www.kingstonphilharmonia.org.uk/",
+      "checkFor": [
+        "local orchestral concerts at St Andrew's Church, Surbiton and nearby venues",
+        "use the official event detail page for exact times and the booking page for current prices",
+        "public concert listings are also exposed through the upcoming-events RSS feed"
+      ]
+    },
+    {
+      "name": "All Saints Kingston under-5 venue listings",
+      "url": "https://allsaintskingston.co.uk/venue/choir-vestry/",
+      "checkFor": [
+        "Little Singing Saints music and sensory sessions for ages 0-4",
+        "Once Upon a Play term-time stay-and-play sessions for ages 5 and under",
+        "crawl venue pagination because the short iCal window does not expose the full term"
+      ]
+    },
+    {
+      "name": "Wimbledon and Putney Commons events",
+      "url": "https://www.wpcc.org.uk/things-to-do/events",
+      "checkFor": [
+        "Commons Open Day family programme",
+        "dated pumpkin hunts and Christmas carols at the Windmill",
+        "use individual event pages when times and practical details are complete"
+      ]
+    },
+    {
+      "name": "Wimbledon International Music Festival",
+      "url": "https://wimbledonmusicfestival.co.uk/",
+      "checkFor": [
+        "family concerts with explicit age guidance",
+        "daytime classical music suitable for younger children",
+        "individual programme pages with performance times and prices"
+      ]
+    },
+    {
+      "name": "Momentum Children's Charity events",
+      "url": "https://www.tickettailor.com/events/momentumchildrenscharity",
+      "checkFor": [
+        "public charity concerts at Surbiton and Kingston venues",
+        "exact event times, accessibility and current ticket prices",
+        "exclude generic quizzes and unrelated outer-area fundraising events"
+      ]
+    },
+    {
+      "name": "Wimbledon Village events",
+      "url": "https://wimbledonvillage.com/whats-on/",
+      "checkFor": [
+        "specific family days, parades, stable open days and seasonal community events",
+        "use individual event pages for exact dates and schedules; verify activity costs when not stated"
+      ]
+    },
+    {
+      "name": "Claremont Landscape Garden events",
+      "url": "https://www.nationaltrust.org.uk/visit/surrey/claremont-landscape-garden/events",
+      "checkFor": [
+        "younger-child trails, free heritage weekends and distinctive outdoor family events",
+        "apply the outer-area threshold and prefer official detail pages with booking and accessibility guidance"
+      ]
+    },
+    {
+      "name": "Walton-on-Thames community events guide",
+      "url": "https://www.walton-on-thames.org/whats-on/",
+      "checkFor": [
+        "Riverhouse Barn daytime traditional jazz, chamber music and clearly age-suitable family shows",
+        "treat the guide as a discovery source and keep verify true until venue pricing or tickets are confirmed"
+      ]
+    },
+    {
+      "name": "Kingston Orpheus Choir",
+      "url": "https://www.kingstonorpheuschoir.com/concert-diary",
+      "checkFor": [
+        "local choral concerts with orchestra at St Andrew's Church, Surbiton",
+        "future dates are published well ahead; recheck for public ticket links and prices"
+      ]
+    },
+    {
+      "name": "Heritage Open Days local event directory",
+      "url": "https://www.heritageopendays.org.uk/whats-on/search-2026-events.html",
+      "checkFor": [
+        "free open days in Surbiton, Kingston, Thames Ditton and nearby priority areas",
+        "family-accessible churches, heritage buildings, music and practical tour age limits",
+        "use individual submission pages for exact dates, times and access details"
+      ]
+    },
+    {
+      "name": "Kingston Cycling Campaign family rides",
+      "url": "https://kingstoncycling.org.uk/rides-2/familyfriendlyrides/",
+      "checkFor": [
+        "free all-ages family rides with exact meeting points, distances and booking details",
+        "prefer easy local routes suitable for families rather than adult training rides"
+      ]
+    },
+    {
+      "name": "Colets Health and Fitness family events",
+      "url": "https://www.eventbrite.co.uk/e/colets-halloween-fireworks-spooktacular-2026-tickets-1995649279717",
+      "checkFor": [
+        "annual Thames Ditton family fireworks and other clearly child-friendly community events",
+        "early light-show timing for younger children, exact ticket prices and entry windows"
+      ]
+    },
+    {
       "name": "Dorich House Museum events",
       "url": "https://www.dorichhousemuseum.org.uk/whats-on/",
       "checkFor": [
@@ -748,168 +748,202 @@
         "2026-11-18: Route migration: use /whats-on/; /news-events/ and /category/events/ now fail. Inspect each Winter Weekends date separately for university lunchtime music and family portraits; distinguish adult lectures/workshops."
       ]
     },
-                         {
-                             "name":  "Squire's Garden Centres family events",
-                             "url":  "https://www.squiresgardencentres.co.uk/shop/customer-events-all.html",
-                             "checkFor":  [
-                                              "Long Ditton and Twickenham children and family events",
-                                              "half-term crafts and free trails",
-                                              "use official terms pages when the JavaScript calendar hides operational details"
-                                          ]
-                         },
-                         {
-                             "name":  "Hampton Wick Association village diary",
-                             "url":  "https://hamptonwick.org.uk/events/multi-listing-events.php",
-                             "checkFor":  [
-                                              "free family village events",
-                                              "Christmas storytime, procession and brass-band carols",
-                                              "individual dated event pages"
-                                          ]
-                         },
-                         {
-                             "name":  "Jamboree daytime music",
-                             "url":  "https://www.jamboreevenue.co.uk/events/",
-                             "checkFor":  [
-                                              "Ewan Bleach and Fleeting Paradise Sunday lunch dates",
-                                              "free daytime swing, Cajun and folk sessions",
-                                              "crawl pagination and use one row per selected date"
-                                          ]
-                         },
-                         {
-                             "name":  "The Community Brain What's On",
-                             "url":  "https://www.thecommunitybrain.org/whatson",
-                             "checkFor":  [
-                                              "Surbiton, Tolworth and Kingston community festivals",
-                                              "toddler-friendly trails and picnics",
-                                              "free all-ages local spectacles",
-                                              "Seething events and community music"
-                                          ]
-                         },
-                         {
-                             "name": "Cadogan Hall jazz matinees",
-                             "url": "https://cadoganhall.com/whats-on/",
-                             "checkFor": [
-                                 "rare swing and traditional-jazz Sunday matinees",
-                                 "strong adult cultural value; check toddler admission separately",
-                                 "specific dated concert pages"
-                             ]
-                         },
-        {
-            "name": "Mambo Jambo official artist diary",
-            "url": "https://mambojambo.co.uk/events/month/",
-            "checkFor": [
-                "The Lamb Surbiton dates missed by venue social feeds",
-                "Use dated artist listings; never interpret all-day placeholders as performance times"
-            ]
-        },
-        {
-            "name": "Cafe Boheme daytime jazz roster",
-            "url": "https://www.cafeboheme.co.uk/live-music",
-            "checkFor": [
-                "Explicit monthly dated roster and weekday-specific set times",
-                "Priority artists and vintage jazz; confirm child seating and dining requirements"
-            ]
-        },
-        {
-            "name": "Irish Cultural Centre family trad sessions",
-            "url": "https://irishculturalcentre.co.uk/event/friday-night-sessions/",
-            "checkFor": [
-                "Free public sessions explicitly welcoming children",
-                "Fetch current page because indexed snapshots can show last week; add only explicitly dated sessions"
-            ]
-        },
-        {
-            "name": "Riverhouse Barn official event inventory",
-            "url": "https://www.riverhousebarn.co.uk/",
-            "checkFor": [
-                "Sunday Jazz & Beer vintage swing concerts and chamber music",
-                "Read individual /events/ pages and Event JSON-LD for dates, times and prices",
-                "Confirm under-5 admission; do not interpret a zero lowPrice as general free admission"
-            ]
-        },
-        {
-            "name": "Deen City Farm public seasonal events",
-            "url": "https://www.deencityfarm.co.uk/events/",
-            "checkFor": [
-                "Toddler-plausible public animal encounters, trails and seasonal family events",
-                "Verify explicit year and minimum ages against BookingHound sessions",
-                "Avoid school/group-only learning, older-child garden clubs and stale 2025 archive articles"
-            ]
-        }
-        , {
-            "name": "Kingston Music Service public performances",
-            "url": "https://www.kingstonheritage.org.uk/kingston-music-service-events",
-            "checkFor": ["Free Sunday-afternoon public open rehearsals at All Saints Kingston", "Distinguish public audience invitations from school-only courses; split each published date"]
-        },
-        {
-            "name": "Plaquemine Lock daytime jazz roster",
-            "url": "https://plaqlock.com/live-music-islington/",
-            "checkFor": ["Priority-act Ewan Bleach Saturday brunch dates on current weekly roster", "Approximate 12:30 start; verify roster year, child seating and dining/music charges"]
-        },
-        {
-            "name": "Waterloo Ceilidhs organiser tickets",
-            "url": "https://wegottickets.com/waterlooceilidhs",
-            "checkFor": ["Live-band folk dancing opposite Waterloo station; strong adult evening outing", "Read individual tickets for named bands, caller, date, start and all-ages terms"]
-        },
-        {
-            "name": "Green Note daytime folk and roots",
-            "url": "https://www.greennote.co.uk/events/",
-            "checkFor": ["Weekend folk/trad/hot-jazz matinees with strong genre fit", "Main venue FAQ welcomes all ages; off-site shows have separate policies", "Verify year and start on promoter ticket page; limited unreserved seating"]
-        },
-                         {
-                             "name": "Namaste Kingston public cultural festivals",
-                             "url": "https://www.namastekingston.org/",
-                             "checkFor": [
-                                 "Local Navratri/Diwali programmes with explicit year and public admission",
-                                 "Inspect each day separately and under-5 ticket types; membership and early-bird prices are not general prices"
-                             ]
-                         },
-                         {
-                             "name": "IMDL Return to London Town organiser tickets",
-                             "url": "https://imdl.giftpro.co.uk/",
-                             "checkFor": [
-                                 "Daytime traditional Irish festival concerts and ceilis; high travel threshold for Cricklewood",
-                                 "Inspect each individual date and venue; confirm concert child policy separately from free under-18 ceili admission",
-                                 "Sunday 25 October 2026 ceili end time differs between live page and cache"
-                             ]
-                         },
-                         {
-                             "name": "Surbiton Partnership full event API",
-                             "url": "https://surbitonpartnership.co.uk/wp-json/tribe/events/v1/events",
-                             "checkFor": [
-                                 "Paginate dated all-category events beyond the six-page homepage window",
-                                 "Lamb daytime roots and evening folk/chanson plus local theatre and live-band dance",
-                                 "Open event detail pages and apply feedback; reject routine classes, quizzes and generic blues-rock",
+    {
+      "name": "Squire's Garden Centres family events",
+      "url": "https://www.squiresgardencentres.co.uk/shop/customer-events-all.html",
+      "checkFor": [
+        "Long Ditton and Twickenham children and family events",
+        "half-term crafts and free trails",
+        "use official terms pages when the JavaScript calendar hides operational details"
+      ]
+    },
+    {
+      "name": "Hampton Wick Association village diary",
+      "url": "https://hamptonwick.org.uk/events/multi-listing-events.php",
+      "checkFor": [
+        "free family village events",
+        "Christmas storytime, procession and brass-band carols",
+        "individual dated event pages"
+      ]
+    },
+    {
+      "name": "Jamboree daytime music",
+      "url": "https://www.jamboreevenue.co.uk/events/",
+      "checkFor": [
+        "Ewan Bleach and Fleeting Paradise Sunday lunch dates",
+        "free daytime swing, Cajun and folk sessions",
+        "crawl pagination and use one row per selected date"
+      ]
+    },
+    {
+      "name": "The Community Brain What's On",
+      "url": "https://www.thecommunitybrain.org/whatson",
+      "checkFor": [
+        "Surbiton, Tolworth and Kingston community festivals",
+        "toddler-friendly trails and picnics",
+        "free all-ages local spectacles",
+        "Seething events and community music"
+      ]
+    },
+    {
+      "name": "Cadogan Hall jazz matinees",
+      "url": "https://cadoganhall.com/whats-on/",
+      "checkFor": [
+        "rare swing and traditional-jazz Sunday matinees",
+        "strong adult cultural value; check toddler admission separately",
+        "specific dated concert pages"
+      ]
+    },
+    {
+      "name": "Mambo Jambo official artist diary",
+      "url": "https://mambojambo.co.uk/events/month/",
+      "checkFor": [
+        "The Lamb Surbiton dates missed by venue social feeds",
+        "Use dated artist listings; never interpret all-day placeholders as performance times"
+      ]
+    },
+    {
+      "name": "Cafe Boheme daytime jazz roster",
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "checkFor": [
+        "Explicit monthly dated roster and weekday-specific set times",
+        "Priority artists and vintage jazz; confirm child seating and dining requirements"
+      ]
+    },
+    {
+      "name": "Irish Cultural Centre family trad sessions",
+      "url": "https://irishculturalcentre.co.uk/event/friday-night-sessions/",
+      "checkFor": [
+        "Free public sessions explicitly welcoming children",
+        "Fetch current page because indexed snapshots can show last week; add only explicitly dated sessions"
+      ]
+    },
+    {
+      "name": "Riverhouse Barn official event inventory",
+      "url": "https://www.riverhousebarn.co.uk/",
+      "checkFor": [
+        "Sunday Jazz & Beer vintage swing concerts and chamber music",
+        "Read individual /events/ pages and Event JSON-LD for dates, times and prices",
+        "Confirm under-5 admission; do not interpret a zero lowPrice as general free admission"
+      ]
+    },
+    {
+      "name": "Deen City Farm public seasonal events",
+      "url": "https://www.deencityfarm.co.uk/events/",
+      "checkFor": [
+        "Toddler-plausible public animal encounters, trails and seasonal family events",
+        "Verify explicit year and minimum ages against BookingHound sessions",
+        "Avoid school/group-only learning, older-child garden clubs and stale 2025 archive articles"
+      ]
+    },
+    {
+      "name": "Kingston Music Service public performances",
+      "url": "https://www.kingstonheritage.org.uk/kingston-music-service-events",
+      "checkFor": [
+        "Free Sunday-afternoon public open rehearsals at All Saints Kingston",
+        "Distinguish public audience invitations from school-only courses; split each published date"
+      ]
+    },
+    {
+      "name": "Plaquemine Lock daytime jazz roster",
+      "url": "https://plaqlock.com/live-music-islington/",
+      "checkFor": [
+        "Priority-act Ewan Bleach Saturday brunch dates on current weekly roster",
+        "Approximate 12:30 start; verify roster year, child seating and dining/music charges"
+      ]
+    },
+    {
+      "name": "Waterloo Ceilidhs organiser tickets",
+      "url": "https://wegottickets.com/waterlooceilidhs",
+      "checkFor": [
+        "Live-band folk dancing opposite Waterloo station; strong adult evening outing",
+        "Read individual tickets for named bands, caller, date, start and all-ages terms"
+      ]
+    },
+    {
+      "name": "Green Note daytime folk and roots",
+      "url": "https://www.greennote.co.uk/events/",
+      "checkFor": [
+        "Weekend folk/trad/hot-jazz matinees with strong genre fit",
+        "Main venue FAQ welcomes all ages; off-site shows have separate policies",
+        "Verify year and start on promoter ticket page; limited unreserved seating"
+      ]
+    },
+    {
+      "name": "Namaste Kingston public cultural festivals",
+      "url": "https://www.namastekingston.org/",
+      "checkFor": [
+        "Local Navratri/Diwali programmes with explicit year and public admission",
+        "Inspect each day separately and under-5 ticket types; membership and early-bird prices are not general prices"
+      ]
+    },
+    {
+      "name": "IMDL Return to London Town organiser tickets",
+      "url": "https://imdl.giftpro.co.uk/",
+      "checkFor": [
+        "Daytime traditional Irish festival concerts and ceilis; high travel threshold for Cricklewood",
+        "Inspect each individual date and venue; confirm concert child policy separately from free under-18 ceili admission",
+        "Sunday 25 October 2026 ceili end time differs between live page and cache"
+      ]
+    },
+    {
+      "name": "Surbiton Partnership full event API",
+      "url": "https://surbitonpartnership.co.uk/wp-json/tribe/events/v1/events",
+      "checkFor": [
+        "Paginate dated all-category events beyond the six-page homepage window",
+        "Lamb daytime roots and evening folk/chanson plus local theatre and live-band dance",
+        "Open event detail pages and apply feedback; reject routine classes, quizzes and generic blues-rock",
         "2026-10-19: full API recovered; start_date=2026-10-19 returned 289 unique future events over six pages. Requested per_page=100 is capped at 50. Follow total_pages and deduplicate IDs; inspect description for performance times."
-                             ]
-                         },
-        {
-          "name": "Squire's seasonal announcements and event terms",
-          "url": "https://www.squiresgardencentres.co.uk/news/",
-          "checkFor": [
-            "Static seasonal news and /terms-conditions/ confirm centre-specific craft weeks and Santa schedules when the shop calendar is JavaScript-only.",
-            "Long Ditton: 26-30 October 2026 Create & Grow; Santa grotto on selected dates 21 November-24 December. Do not copy other centres' dates or contradictory quiet-session weekday labels."
-          ]
-        },
-        {
-          "name": "John Lewis Kingston Santa experience booking",
-          "url": "https://tickets.eskimojoevents.co.uk/JLP_Kingston2026/",
-          "checkFor": [
-            "Toddler-suitable seasonal Santa tea parties; inspect Kingston-specific sessions before adding.",
-            "FAQ supplies age guidance and total prices. National 4-24 December dates vary by store and are not sufficient local date evidence."
-          ]
-        },
-        {
-          "name": "New Wimbledon Theatre family listings (ATG)",
-          "url": "https://www.atgtickets.com/whats-on/wimbledon/family/",
-          "checkFor": [
-            "Easy-train family theatre with explicit toddler admission; open each show detail for dates, start times and age guidance.",
-            "The Dinosaur That Pooped explicitly welcomes all ages despite recommended 3+; do not assume the same for ballet or other shows."
-          ]
-        },
-        {"name": "Baby Broadway / Baby Gospel / Baby Knees Up", "url": "https://babybroadway.co.uk/mec-category/south-west-london/", "checkFor": ["Wimbledon and easy-train early-years music; verify individual dates, ages and prices", "Check promoter and venue start times separately; December Clapham title/time table conflict remains unresolved"]},
-        {"name": "Imperial War Museum London family festival programme", "url": "https://www.iwm.org.uk/events/big-story-festival", "checkFor": ["Free all-ages daytime music near Waterloo", "Inspect each festival day separately; 25 and 26 October 2026 both have Tom Carradine singalongs; reject school-age workshops"]},
-        {"name": "The Mitre Hampton Court public seasonal events", "url": "https://mitrehamptoncourt.com/whats-on/", "checkFor": ["Free public Christmas market and lights switch-on; index supplies explicit year", "Only family-relevant music/seasonal events; skip wellness, generic dining and cocktails"]},
+      ]
+    },
+    {
+      "name": "Squire's seasonal announcements and event terms",
+      "url": "https://www.squiresgardencentres.co.uk/news/",
+      "checkFor": [
+        "Static seasonal news and /terms-conditions/ confirm centre-specific craft weeks and Santa schedules when the shop calendar is JavaScript-only.",
+        "Long Ditton: 26-30 October 2026 Create & Grow; Santa grotto on selected dates 21 November-24 December. Do not copy other centres' dates or contradictory quiet-session weekday labels."
+      ]
+    },
+    {
+      "name": "John Lewis Kingston Santa experience booking",
+      "url": "https://tickets.eskimojoevents.co.uk/JLP_Kingston2026/",
+      "checkFor": [
+        "Toddler-suitable seasonal Santa tea parties; inspect Kingston-specific sessions before adding.",
+        "FAQ supplies age guidance and total prices. National 4-24 December dates vary by store and are not sufficient local date evidence."
+      ]
+    },
+    {
+      "name": "New Wimbledon Theatre family listings (ATG)",
+      "url": "https://www.atgtickets.com/whats-on/wimbledon/family/",
+      "checkFor": [
+        "Easy-train family theatre with explicit toddler admission; open each show detail for dates, start times and age guidance.",
+        "The Dinosaur That Pooped explicitly welcomes all ages despite recommended 3+; do not assume the same for ballet or other shows."
+      ]
+    },
+    {
+      "name": "Baby Broadway / Baby Gospel / Baby Knees Up",
+      "url": "https://babybroadway.co.uk/mec-category/south-west-london/",
+      "checkFor": [
+        "Wimbledon and easy-train early-years music; verify individual dates, ages and prices",
+        "Check promoter and venue start times separately; December Clapham title/time table conflict remains unresolved"
+      ]
+    },
+    {
+      "name": "Imperial War Museum London family festival programme",
+      "url": "https://www.iwm.org.uk/events/big-story-festival",
+      "checkFor": [
+        "Free all-ages daytime music near Waterloo",
+        "Inspect each festival day separately; 25 and 26 October 2026 both have Tom Carradine singalongs; reject school-age workshops"
+      ]
+    },
+    {
+      "name": "The Mitre Hampton Court public seasonal events",
+      "url": "https://mitrehamptoncourt.com/whats-on/",
+      "checkFor": [
+        "Free public Christmas market and lights switch-on; index supplies explicit year",
+        "Only family-relevant music/seasonal events; skip wellness, generic dining and cocktails"
+      ]
+    },
     {
       "name": "Little Angel Theatre toddler productions",
       "url": "https://www.littleangeltheatre.com/whats-on/",
@@ -950,183 +984,183 @@
         "Separate public dates from school/nursery bookings; avoid school-age-only workshops"
       ]
     },
-        {
-          "name": "Orleans House Gallery early years and seasonal events",
-          "url": "https://orleanshousegallery.org/whats-on/calendar/",
-          "checkFor": [
-            "Ages 2-5 Play: Make: Art, split each explicitly published fortnightly date",
-            "Free seasonal fairs with daytime choir performances; inspect both days and avoid assuming named lineups"
-          ]
-        },
-        {
-          "name": "Long Nose Puppets official touring diary",
-          "url": "https://www.longnosepuppets.com/tour-dates.html",
-          "checkFor": [
-            "High-quality toddler puppetry at reachable venues; verify prices and times with the venue",
-            "Kingston Village Hall in Lewes is not Kingston upon Thames; do not transpose locations"
-          ]
-        },
-        {
-          "name": "Southbank OAE toddler concert programme",
-          "url": "https://www.southbankcentre.co.uk/bio/orchestra-of-the-age-of-enlightenment/",
-          "checkFor": [
-            "Ages 2-5 OAE TOTS and FUNharmonics companion workshops",
-            "Read individual date ticket sessions; keep unresolved times/prices watchlisted rather than copying another concert"
-          ]
-        },
-        {
-            "name": "King’s Church Thames Tots seasonal early-years sessions",
-            "url": "https://www.kingschurch.com/thames-tots",
-            "checkFor": [
-                "Explicit dated toddler dress-up and Christmas sessions",
-                "Split selected dates; do not infer weekly recurrence or free admission from free-play wording"
-            ]
-        },
-        {
-            "name": "Tolworth Showtrain official organiser",
-            "url": "https://www.tolworthshowtrain.co.uk/showtrain/showtrain%202026.html",
-            "checkFor": [
-                "Public opening hours on each day",
-                "Family prices, live steam rides and Surbiton shuttle; avoid club-stand setup times"
-            ]
-        },
-        {
-            "name": "Cutty Sark daytime maritime folk festivals",
-            "url": "https://www.rmg.co.uk/whats-on/cutty-sark",
-            "checkFor": [
-                "Sea Shanty Festival and daytime folk",
-                "Destination threshold: strong genre/family fit; inspect each festival programme"
-            ]
-        },
-        {
-            "name": "London Museum of Water & Steam special steam days",
-            "url": "https://lmws.digitickets.co.uk/category/51367",
-            "checkFor": [
-                "Each dated Steam Up weekend and family ticket options",
-                "Official event index can be empty; use homepage and ticket portal",
-                "Verify year and each separate event; distinguish museum admission from joint transport tickets"
-            ]
-        },
-                         {
-                             "name": "EFG London Jazz Festival free and family programme",
-                             "url": "https://efglondonjazzfestival.org.uk/",
-                             "checkFor": [
-                                 "Inspect each date and venue independently; prioritise Waterloo/Southbank free live music.",
-                                 "Family branding is not age guidance: some Clore events are 7+ and Baby Jazz Club is 0-14 months. Mix & Move explicitly welcomes all ages."
-                             ]
-                         },
-                         {
-                             "name": "Elsie Franklin official artist diary",
-                             "url": "https://www.elsiefranklin.com/shows.html",
-                             "checkFor": [
-                                 "The Lamb dates and ragtime/chanson-adjacent local performances",
-                                 "Compare live HTML against cached pages and current venue event cards; 25 October 2026 start conflict: venue 19:00, artist 20:00."
-                             ]
-                         },
-                         {
-                             "name": "Head2Head Sensory Theatre public family pantomimes",
-                             "url": "https://h2hsensorytheatre.com/whats-on-for-families/family-pantomimes/",
-                             "checkFor": [
-                                 "Surbiton cornerHOUSE public all-ages sensory shows; distinguish public tickets from school-only tours.",
-                                 "Follow each venue/date to its product ticket; performance copy can override approximate aggregator start times."
-                             ]
-                         },
-                         {
-                             "name": "The Lamb authenticated Facebook forward programme",
-                             "url": "https://www.facebook.com/thelambsurbiton/events",
-                             "checkFor": [
-                                 "Read updater/facebook-leads.json exact forward cards every run; check Instagram too.",
-                                 "Use newer named dates over stale venue copy, reconcile artist aliases, record cancellations and retain verify for social-only details."
-                             ]
-                         },
-                         {
-                             "name": "The Rigmarollers official forward diary",
-                             "url": "https://www.therigmarollers.com/gigs",
-                             "checkFor": [
-                                 "New Orleans and roots trio at The Lamb and Twickenham venues.",
-                                 "Require exact start/admission evidence; Rose & Lion 29 November 2026 is now confirmed at 19:00-21:00, with admission still to check. Read event body rather than URL date."
-                             ]
-                         },
-        {
-            "name": "The Magic Garden official programme",
-            "url": "https://www.magicgardenpub.com/",
-            "checkFor": [
-                "Specific daytime family shows, free performances and toddler-plausible events",
-                "Separate daytime family listings from late-night bands and parties; verify each exact event page"
-            ]
-        },
-        {
-            "name": "The Rose & Lion, Twickenham official programme",
-            "url": "https://roseandliontwickenham.com/",
-            "checkFor": [
-                "Nearby roots, traditional jazz and folk acts, especially The Rigmarollers",
-                "Read exact event body and structured date: URL slugs can contain a different day; confirm unpublished admission"
-            ]
-        },
-        {
-            "name": "Kings Place folk programme",
-            "url": "https://www.kingsplace.co.uk/whats-on/folk/",
-            "checkFor": [
-                "High-quality daytime traditional folk matinees worth a destination trip",
-                "Check each date, Hall Two seating, event-specific restrictions and child tickets; daytime does not imply toddler suitability"
-            ]
-        },
-        {
-          "name": "Theatreship daytime traditional music",
-          "url": "https://www.theatreship.co.uk/",
-          "checkFor": [
-            "Free all-ages daytime folk sessions; follow official Eventbrite detail for exact year and admission.",
-            "Historic ship has stairs and no step-free theatre access; apply destination threshold."
-          ]
-        },
-        {
-          "name": "Teddington Together seasonal community events",
-          "url": "https://www.teddingtontogether.org/",
-          "checkFor": [
-            "Public seasonal family programmes and carols; inspect current detail HTML.",
-            "2026 Lights Up live page has the full 16:30-20:00 timetable while web cache still says details to follow."
-          ]
-        },
-        {
-          "name": "Folk and Roots daytime concert promoter",
-          "url": "https://folkandroots.co.uk/",
-          "checkFor": [
-            "Selected traditional-folk matinees at Green Note and other reachable venues.",
-            "Use exact Liveit/WeGotTickets date, venue child policy and current prices; do not copy late or distant shows wholesale."
-          ]
-        },
-        {
-          "name": "Battersea Arts Centre early-years public programme",
-          "url": "https://bac.org.uk/whats-on/",
-          "checkFor": [
-            "Paginate the full programme; toddler theatre and relaxed public shows can appear on page 2. Easy via Clapham Junction.",
-            "Verify the year with the official bac Spektrix event/instance API; distinguish public times from school/nursery performances. Reject 6+ family concerts for this child."
-          ]
-        },
-                         {
-                             "name": "HKUK Kingston Community Centre cultural events",
-                             "url": "https://hk.uk/en/carnival-2026",
-                             "checkFor": [
-                                 "Public cultural fairs, exhibitions and family events in central Kingston",
-                                 "Read each festival date separately; the food market and publishing fair use different days. Follow official ticket pages for address and registration."
-                             ]
-                         },
-                         {
-                             "name": "Bentall Centre seasonal family events",
-                             "url": "https://www.bentallcentre.co.uk/whats-on/",
-                             "checkFor": [
-                                 "Low-cost Christmas grotto and toddler-relevant seasonal activities",
-                                 "Follow organiser Eventbrite links for explicit years, selected dates and prices; do not infer trail dates from a separate grotto."
-                             ]
-                         },
-                         {
-                             "name": "Eel Pie Island Artists open studios",
-                             "url": "https://www.eelpieislandartists.co.uk/pages/open-studios",
-                             "checkFor": [
-                                 "Dated free winter and summer open studios",
-                                 "Check timed booking rules and working-boatyard access; museum opening hours are a separate programme."
-                             ]
-                         },
+    {
+      "name": "Orleans House Gallery early years and seasonal events",
+      "url": "https://orleanshousegallery.org/whats-on/calendar/",
+      "checkFor": [
+        "Ages 2-5 Play: Make: Art, split each explicitly published fortnightly date",
+        "Free seasonal fairs with daytime choir performances; inspect both days and avoid assuming named lineups"
+      ]
+    },
+    {
+      "name": "Long Nose Puppets official touring diary",
+      "url": "https://www.longnosepuppets.com/tour-dates.html",
+      "checkFor": [
+        "High-quality toddler puppetry at reachable venues; verify prices and times with the venue",
+        "Kingston Village Hall in Lewes is not Kingston upon Thames; do not transpose locations"
+      ]
+    },
+    {
+      "name": "Southbank OAE toddler concert programme",
+      "url": "https://www.southbankcentre.co.uk/bio/orchestra-of-the-age-of-enlightenment/",
+      "checkFor": [
+        "Ages 2-5 OAE TOTS and FUNharmonics companion workshops",
+        "Read individual date ticket sessions; keep unresolved times/prices watchlisted rather than copying another concert"
+      ]
+    },
+    {
+      "name": "King’s Church Thames Tots seasonal early-years sessions",
+      "url": "https://www.kingschurch.com/thames-tots",
+      "checkFor": [
+        "Explicit dated toddler dress-up and Christmas sessions",
+        "Split selected dates; do not infer weekly recurrence or free admission from free-play wording"
+      ]
+    },
+    {
+      "name": "Tolworth Showtrain official organiser",
+      "url": "https://www.tolworthshowtrain.co.uk/showtrain/showtrain%202026.html",
+      "checkFor": [
+        "Public opening hours on each day",
+        "Family prices, live steam rides and Surbiton shuttle; avoid club-stand setup times"
+      ]
+    },
+    {
+      "name": "Cutty Sark daytime maritime folk festivals",
+      "url": "https://www.rmg.co.uk/whats-on/cutty-sark",
+      "checkFor": [
+        "Sea Shanty Festival and daytime folk",
+        "Destination threshold: strong genre/family fit; inspect each festival programme"
+      ]
+    },
+    {
+      "name": "London Museum of Water & Steam special steam days",
+      "url": "https://lmws.digitickets.co.uk/category/51367",
+      "checkFor": [
+        "Each dated Steam Up weekend and family ticket options",
+        "Official event index can be empty; use homepage and ticket portal",
+        "Verify year and each separate event; distinguish museum admission from joint transport tickets"
+      ]
+    },
+    {
+      "name": "EFG London Jazz Festival free and family programme",
+      "url": "https://efglondonjazzfestival.org.uk/",
+      "checkFor": [
+        "Inspect each date and venue independently; prioritise Waterloo/Southbank free live music.",
+        "Family branding is not age guidance: some Clore events are 7+ and Baby Jazz Club is 0-14 months. Mix & Move explicitly welcomes all ages."
+      ]
+    },
+    {
+      "name": "Elsie Franklin official artist diary",
+      "url": "https://www.elsiefranklin.com/shows.html",
+      "checkFor": [
+        "The Lamb dates and ragtime/chanson-adjacent local performances",
+        "Compare live HTML against cached pages and current venue event cards; 25 October 2026 start conflict: venue 19:00, artist 20:00."
+      ]
+    },
+    {
+      "name": "Head2Head Sensory Theatre public family pantomimes",
+      "url": "https://h2hsensorytheatre.com/whats-on-for-families/family-pantomimes/",
+      "checkFor": [
+        "Surbiton cornerHOUSE public all-ages sensory shows; distinguish public tickets from school-only tours.",
+        "Follow each venue/date to its product ticket; performance copy can override approximate aggregator start times."
+      ]
+    },
+    {
+      "name": "The Lamb authenticated Facebook forward programme",
+      "url": "https://www.facebook.com/thelambsurbiton/events",
+      "checkFor": [
+        "Read updater/facebook-leads.json exact forward cards every run; check Instagram too.",
+        "Use newer named dates over stale venue copy, reconcile artist aliases, record cancellations and retain verify for social-only details."
+      ]
+    },
+    {
+      "name": "The Rigmarollers official forward diary",
+      "url": "https://www.therigmarollers.com/gigs",
+      "checkFor": [
+        "New Orleans and roots trio at The Lamb and Twickenham venues.",
+        "Require exact start/admission evidence; Rose & Lion 29 November 2026 is now confirmed at 19:00-21:00, with admission still to check. Read event body rather than URL date."
+      ]
+    },
+    {
+      "name": "The Magic Garden official programme",
+      "url": "https://www.magicgardenpub.com/",
+      "checkFor": [
+        "Specific daytime family shows, free performances and toddler-plausible events",
+        "Separate daytime family listings from late-night bands and parties; verify each exact event page"
+      ]
+    },
+    {
+      "name": "The Rose & Lion, Twickenham official programme",
+      "url": "https://roseandliontwickenham.com/",
+      "checkFor": [
+        "Nearby roots, traditional jazz and folk acts, especially The Rigmarollers",
+        "Read exact event body and structured date: URL slugs can contain a different day; confirm unpublished admission"
+      ]
+    },
+    {
+      "name": "Kings Place folk programme",
+      "url": "https://www.kingsplace.co.uk/whats-on/folk/",
+      "checkFor": [
+        "High-quality daytime traditional folk matinees worth a destination trip",
+        "Check each date, Hall Two seating, event-specific restrictions and child tickets; daytime does not imply toddler suitability"
+      ]
+    },
+    {
+      "name": "Theatreship daytime traditional music",
+      "url": "https://www.theatreship.co.uk/",
+      "checkFor": [
+        "Free all-ages daytime folk sessions; follow official Eventbrite detail for exact year and admission.",
+        "Historic ship has stairs and no step-free theatre access; apply destination threshold."
+      ]
+    },
+    {
+      "name": "Teddington Together seasonal community events",
+      "url": "https://www.teddingtontogether.org/",
+      "checkFor": [
+        "Public seasonal family programmes and carols; inspect current detail HTML.",
+        "2026 Lights Up live page has the full 16:30-20:00 timetable while web cache still says details to follow."
+      ]
+    },
+    {
+      "name": "Folk and Roots daytime concert promoter",
+      "url": "https://folkandroots.co.uk/",
+      "checkFor": [
+        "Selected traditional-folk matinees at Green Note and other reachable venues.",
+        "Use exact Liveit/WeGotTickets date, venue child policy and current prices; do not copy late or distant shows wholesale."
+      ]
+    },
+    {
+      "name": "Battersea Arts Centre early-years public programme",
+      "url": "https://bac.org.uk/whats-on/",
+      "checkFor": [
+        "Paginate the full programme; toddler theatre and relaxed public shows can appear on page 2. Easy via Clapham Junction.",
+        "Verify the year with the official bac Spektrix event/instance API; distinguish public times from school/nursery performances. Reject 6+ family concerts for this child."
+      ]
+    },
+    {
+      "name": "HKUK Kingston Community Centre cultural events",
+      "url": "https://hk.uk/en/carnival-2026",
+      "checkFor": [
+        "Public cultural fairs, exhibitions and family events in central Kingston",
+        "Read each festival date separately; the food market and publishing fair use different days. Follow official ticket pages for address and registration."
+      ]
+    },
+    {
+      "name": "Bentall Centre seasonal family events",
+      "url": "https://www.bentallcentre.co.uk/whats-on/",
+      "checkFor": [
+        "Low-cost Christmas grotto and toddler-relevant seasonal activities",
+        "Follow organiser Eventbrite links for explicit years, selected dates and prices; do not infer trail dates from a separate grotto."
+      ]
+    },
+    {
+      "name": "Eel Pie Island Artists open studios",
+      "url": "https://www.eelpieislandartists.co.uk/pages/open-studios",
+      "checkFor": [
+        "Dated free winter and summer open studios",
+        "Check timed booking rules and working-boatyard access; museum opening hours are a separate programme."
+      ]
+    },
     {
       "name": "Strawberry Hill House official ticket inventory",
       "url": "https://tickets.strawberryhillhouse.org.uk/tickets",
@@ -1135,329 +1169,379 @@
         "Use exact event ticket pages for year, price and arrival versus performance times; index slots can be arrival times."
       ]
     },
-      {
-        "name": "Chessington District Residents’ Association event calendar",
-        "url": "https://chessingtondra.org.uk/events/",
-        "checkFor": [
-          "Chessington and Hook community fairs and family theatre",
-          "verify prices, public access and exact sessions with the organiser"
-        ]
-      },
-      {
-        "name": "New Malden Town Centre Partnership events",
-        "url": "https://www.newmaldenpartnership.com/newsletters",
-        "checkFor": [
-          "Jubilee Square family celebrations and live music",
-          "open exact event notice for public hours"
-        ]
-      },
-      {
-        "name": "Music on the Green Esher lunchtime concerts",
-        "url": "https://www.esherparish.org.uk/?q=node%2F38",
-        "checkFor": [
-          "free lunchtime chamber music and participatory carols",
-          "check current and prior programme PDFs for individually dated next-season listings"
-        ]
-      },
-      {
-        "name": "Merton Libraries public events and bookings",
-        "url": "https://merton.events.mylibrary.digital/",
-        "checkFor": [
-          "Wimbledon Library seasonal choir performances and under-5 music",
-          "Check each event's age band, date and availability. The seasonal series can contain last year's listings."
-        ]
-      },
-      {
-        "name": "The Nest Collective family folk programme",
-        "url": "https://thenestcollective.co.uk/events",
-        "checkFor": [
-          "All-ages daytime ceilidhs with live bands",
-          "Open the family event and its organiser ticket listing for start time and admission."
-        ]
-      },
-      {
-        "name": "The Golden Hinde public music programme",
-        "url": "https://www.goldenhinde.co.uk/whats-on",
-        "checkFor": [
-          "Daytime maritime music, wassailing and participatory shanty evenings",
-          "Compare venue times with individual organiser tickets and their price including fees."
-        ]
-      },
-      {
-        "name": "St Nicholas’ Church Thames Ditton seasonal programme",
-        "url": "https://www.stnicholaschurch.org.uk/christmas",
-        "checkFor": [
-          "Family craft afternoons, carols and public seasonal events",
-          "Follow the parish booking link for the year, time, price and session details."
-        ]
-      },
-      {
-        "name": "Kingston Christmas Market stage schedule",
-        "url": "https://www.kingstonchristmasmarket.co.uk/stage-schedule/",
-        "checkFor": ["Read all dates for daytime choirs, jazz and brass on the Pyramid Bar stage. Adjacent hourly slots may be the same act."]
-      },
-      {
-        "name": "Wimbledon Village Stables public events",
-        "url": "https://www.wvstables.com/whats-on/",
-        "checkFor": ["Check stable-yard carols, family parades and public booking times against the current year's stable page."]
-      },
-      {
-        "name": "Love Walton town centre events",
-        "url": "https://lovewalton.co.uk/",
-        "checkFor": ["Festival of Light, family events and live music. Check each attraction's venue and times in the organiser's programme."]
-      },
-      {
-        "name": "Quaggy Morris public dance diary",
-        "url": "https://www.quaggymorris.co.uk/events.html",
-        "checkFor": ["Dated weekend orchard wassails and daytime traditional dance events within reach of Surbiton."]
-      },
-                         {
-                             "name":  "Teddington Choral Society",
-                             "url":  "https://www.teddingtonchoral.co.uk/next-concert/",
-                             "checkFor":  [
-                                              "Concerts in Kingston and Teddington, public booking and under-16 concessions"
-                                          ]
-                         },
-                         {
-                             "name":  "The Molesey Nugget",
-                             "url":  "https://the-molesey-nugget.beehiiv.com/",
-                             "checkFor":  [
-                                              "Follow neighbourhood listings to organiser booking pages for family events"
-                                          ]
-                         },
-                         {
-                             "name":  "HRP Festivals bandstand",
-                             "url":  "https://www.hrpfestivals.com/festive-fayre/whats-on-festive-fayre/entertainment",
-                             "checkFor":  [
-                                              "Read each dated timetable column on both Festive Fayre weekends"
-                                          ]
-                         },
-                         {
-                             "name":  "London Barndance Company",
-                             "url":  "https://www.barndance.org/programme.html",
-                             "checkFor":  [
-                                              "Dated live contra dances and callers at Cecil Sharp House"
-                                          ]
-                         },
-                         {
-                             "name":  "Hampton Village Traders’ Association",
-                             "url":  "https://www.hamptonvillage.org.uk/",
-                             "checkFor":  [
-                                              "Christmas Triangle programme, venues, sticker trail and published attraction times"
-                                          ]
-                         },
-                         {
-                             "name":  "Grey Court School ebulletins",
-                             "url":  "https://www.greycourt.richmond.sch.uk/news/?nid=1&pid=7",
-                             "checkFor":  [
-                                              "Public community posters in bulletin appendices, especially Kingston Rotary sleigh routes"
-                                          ]
-                         },
-                         {
-                             "name":  "Euphonix Community Choir public performances",
-                             "url":  "https://www.euphonix.org.uk/about-us/forthcoming-choir-events/",
-                             "checkFor":  [
-                                              "Confirmed daytime concerts and seasonal performances at the Rose Café and in Kingston"
-                                          ]
-                         },
-                         {
-                             "name":  "Middlesex Yeomanry Concert Band",
-                             "url":  "https://mycb.website/",
-                             "checkFor":  [
-                                              "Quarterly public concerts at St James’s and named guest choir appearances"
-                                          ]
-                         },
-                         {
-                             "name":  "Teddington Society other events",
-                             "url":  "https://teddingtonsociety.org/other-events",
-                             "checkFor":  [
-                                              "Local chamber concerts and dated event pages with venue and times"
-                                          ]
-                         },
-                         {"name": "Save the World Club events", "url": "https://www.savetheworldclub.org/events", "checkFor": ["Family celebrations at The Circulatory and individual event times and bookings"]},
-                         {"name": "London Sacred Harp", "url": "https://londonsacredharp.org/upcoming-singings/", "checkFor": ["Public daytime singings and dated sessions near Waterloo"]},
-                         {"name": "Aurora Orchestra family events", "url": "https://www.auroraorchestra.com/live-events/?series=for-families", "checkFor": ["Age-specific storytelling concerts and session times for each performance date"]}
-                     ],
-    "searchQueries":  [
-        "Kingston Music Service public open rehearsals 2026 2027 All Saints",
-        "Plaquemine Lock Ewan Bleach Saturday brunch October 2026",
-        "Waterloo Ceilidhs Brown Boots Banter 2026 St Johns",
-        "New Wimbledon Theatre family shows under 3 admission 2026",
-        "Edith Gardens Citizen Zoo family open day 2026",
-                          "Surbiton daytime free music events",
-                          "Surbiton The Lamb live music Sunday sessions Irish folk",
-                          "Kingston upon Thames free daytime music events",
-                          "Surbiton Kingston kid friendly theatre music events",
-                          "Canbury Bandstand concerts 2026",
-                          "Thames Ditton Miniature Railway public running days 2026",
-                          "Hampton Court Palace family events 2026",
-                          "Kingston heritage Athelstan festival 2026",
-                          "Surbiton Shakespeare in the park 2026",
-                          "Irish traditional music session Surbiton Kingston",
-                          "Waterloo South Bank family children events 2026",
-                          "Coin Street Gabriel's Wharf family festival music 2026",
-                          "Southbank Centre family young people events 2026",
-                          "Polka Theatre Wimbledon children\u0027s theatre 2026",
-                          "Wimbledon family events children 2026",
-                          "Morden Hall Park family theatre trail 2026",
-                          "the cornerHOUSE Surbiton Folk@thecornerHOUSE 2026",
-                          "Berrylands summer festival Surbiton 2026",
-                          "All Saints Kingston lunchtime recital 2026",
-                          "Surbiton Kingston summer fete church concert 2026",
-                          "Eventbrite Skiddle Kingston upon Thames music 2026",
-                          "Thames Concerts St Andrew\u0027s Surbiton season dates 2026 2027",
-                          "Polka Theatre Wimbledon autumn winter 2026 early years shows",
-                          "Rose Theatre Kingston autumn 2026 comedy theatre new season dates",
-                          "Canbury Bandstand CARA Kingston 2026 Sunday concert lineup performers",
-                          "Kingston Libraries summer reading challenge 2026 children craft storytime dates",
-                          "Canbury Bandstand CARA Kingston 2026 season poster lineup",
-                          "Kingston Council events Saxon Fayre summer 2026",
-                          "Surbiton Partnership Good Life music comedy folk 2026",
-                          "Ram Jam Records Grey Horse Kingston gigs jazz blues 2026",
-                          "Kingston Choral Society concert dates 2026 2027",
-                          "Kingston Christmas Market 2026 dates Ancient Market Place",
-                          "Kingston Surbiton Christmas carol concert December 2026",
-                          "Rose Theatre Kingston Christmas show pantomime 2026",
-                          "All Saints Kingston autumn lunchtime organ recital 2026 dates",
-                          "Surbiton Partnership events music live performance calendar",
-                          "Bach to Baby Surbiton St Mark\u0027s concert dates",
-                          "ExCellar Surbiton Skiddle live music gigs",
-                          "Willoughby Arms Kingston Irish traditional session Monday",
-                          "Morden Hall Park National Trust family events under 5s",
-                          "St John\u0027s Church Kingston Banquet Records shows",
-                          "ExCellar Surbiton Ex Cellar Jazz Pete Roth 2026",
-                          "Vera Fletcher Hall Thames Ditton whats on 2026",
-                          "Claremont Landscape Garden Claremont Live outdoor theatre music 2026",
-                          "Ham House National Trust summer family events 2026",
-                          "All Saints Kingston Monday lunchtime recital autumn 2026",
-                          "Sofar Sounds Kingston Ram Jam 2026",
-                          "Landmark Arts Centre Teddington concerts folk 2026",
-                          "OSO Arts Centre Barnes family shows panto 2026",
-                          "Hampton Hill Theatre Teddington Theatre Club season 2026",
-                          "Kingston Carnival 2026 date Ancient Market Place",
-                          "Eel Pie Island open studios museum events 2026",
-                          "TwickFolk Cabbage Patch Twickenham folk club 2026",
-                          "Orange Tree Theatre Richmond season 2026 outdoor Shakespeare",
-                          "Exchange Twickenham whats on folk jazz family 2026",
-                          "Cecil Sharp House gigs ceilidh 2026",
-                          "Poyntz Arms East Molesey Irish session",
-                          "Richmond Theatre whats on panto family 2026",
-                          "Strawberry Hill House concerts events 2026",
-                          "Wimbledon BookFest 2026 programme October",
-                          "National Archives Kew family events exhibitions 2026",
-                          "Surbiton Flyer Victoria Road live music 2026",
-                          "Watermans Bell Square Hounslow free outdoor arts 2026",
-                          "Bushy Park Royal Parks whats on family events 2026",
-                          "The Sultan Wimbledon folk session thesession",
-                          "Christmas at Kew 2026 dates tickets",
-                          "Landmark Arts Centre Teddington events diary 2026",
-                          "Hampton Pool summer picnic concerts 2027 lineup",
-                          "Kingston Playday 2026 Dickerage August",
-                          "Puppet Theatre Barge Richmond family shows 2026",
-                          "RHS Wisley family events Glow 2026",
-                          "Maiastra chamber concerts Riverhouse Barn Twickenham 2026",
-                          "Surbiton RBL Band station carols Christmas concert 2026",
-                          "Elm Tree Surbiton Lemonrock live music 2026",
-                          "South Side Theatre Academy Surbiton public performances 2026",
-                          "All Saints Kingston events calendar iCal",
-                          "site:allsaintskingston.co.uk/events/?ical=1",
-                          "Kingston Philharmonia concert St Andrew's Surbiton 2026 2027",
-                          "Southbank Centre WordPlay ages 3-5 autumn 2026 dates",
-                          "All Saints Kingston Little Singing Saints Once Upon a Play 2026",
-                          "Wimbledon Common family open day pumpkin hunt carols 2026",
-                          "Wimbledon International Music Festival family concert 2026",
-                          "Momentum Children's Charity Surbiton concert 2026",
-                          "Wimbledon Village family events dress up Christmas 2026",
-                          "Claremont Landscape Garden family trails Heritage Open Days 2026",
-                          "Walton-on-Thames Riverhouse Barn daytime jazz chamber music family 2026",
-                          "Kingston Orpheus Choir St Andrew's Surbiton concerts 2026 2027",
-                          "Richmond Concert Series St Mary Magdalene Orange Tree chamber music 2026",
-                          "site:heritageopendays.org.uk/submission-event Surbiton Kingston Thames Ditton 2026",
-                          "Kingston Cycling Campaign family-friendly rides 2026",
-                          "Colets Thames Ditton family fireworks Halloween 2026",
-                          "RHS Wisley Welly Walks under 5 2026",
-                          "Dorich House Museum family Open House events 2026",
-                          "Squire's Long Ditton children family events 2026",
-                          "Hampton Wick Association free family events Christmas 2026",
-                          "Jamboree Ewan Bleach free daytime swing folk Cajun 2026",
-                          "site:thecommunitybrain.org/event-details Surbiton Tolworth family events 2026",
-                          "Cadogan Hall jazz swing Sunday matinee 2027",
-                          "Chessington Garden Centre Circus of Dreams Halloween 2026 dated sessions",
-                          "Weston Green Thames Ditton public Christmas fair 2026",
-        "Mambo Jambo The Lamb Surbiton 2026 2027 dates",
-        "Cafe Boheme live music September October 2026 Ewan Bleach Django",
-        "Rose Theatre Cafe Jazz Fridays Melbury Teresa Jennings Una Coello 2026",
-        "Riverhouse Barn Jazz Beer Sunday gypsy swing 2026 2027",
-        "Deen City Farm Halloween Christmas 2026 toddler family events",
-        "Maiastra piano quartets string quartets Twickenham Cobham 2026 2027",
-                         "Namaste Kingston Navratri Diwali 2026 children under 5 tickets",
-                         "Return to London Town 2026 daytime ceili children admission",
-                         "Surbiton Partnership Lamb October 2026 Elsie Franklin Back of a Length Les Boum",
-        "site:squiresgardencentres.co.uk Long Ditton Create Grow Christmas 2026 dates",
-        "John Lewis Kingston Santa Tea Party 2026 session dates times",
-        "Morden Hall Park African Djembe drumming ages 2 6 October 2026",
-        "Baby Broadway Baby Gospel Wimbledon family concerts 2026 2027",
-        "Imperial War Museum Big Story Festival family music each day 2026",
-        "Mitre Hampton Court public Christmas market 2026",
-        "RNLI Teddington family public events 2026 2027",
+    {
+      "name": "Chessington District Residents’ Association event calendar",
+      "url": "https://chessingtondra.org.uk/events/",
+      "checkFor": [
+        "Chessington and Hook community fairs and family theatre",
+        "verify prices, public access and exact sessions with the organiser"
+      ]
+    },
+    {
+      "name": "New Malden Town Centre Partnership events",
+      "url": "https://www.newmaldenpartnership.com/newsletters",
+      "checkFor": [
+        "Jubilee Square family celebrations and live music",
+        "open exact event notice for public hours"
+      ]
+    },
+    {
+      "name": "Music on the Green Esher lunchtime concerts",
+      "url": "https://www.esherparish.org.uk/?q=node%2F38",
+      "checkFor": [
+        "free lunchtime chamber music and participatory carols",
+        "check current and prior programme PDFs for individually dated next-season listings"
+      ]
+    },
+    {
+      "name": "Merton Libraries public events and bookings",
+      "url": "https://merton.events.mylibrary.digital/",
+      "checkFor": [
+        "Wimbledon Library seasonal choir performances and under-5 music",
+        "Check each event's age band, date and availability. The seasonal series can contain last year's listings."
+      ]
+    },
+    {
+      "name": "The Nest Collective family folk programme",
+      "url": "https://thenestcollective.co.uk/events",
+      "checkFor": [
+        "All-ages daytime ceilidhs with live bands",
+        "Open the family event and its organiser ticket listing for start time and admission."
+      ]
+    },
+    {
+      "name": "The Golden Hinde public music programme",
+      "url": "https://www.goldenhinde.co.uk/whats-on",
+      "checkFor": [
+        "Daytime maritime music, wassailing and participatory shanty evenings",
+        "Compare venue times with individual organiser tickets and their price including fees."
+      ]
+    },
+    {
+      "name": "St Nicholas’ Church Thames Ditton seasonal programme",
+      "url": "https://www.stnicholaschurch.org.uk/christmas",
+      "checkFor": [
+        "Family craft afternoons, carols and public seasonal events",
+        "Follow the parish booking link for the year, time, price and session details."
+      ]
+    },
+    {
+      "name": "Kingston Christmas Market stage schedule",
+      "url": "https://www.kingstonchristmasmarket.co.uk/stage-schedule/",
+      "checkFor": [
+        "Read all dates for daytime choirs, jazz and brass on the Pyramid Bar stage. Adjacent hourly slots may be the same act."
+      ]
+    },
+    {
+      "name": "Wimbledon Village Stables public events",
+      "url": "https://www.wvstables.com/whats-on/",
+      "checkFor": [
+        "Check stable-yard carols, family parades and public booking times against the current year's stable page."
+      ]
+    },
+    {
+      "name": "Love Walton town centre events",
+      "url": "https://lovewalton.co.uk/",
+      "checkFor": [
+        "Festival of Light, family events and live music. Check each attraction's venue and times in the organiser's programme."
+      ]
+    },
+    {
+      "name": "Quaggy Morris public dance diary",
+      "url": "https://www.quaggymorris.co.uk/events.html",
+      "checkFor": [
+        "Dated weekend orchard wassails and daytime traditional dance events within reach of Surbiton."
+      ]
+    },
+    {
+      "name": "Teddington Choral Society",
+      "url": "https://www.teddingtonchoral.co.uk/next-concert/",
+      "checkFor": [
+        "Concerts in Kingston and Teddington, public booking and under-16 concessions"
+      ]
+    },
+    {
+      "name": "The Molesey Nugget",
+      "url": "https://the-molesey-nugget.beehiiv.com/",
+      "checkFor": [
+        "Follow neighbourhood listings to organiser booking pages for family events"
+      ]
+    },
+    {
+      "name": "HRP Festivals bandstand",
+      "url": "https://www.hrpfestivals.com/festive-fayre/whats-on-festive-fayre/entertainment",
+      "checkFor": [
+        "Read each dated timetable column on both Festive Fayre weekends"
+      ]
+    },
+    {
+      "name": "London Barndance Company",
+      "url": "https://www.barndance.org/programme.html",
+      "checkFor": [
+        "Dated live contra dances and callers at Cecil Sharp House"
+      ]
+    },
+    {
+      "name": "Hampton Village Traders’ Association",
+      "url": "https://www.hamptonvillage.org.uk/",
+      "checkFor": [
+        "Christmas Triangle programme, venues, sticker trail and published attraction times"
+      ]
+    },
+    {
+      "name": "Grey Court School ebulletins",
+      "url": "https://www.greycourt.richmond.sch.uk/news/?nid=1&pid=7",
+      "checkFor": [
+        "Public community posters in bulletin appendices, especially Kingston Rotary sleigh routes"
+      ]
+    },
+    {
+      "name": "Euphonix Community Choir public performances",
+      "url": "https://www.euphonix.org.uk/about-us/forthcoming-choir-events/",
+      "checkFor": [
+        "Confirmed daytime concerts and seasonal performances at the Rose Café and in Kingston"
+      ]
+    },
+    {
+      "name": "Middlesex Yeomanry Concert Band",
+      "url": "https://mycb.website/",
+      "checkFor": [
+        "Quarterly public concerts at St James’s and named guest choir appearances"
+      ]
+    },
+    {
+      "name": "Teddington Society other events",
+      "url": "https://teddingtonsociety.org/other-events",
+      "checkFor": [
+        "Local chamber concerts and dated event pages with venue and times"
+      ]
+    },
+    {
+      "name": "Save the World Club events",
+      "url": "https://www.savetheworldclub.org/events",
+      "checkFor": [
+        "Family celebrations at The Circulatory and individual event times and bookings"
+      ]
+    },
+    {
+      "name": "London Sacred Harp",
+      "url": "https://londonsacredharp.org/upcoming-singings/",
+      "checkFor": [
+        "Public daytime singings and dated sessions near Waterloo"
+      ]
+    },
+    {
+      "name": "Aurora Orchestra family events",
+      "url": "https://www.auroraorchestra.com/live-events/?series=for-families",
+      "checkFor": [
+        "Age-specific storytelling concerts and session times for each performance date"
+      ]
+    },
+    {
+      "name": "Doolally Tap official diary",
+      "url": "https://www.doolallytap.net/upcoming-gigs",
+      "checkFor": [
+        "Check each individual afternoon and weekend booking."
+      ]
+    },
+    {
+      "name": "Surbiton Hill Methodist Church diary",
+      "url": "https://surbitonhillmethodist.co.uk/calendar/",
+      "checkFor": [
+        "Local choir concerts, carols and family Christmas programmes."
+      ]
+    },
+    {
+      "name": "West Horsley Place booking diary",
+      "url": "https://www.tickettailor.com/events/westhorsleyplace/",
+      "checkFor": [
+        "Dated folk and family heritage events and session availability."
+      ]
+    }
+  ],
+  "searchQueries": [
+    "Kingston Music Service public open rehearsals 2026 2027 All Saints",
+    "Plaquemine Lock Ewan Bleach Saturday brunch October 2026",
+    "Waterloo Ceilidhs Brown Boots Banter 2026 St Johns",
+    "New Wimbledon Theatre family shows under 3 admission 2026",
+    "Edith Gardens Citizen Zoo family open day 2026",
+    "Surbiton daytime free music events",
+    "Surbiton The Lamb live music Sunday sessions Irish folk",
+    "Kingston upon Thames free daytime music events",
+    "Surbiton Kingston kid friendly theatre music events",
+    "Canbury Bandstand concerts 2026",
+    "Thames Ditton Miniature Railway public running days 2026",
+    "Hampton Court Palace family events 2026",
+    "Kingston heritage Athelstan festival 2026",
+    "Surbiton Shakespeare in the park 2026",
+    "Irish traditional music session Surbiton Kingston",
+    "Waterloo South Bank family children events 2026",
+    "Coin Street Gabriel's Wharf family festival music 2026",
+    "Southbank Centre family young people events 2026",
+    "Polka Theatre Wimbledon children's theatre 2026",
+    "Wimbledon family events children 2026",
+    "Morden Hall Park family theatre trail 2026",
+    "the cornerHOUSE Surbiton Folk@thecornerHOUSE 2026",
+    "Berrylands summer festival Surbiton 2026",
+    "All Saints Kingston lunchtime recital 2026",
+    "Surbiton Kingston summer fete church concert 2026",
+    "Eventbrite Skiddle Kingston upon Thames music 2026",
+    "Thames Concerts St Andrew's Surbiton season dates 2026 2027",
+    "Polka Theatre Wimbledon autumn winter 2026 early years shows",
+    "Rose Theatre Kingston autumn 2026 comedy theatre new season dates",
+    "Canbury Bandstand CARA Kingston 2026 Sunday concert lineup performers",
+    "Kingston Libraries summer reading challenge 2026 children craft storytime dates",
+    "Canbury Bandstand CARA Kingston 2026 season poster lineup",
+    "Kingston Council events Saxon Fayre summer 2026",
+    "Surbiton Partnership Good Life music comedy folk 2026",
+    "Ram Jam Records Grey Horse Kingston gigs jazz blues 2026",
+    "Kingston Choral Society concert dates 2026 2027",
+    "Kingston Christmas Market 2026 dates Ancient Market Place",
+    "Kingston Surbiton Christmas carol concert December 2026",
+    "Rose Theatre Kingston Christmas show pantomime 2026",
+    "All Saints Kingston autumn lunchtime organ recital 2026 dates",
+    "Surbiton Partnership events music live performance calendar",
+    "Bach to Baby Surbiton St Mark's concert dates",
+    "ExCellar Surbiton Skiddle live music gigs",
+    "Willoughby Arms Kingston Irish traditional session Monday",
+    "Morden Hall Park National Trust family events under 5s",
+    "St John's Church Kingston Banquet Records shows",
+    "ExCellar Surbiton Ex Cellar Jazz Pete Roth 2026",
+    "Vera Fletcher Hall Thames Ditton whats on 2026",
+    "Claremont Landscape Garden Claremont Live outdoor theatre music 2026",
+    "Ham House National Trust summer family events 2026",
+    "All Saints Kingston Monday lunchtime recital autumn 2026",
+    "Sofar Sounds Kingston Ram Jam 2026",
+    "Landmark Arts Centre Teddington concerts folk 2026",
+    "OSO Arts Centre Barnes family shows panto 2026",
+    "Hampton Hill Theatre Teddington Theatre Club season 2026",
+    "Kingston Carnival 2026 date Ancient Market Place",
+    "Eel Pie Island open studios museum events 2026",
+    "TwickFolk Cabbage Patch Twickenham folk club 2026",
+    "Orange Tree Theatre Richmond season 2026 outdoor Shakespeare",
+    "Exchange Twickenham whats on folk jazz family 2026",
+    "Cecil Sharp House gigs ceilidh 2026",
+    "Poyntz Arms East Molesey Irish session",
+    "Richmond Theatre whats on panto family 2026",
+    "Strawberry Hill House concerts events 2026",
+    "Wimbledon BookFest 2026 programme October",
+    "National Archives Kew family events exhibitions 2026",
+    "Surbiton Flyer Victoria Road live music 2026",
+    "Watermans Bell Square Hounslow free outdoor arts 2026",
+    "Bushy Park Royal Parks whats on family events 2026",
+    "The Sultan Wimbledon folk session thesession",
+    "Christmas at Kew 2026 dates tickets",
+    "Landmark Arts Centre Teddington events diary 2026",
+    "Hampton Pool summer picnic concerts 2027 lineup",
+    "Kingston Playday 2026 Dickerage August",
+    "Puppet Theatre Barge Richmond family shows 2026",
+    "RHS Wisley family events Glow 2026",
+    "Maiastra chamber concerts Riverhouse Barn Twickenham 2026",
+    "Surbiton RBL Band station carols Christmas concert 2026",
+    "Elm Tree Surbiton Lemonrock live music 2026",
+    "South Side Theatre Academy Surbiton public performances 2026",
+    "All Saints Kingston events calendar iCal",
+    "site:allsaintskingston.co.uk/events/?ical=1",
+    "Kingston Philharmonia concert St Andrew's Surbiton 2026 2027",
+    "Southbank Centre WordPlay ages 3-5 autumn 2026 dates",
+    "All Saints Kingston Little Singing Saints Once Upon a Play 2026",
+    "Wimbledon Common family open day pumpkin hunt carols 2026",
+    "Wimbledon International Music Festival family concert 2026",
+    "Momentum Children's Charity Surbiton concert 2026",
+    "Wimbledon Village family events dress up Christmas 2026",
+    "Claremont Landscape Garden family trails Heritage Open Days 2026",
+    "Walton-on-Thames Riverhouse Barn daytime jazz chamber music family 2026",
+    "Kingston Orpheus Choir St Andrew's Surbiton concerts 2026 2027",
+    "Richmond Concert Series St Mary Magdalene Orange Tree chamber music 2026",
+    "site:heritageopendays.org.uk/submission-event Surbiton Kingston Thames Ditton 2026",
+    "Kingston Cycling Campaign family-friendly rides 2026",
+    "Colets Thames Ditton family fireworks Halloween 2026",
+    "RHS Wisley Welly Walks under 5 2026",
+    "Dorich House Museum family Open House events 2026",
+    "Squire's Long Ditton children family events 2026",
+    "Hampton Wick Association free family events Christmas 2026",
+    "Jamboree Ewan Bleach free daytime swing folk Cajun 2026",
+    "site:thecommunitybrain.org/event-details Surbiton Tolworth family events 2026",
+    "Cadogan Hall jazz swing Sunday matinee 2027",
+    "Chessington Garden Centre Circus of Dreams Halloween 2026 dated sessions",
+    "Weston Green Thames Ditton public Christmas fair 2026",
+    "Mambo Jambo The Lamb Surbiton 2026 2027 dates",
+    "Cafe Boheme live music September October 2026 Ewan Bleach Django",
+    "Rose Theatre Cafe Jazz Fridays Melbury Teresa Jennings Una Coello 2026",
+    "Riverhouse Barn Jazz Beer Sunday gypsy swing 2026 2027",
+    "Deen City Farm Halloween Christmas 2026 toddler family events",
+    "Maiastra piano quartets string quartets Twickenham Cobham 2026 2027",
+    "Namaste Kingston Navratri Diwali 2026 children under 5 tickets",
+    "Return to London Town 2026 daytime ceili children admission",
+    "Surbiton Partnership Lamb October 2026 Elsie Franklin Back of a Length Les Boum",
+    "site:squiresgardencentres.co.uk Long Ditton Create Grow Christmas 2026 dates",
+    "John Lewis Kingston Santa Tea Party 2026 session dates times",
+    "Morden Hall Park African Djembe drumming ages 2 6 October 2026",
+    "Baby Broadway Baby Gospel Wimbledon family concerts 2026 2027",
+    "Imperial War Museum Big Story Festival family music each day 2026",
+    "Mitre Hampton Court public Christmas market 2026",
+    "RNLI Teddington family public events 2026 2027",
     "Little Angel Theatre Pip Posy toddler puppetry 2026 2027",
     "Kingston Third Age Orchestra Surbiton concert December 2026",
     "Hampton Kempton Waterworks Railway special events 2026 Christmas",
     "606 Club Sunday lunchtime swing jazz children 2026",
     "Creative Youth FUSEBOX Kingston toddler Christmas Troll 2026",
-        "Orleans House Gallery Play Make Art 2026 2027 ages 2 5 dates",
-        "Long Nose Puppets Penguin Little Lyric 2026 2027 toddler tour dates",
-        "Southbank OAE TOTS 2027 individual session times tickets",
-        "Teddington Together Lights Up 2026 programme times",
-        "Thames Tots Kings Church Thames Ditton toddler Christmas light party 2026 2027",
-        "Tolworth Showtrain 2026 2027 public opening times family steam rides",
-        "Cutty Sark Sea Shanty Festival 2026 2027 family daytime programme",
-        "London Museum Water Steam 2026 2027 steam up children under 5 dates",
-        "EFG London Jazz Festival free all ages Southbank Clore Ballroom 2026 2027",
-        "Regency Bookshop Surbiton toddler storytelling author events 2026 2027",
-        "Elsie Franklin The Lamb Surbiton 2026 2027 dates times",
-        "Head2Head sensory Mother Goose cornerHOUSE Surbiton 2026 2027 public family pantomime",
-        "The Lamb Surbiton November 2026 Jake Watson Dryadic Rigmarollers Savannah Gardner",
-        "Rigmarollers Rose Lion Twickenham November 2026 time admission",
-        "Magic Garden Battersea free family daytime magic events 2026 2027",
-        "Rose Lion Twickenham Rigmarollers traditional jazz folk 2026 2027",
-        "Kings Place Quebec traditional folk Sunday matinee child tickets seating 2026 2027",
-        "Theatreship London Scandi Session all ages free 2026 2027",
-        "Folk and Roots Green Note matinee 2026 2027",
-        "Kingston Spring Grove Morris Phoenix Clog Christmas wassail 2026 2027",
-        "Battersea Arts Centre toddler public theatre Dear Santa 2026 2027",
-        "Plaquemine Lock Ewan Bleach November December 2026 brunch child seating",
-        "Cafe Boheme November 2026 vintage jazz Ewan Bleach daytime",
-                          "HKUK Kingston community centre cultural fair family 2026 2027",
-                          "Bentall Centre Christmas Santa trail 2026 2027 dates tickets",
-                          "EFG London Jazz Festival Southbank free family Sound Lines Homegrown programme 2026",
-        "Dorich House Winter Weekends Kingston University free concert family portraits 2026 2027",
-        "Southbank WordPlay ages 3 5 January February March 2027 dates",
-        "Deen City Farm Christmas 2026 Santa decoration painting ages 2 booking",
-        "Strawberry Hill After Dark medieval music 2027 performance times",
-        "Chessington Hook residents association family events public school fair Chessington Garden Centre confirmed 2026 2027",
-        "New Malden Town Centre Partnership Jubilee Square family events live music 2026 2027",
-        "Esher Parish Music on the Green 2027 chamber recital programme PDF",
-        "The Golden Hinde family daytime live music wassailing 2026 2027",
-        "Wimbledon Library Merton Libraries Christmas Rock Choir under 5 concerts 2026 2027",
-        "The Nest Collective family ceilidh Grand Junction Burns children 2027 Big Penny Social family session times",
-        "Polka Theatre 2027 2028 public performances Adventure Theatre ages 2 3 Wimbledon Peek-a-Bloom dates",
-        "St Nicholas Thames Ditton Christingle craft afternoon public booking 2026 2027",
-        "Southbank Centre classical season guide OAE TOTS 2027 public session times March June",
-        "Kingston Christmas Market Pyramid Bar stage schedule daytime choir jazz brass 2026 2027",
-        "Wimbledon Village Stables carols stable yard family December current year ticket times",
-        "Love Walton Festival of Light stage parade Giving Grotto programme times",
-        "Quaggy Morris orchard wassail Penge weekend dancing 2027",
-                      "Molesey Nugget family weekend scout grotto Imber Court tickets",
-                      "Teddington Choral Society next concerts All Saints Kingston under 16",
-                      "Hampton Court Festive Fayre East Front bandstand timetable choir swing",
-                      "Hampton Village Traders Christmas Triangle Hampton Inspired Hub Curves programme times",
-                      "Grey Court ebulletin Kingston Rotary Santa sleigh routes December public concerts",
-                      "Euphonix forthcoming choir events Rose Cafe end of term concert Kingston carols",
-                      "Middlesex Yeomanry Concert Band Hampton Hill public concerts choir carols",
-                      "Teddington Society other events Teddington Summer Music chamber concert",
-                      "Save the World Club Circulatory Kingston family festival music grotto",
-                      "London Sacred Harp upcoming singings Southwark Boxing Day Christian Harmony",
-                      "Aurora Orchestra Far Far Away Kings Place ages 0-5 performance times"
-                     ]
+    "Orleans House Gallery Play Make Art 2026 2027 ages 2 5 dates",
+    "Long Nose Puppets Penguin Little Lyric 2026 2027 toddler tour dates",
+    "Southbank OAE TOTS 2027 individual session times tickets",
+    "Teddington Together Lights Up 2026 programme times",
+    "Thames Tots Kings Church Thames Ditton toddler Christmas light party 2026 2027",
+    "Tolworth Showtrain 2026 2027 public opening times family steam rides",
+    "Cutty Sark Sea Shanty Festival 2026 2027 family daytime programme",
+    "London Museum Water Steam 2026 2027 steam up children under 5 dates",
+    "EFG London Jazz Festival free all ages Southbank Clore Ballroom 2026 2027",
+    "Regency Bookshop Surbiton toddler storytelling author events 2026 2027",
+    "Elsie Franklin The Lamb Surbiton 2026 2027 dates times",
+    "Head2Head sensory Mother Goose cornerHOUSE Surbiton 2026 2027 public family pantomime",
+    "The Lamb Surbiton November 2026 Jake Watson Dryadic Rigmarollers Savannah Gardner",
+    "Rigmarollers Rose Lion Twickenham November 2026 time admission",
+    "Magic Garden Battersea free family daytime magic events 2026 2027",
+    "Rose Lion Twickenham Rigmarollers traditional jazz folk 2026 2027",
+    "Kings Place Quebec traditional folk Sunday matinee child tickets seating 2026 2027",
+    "Theatreship London Scandi Session all ages free 2026 2027",
+    "Folk and Roots Green Note matinee 2026 2027",
+    "Kingston Spring Grove Morris Phoenix Clog Christmas wassail 2026 2027",
+    "Battersea Arts Centre toddler public theatre Dear Santa 2026 2027",
+    "Plaquemine Lock Ewan Bleach November December 2026 brunch child seating",
+    "Cafe Boheme November 2026 vintage jazz Ewan Bleach daytime",
+    "HKUK Kingston community centre cultural fair family 2026 2027",
+    "Bentall Centre Christmas Santa trail 2026 2027 dates tickets",
+    "EFG London Jazz Festival Southbank free family Sound Lines Homegrown programme 2026",
+    "Dorich House Winter Weekends Kingston University free concert family portraits 2026 2027",
+    "Southbank WordPlay ages 3 5 January February March 2027 dates",
+    "Deen City Farm Christmas 2026 Santa decoration painting ages 2 booking",
+    "Strawberry Hill After Dark medieval music 2027 performance times",
+    "Chessington Hook residents association family events public school fair Chessington Garden Centre confirmed 2026 2027",
+    "New Malden Town Centre Partnership Jubilee Square family events live music 2026 2027",
+    "Esher Parish Music on the Green 2027 chamber recital programme PDF",
+    "The Golden Hinde family daytime live music wassailing 2026 2027",
+    "Wimbledon Library Merton Libraries Christmas Rock Choir under 5 concerts 2026 2027",
+    "The Nest Collective family ceilidh Grand Junction Burns children 2027 Big Penny Social family session times",
+    "Polka Theatre 2027 2028 public performances Adventure Theatre ages 2 3 Wimbledon Peek-a-Bloom dates",
+    "St Nicholas Thames Ditton Christingle craft afternoon public booking 2026 2027",
+    "Southbank Centre classical season guide OAE TOTS 2027 public session times March June",
+    "Kingston Christmas Market Pyramid Bar stage schedule daytime choir jazz brass 2026 2027",
+    "Wimbledon Village Stables carols stable yard family December current year ticket times",
+    "Love Walton Festival of Light stage parade Giving Grotto programme times",
+    "Quaggy Morris orchard wassail Penge weekend dancing 2027",
+    "Molesey Nugget family weekend scout grotto Imber Court tickets",
+    "Teddington Choral Society next concerts All Saints Kingston under 16",
+    "Hampton Court Festive Fayre East Front bandstand timetable choir swing",
+    "Hampton Village Traders Christmas Triangle Hampton Inspired Hub Curves programme times",
+    "Grey Court ebulletin Kingston Rotary Santa sleigh routes December public concerts",
+    "Euphonix forthcoming choir events Rose Cafe end of term concert Kingston carols",
+    "Middlesex Yeomanry Concert Band Hampton Hill public concerts choir carols",
+    "Teddington Society other events Teddington Summer Music chamber concert",
+    "Save the World Club Circulatory Kingston family festival music grotto",
+    "London Sacred Harp upcoming singings Southwark Boxing Day Christian Harmony",
+    "Aurora Orchestra Far Far Away Kings Place ages 0-5 performance times",
+    "Doolally Tap Ivy House Nunhead and Riverside Jazz Club Sunday afternoon dates",
+    "Surbiton Hill Methodist Church choir Christmas poster Christingle concert",
+    "West Horsley Place wassail family manor orchard timed tickets"
+  ]
 }
