@@ -1357,6 +1357,63 @@
       "checkFor": [
         "Dated folk and family heritage events and session availability."
       ]
+    },
+    {
+      "name": "All Saints Kingston events feed",
+      "url": "https://allsaintskingston.co.uk/wp-json/tribe/events/v1/events",
+      "checkFor": [
+        "Set start_date to today and per_page to 50. Follow total_pages for concerts, recitals and play sessions.",
+        "Check Once Upon a Play and Todder Group against the children’s page for charges and term breaks."
+      ]
+    },
+    {
+      "name": "Rose Theatre Café Jazz Fridays",
+      "url": "https://www.rosetheatre.org/whats-on/jazz-fridays-hdbz",
+      "checkFor": [
+        "Read the selected Friday dates in the programme text. The page date range spans gaps and the ticket feed misses free shows."
+      ]
+    },
+    {
+      "name": "Rose Theatre early years singalongs",
+      "url": "https://www.rosetheatre.org/whats-on/una-coello-guitar-girl-9js5",
+      "checkFor": [
+        "Check individual Úna Coello dates and direct booking details for ages 0–5."
+      ]
+    },
+    {
+      "name": "Imagine at Southbank Centre by date",
+      "url": "https://www.southbankcentre.co.uk/events/imagine/?view=calendar",
+      "checkFor": [
+        "Inspect every day for free foyer events, toddler music and dance. Check each venue and age band on the individual page."
+      ]
+    },
+    {
+      "name": "Orchestra of the Age of Enlightenment at Southbank Centre by date",
+      "url": "https://www.southbankcentre.co.uk/events/orchestra-of-the-age-of-enlightenment/?type=classical-music&view=calendar",
+      "checkFor": [
+        "Check each OAE TOTS date and session time in calendar view, then verify age guidance and tickets on the show page."
+      ]
+    },
+    {
+      "name": "Mariam Chitanava concert diary",
+      "url": "https://www.mariamchitanava.com/calendar",
+      "checkFor": [
+        "Check Kingston Monday Music and Wimbledon recitals. Pair dates with host church times and donation or ticket terms."
+      ]
+    },
+    {
+      "name": "Boisdale of Belgravia admission and access",
+      "url": "https://www.boisdale.co.uk/bel-faqs",
+      "checkFor": [
+        "Check child arrangements, buggy access and stairs alongside individual lunchtime jazz listings and ticket inventory."
+      ]
+    },
+    {
+      "name": "Kempton Steam Museum joint steam days",
+      "url": "https://kemptonsteam.merlintickets.co.uk/product/EVNT00010",
+      "checkFor": [
+        "Check dates, shuttle hours and combined admission against Kew Bridge and borough listings. Recheck the product for each new programme."
+      ]
     }
   ],
   "searchQueries": [
@@ -1542,6 +1599,14 @@
     "Aurora Orchestra Far Far Away Kings Place ages 0-5 performance times",
     "Doolally Tap Ivy House Nunhead and Riverside Jazz Club Sunday afternoon dates",
     "Surbiton Hill Methodist Church choir Christmas poster Christingle concert",
-    "West Horsley Place wassail family manor orchard timed tickets"
+    "West Horsley Place wassail family manor orchard timed tickets",
+    "site:rosetheatre.org/whats-on \"Jazz Fridays\" next dates Café Jazz Band",
+    "site:rosetheatre.org \"Una Coello\" singalong Kingston 2027 toddlers dates",
+    "site:allsaintskingston.co.uk \"Once Upon a Play\" toddlers Kingston term dates",
+    "site:kingston.events.mylibrary.digital/event \"Rhyme Time\" \"Surbiton Library\" \"Ages 0-5\"",
+    "site:southbankcentre.co.uk \"Imagine\" \"Clore Ballroom\" free under 5s ceilidh",
+    "site:southbankcentre.co.uk \"OAE TOTS\" individual times Royal Festival Hall",
+    "pianist concert diary \"Monday Music\" Kingston \"St John’s\" Wimbledon lunchtime recital",
+    "Kew Bridge Kempton steam up Routemaster shuttle dates model railway site:inhounslow.com"
   ]
 }
