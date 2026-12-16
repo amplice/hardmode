@@ -3,7 +3,7 @@
     "title": "Gig Radar",
     "description": "Curated radar of traditional jazz, folk, Americana and related roots music around London and reachable from Surbiton.",
     "timezone": "Europe/London",
-    "updated": "2026-12-13",
+    "updated": "2026-12-16",
     "scope": "Greater London plus places easily reached by train from Surbiton (SW London hub + central London via Waterloo); occasional day-trips flagged with travel notes.",
     "genresTracked": [
       "hot jazz",
@@ -37,9 +37,9 @@
       "balfolk",
       "roots jazz"
     ],
-    "dateBasis": "2026-12-13",
+    "dateBasis": "2026-12-16",
     "counts": {
-      "upcoming": 461
+      "upcoming": 446
     }
   },
   "gigs": [
@@ -340,24 +340,6 @@
       "note": "Far-ahead flagship folk trio with strong traditional tune and song credentials."
     },
     {
-      "id": "g20261213-harrydiplock",
-      "date": "2026-12-13",
-      "endDate": null,
-      "time": "20:00",
-      "title": "Harry Diplock Sessions",
-      "artist": "Harry Diplock + guest gypsy-jazz musicians",
-      "venue": "Green Note (Basement Bar)",
-      "area": "Camden, London",
-      "genres": [
-        "gypsy jazz"
-      ],
-      "cost": "£13.50",
-      "url": "https://wegottickets.com/f/27034",
-      "source": "Green Note / WeGotTickets",
-      "confidence": "confirmed",
-      "note": "Django Reinhardt and Stephane Grappelli repertoire with guest gypsy-jazz musicians. Venue ticket page confirms music 20:00, doors 19:30, correcting the earlier 20:30 listing."
-    },
-    {
       "id": "g20270115-swinglive",
       "date": "2027-01-15",
       "endDate": null,
@@ -412,27 +394,6 @@
       "source": "Ewan Bleach Music / WeGotTickets",
       "confidence": "confirmed",
       "note": "All-ages lunch show with 1920s and 1930s territory-band arrangements. Doors at 11:00. WeGotTickets lists music at 12:30 and Jamboree says 12:15, so arrive for the earlier time."
-    },
-    {
-      "id": "g20261214-tjjohnsonspice",
-      "date": "2026-12-14",
-      "endDate": null,
-      "time": "12:30",
-      "title": "T.J. Johnson Quintet at the Monday jazz lunch",
-      "artist": "T.J. Johnson Quintet",
-      "venue": "The Spice of Life",
-      "area": "Soho, London",
-      "genres": [
-        "swing",
-        "old-school country",
-        "blues",
-        "gospel"
-      ],
-      "cost": "£10 / £9 students and MU members",
-      "url": "https://www.thejazzguide.co.uk/gigs-and-events/gigs-concerts/listing/t-j-johnson-quintet/",
-      "source": "The Jazz Guide / The Spice of Life",
-      "confidence": "confirmed",
-      "note": "Roots-jazz pianist and singer mixing swing-era jazz, blues, gospel and classic country."
     },
     {
       "id": "g20270103-twickfolksing",
@@ -505,42 +466,6 @@
       "source": "TwickFolk",
       "confidence": "confirmed",
       "note": "Participatory traditional-song circle at an easy local venue; closely matches positive include feedback."
-    },
-    {
-      "id": "g20261213-prospective",
-      "date": "2026-12-13",
-      "endDate": null,
-      "time": "15:00",
-      "title": "Afternoon Show: Prospective Collective",
-      "artist": "Prospective Collective",
-      "venue": "Jamboree",
-      "area": "King's Cross, London",
-      "genres": [
-        "swing"
-      ],
-      "cost": "Free / donations",
-      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-12/",
-      "source": "Jamboree",
-      "confidence": "confirmed",
-      "note": "Sunday-afternoon small-band swing, 15:00–17:00, from Jamboree's fully paginated primary diary."
-    },
-    {
-      "id": "g20261215-celticsession",
-      "date": "2026-12-15",
-      "endDate": null,
-      "time": "20:30",
-      "title": "Traditional Irish & Celtic Session",
-      "artist": "Jamboree Celtic session musicians",
-      "venue": "Jamboree",
-      "area": "King's Cross, London",
-      "genres": [
-        "Irish trad"
-      ],
-      "cost": "Free",
-      "url": "https://www.jamboreevenue.co.uk/events/live-irish-and-celtic-folk-music-in-london-38/",
-      "source": "Jamboree",
-      "confidence": "confirmed",
-      "note": "Free traditional Irish and Celtic session;"
     },
     {
       "id": "g20261216-tjjohnsonjamboree",
@@ -742,25 +667,6 @@
       "note": "Old-school New Orleans jazz and blues trio with cornet, guitar/banjo and tuba; doors 19:30, music 20:00."
     },
     {
-      "id": "g20261214-harrystrutters-epsom",
-      "date": "2026-12-14",
-      "endDate": null,
-      "time": "13:30",
-      "title": "Harry Strutter’s Hot Six with Marlene Hill",
-      "artist": "Harry Strutter’s Hot Six with Marlene Hill",
-      "venue": "Epsom Hot Jazz Club (St Joseph's Church Hall)",
-      "area": "Epsom, Surrey",
-      "genres": [
-        "hot jazz",
-        "New Orleans / trad jazz"
-      ],
-      "cost": "£20 / £15 u3a members",
-      "url": "https://epsomandewell.u3asite.uk/u3a_events/epsom-hot-jazz-club-december-14th-2026/",
-      "source": "Epsom & Ewell u3a Jazz Group / The Jazz Guide",
-      "confidence": "confirmed",
-      "note": "The club opens at 12:45 and The Jazz Guide lists the music at 13:30. Allow for the bus from Surbiton to Epsom and the walk to St Margaret Drive."
-    },
-    {
       "id": "g20270305-mcgoldrick-icc",
       "date": "2027-03-05",
       "endDate": null,
@@ -909,25 +815,6 @@
       "source": "The Jazz Guide / The Spice of Life",
       "confidence": "confirmed",
       "note": "Classic ragtime, blues, stomping swing and New Orleans jazz in the Monday lunchtime programme."
-    },
-    {
-      "id": "g20261215-shirttailstompers-bedford",
-      "date": "2026-12-15",
-      "endDate": null,
-      "time": "20:30",
-      "title": "C Jam Christmas Party - The Shirt Tail Stompers",
-      "artist": "The Shirt Tail Stompers",
-      "venue": "The Bedford (upstairs ballroom)",
-      "area": "Balham, London",
-      "genres": [
-        "hot jazz",
-        "swing"
-      ],
-      "cost": "£20 advance / £25 door; concessions £15 / £18",
-      "url": "https://www.swingland.com/c-jam/schedule/20261215/",
-      "source": "Swingland official dated C Jam schedule",
-      "confidence": "confirmed",
-      "note": "Priority act, with two live swing sets and dancing 20:30-23:00. Doors 19:00; optional 19:15 Lindy class costs extra. Published Christmas timetable supersedes the generic weekly class schedule. Balham is reachable via Clapham Junction. 16+; under-18s accompanied."
     },
     {
       "id": "g20261231-brownboots-nye-cecilsharp",
@@ -1339,24 +1226,6 @@
       "note": "Traditional Irish singer and bouzouki player. Official listing advertises Friday 9 and Saturday 10 April as a two-night concert run; this row is for Saturday 10 April. Doors 19:30; starts 20:00."
     },
     {
-      "id": "g20261215-yanavlaeva-greennote",
-      "date": "2026-12-15",
-      "endDate": null,
-      "time": "20:00",
-      "title": "Yana Vlaeva with Ned Cartwright & guests",
-      "artist": "Yana Vlaeva with Ned Cartwright & guests",
-      "venue": "Green Note",
-      "area": "Camden, London",
-      "genres": [
-        "Balkan / klezmer"
-      ],
-      "cost": "£16.50 including booking fee",
-      "url": "https://wegottickets.com/f/30050",
-      "source": "Green Note / WeGotTickets",
-      "confidence": "confirmed",
-      "note": "Traditional Bulgarian regional songs, a cappella and with piano, guitar and clarinet accompaniment. Exact ticket page gives a 20:00 start, doors 19:00."
-    },
-    {
       "id": "g20270215-jovanabackovic-greennote",
       "date": "2027-02-15",
       "endDate": null,
@@ -1391,44 +1260,6 @@
       "source": "Green Note / WeGotTickets",
       "confidence": "confirmed",
       "note": "Fiddler associated with Tall Poppy String Band and Jake Blount. Advertised programme and biography explicitly span old-time and bluegrass traditions plus original fiddle tunes; included for the substantial old-time connection. Doors 19:00. Date corrected on 20 October 2026: the current venue ticket page specifies Thursday 27 May 2027."
-    },
-    {
-      "id": "g20261213-savannah-country-christmas",
-      "date": "2026-12-13",
-      "endDate": null,
-      "time": "20:00",
-      "title": "Savannah Gardner's Country Christmas Show",
-      "artist": "Savannah Gardner & The Recovering Good Girls",
-      "venue": "Green Note",
-      "area": "Camden, London",
-      "genres": [
-        "honky tonk",
-        "old-school country"
-      ],
-      "cost": "£20.40 incl. booking fee",
-      "url": "https://wegottickets.com/f/30045",
-      "source": "Green Note / WeGotTickets",
-      "confidence": "confirmed",
-      "note": "Honky-tonk band Christmas party with guests, original repertoire and seasonal singalongs. Doors 19:00; all ages. Each night has its own ticket."
-    },
-    {
-      "id": "g20261214-savannah-country-christmas",
-      "date": "2026-12-14",
-      "endDate": null,
-      "time": "20:00",
-      "title": "Savannah Gardner's Country Christmas Show",
-      "artist": "Savannah Gardner & The Recovering Good Girls",
-      "venue": "Green Note",
-      "area": "Camden, London",
-      "genres": [
-        "honky tonk",
-        "old-school country"
-      ],
-      "cost": "£20.40 incl. booking fee",
-      "url": "https://wegottickets.com/f/30049",
-      "source": "Green Note / WeGotTickets",
-      "confidence": "confirmed",
-      "note": "Honky-tonk band Christmas party with guests, original repertoire and seasonal singalongs. Doors 19:00; all ages. Each night has its own ticket."
     },
     {
       "id": "g20270201-elsie-franklin-rockettes",
@@ -1879,24 +1710,6 @@
       "note": "Sister Suzie and Andy Twyman play early Delta blues, joined by Kaspar Berry Rapkin and Lucy Piper with Mississippi Hill Country blues. Doors 18:30. Longer cross-London trip via Waterloo East and onward rail to Bromley; strong acoustic-blues double bill justifies the journey. Check connections and ticket price before booking."
     },
     {
-      "id": "g20261213-scandisession-theatreship",
-      "date": "2026-12-13",
-      "endDate": null,
-      "time": "14:00",
-      "title": "London Scandi Session",
-      "artist": "Chris Dyer and London Scandi Session musicians",
-      "venue": "Theatreship",
-      "area": "South Quay / Canary Wharf, London",
-      "genres": [
-        "folk"
-      ],
-      "cost": "Free",
-      "url": "https://www.eventbrite.co.uk/e/free-event-london-scandi-session-led-by-chris-dyer-tickets-2003673702983",
-      "source": "Theatreship official Eventbrite ticket and Event JSON-LD",
-      "confidence": "confirmed",
-      "note": "Traditional Scandinavian tunes led by fiddler and nyckelharpa player Chris Dyer. Musicians and listeners welcome, all ages, until 17:00. Nordic folk retains the broad folk label. Via Waterloo and Jubilee line to Canary Wharf, then walk; historic ship has stairs and no step-free access to the theatre."
-    },
-    {
       "id": "g20261216-danimilano-nightjar",
       "date": "2026-12-16",
       "endDate": null,
@@ -1931,24 +1744,6 @@
       "source": "Nightjar official live listings feed and event page",
       "confidence": "confirmed",
       "note": "1930s–40s swing with Italian standards and some originals."
-    },
-    {
-      "id": "g20261213-tonyscriven-oldbarn",
-      "date": "2026-12-13",
-      "endDate": null,
-      "time": "13:00",
-      "title": "Tony Scriven Sunshine Band",
-      "artist": "Tony Scriven Sunshine Band",
-      "venue": "Old Barn Hall",
-      "area": "Great Bookham, Surrey",
-      "genres": [
-        "New Orleans / trad jazz"
-      ],
-      "cost": "£10 cash on the door (December offer)",
-      "url": "https://www.thejazzguide.co.uk/venues/listing/old-barn-hall",
-      "source": "The Jazz Guide current Old Barn Hall forward programme",
-      "confidence": "confirmed",
-      "note": "Sunday lunchtime traditional/revival jazz and dancing, finishing 15:30. Current forward club listing; no membership required. Travel via Bookham station with an onward walk or taxi; check Sunday trains."
     },
     {
       "id": "g20261220-goldeneagle-oldbarn",
@@ -3026,24 +2821,6 @@
       "note": "An hour with the early-jazz clarinettist and his quartet, 18:30–19:30. Public booking via the artist diary."
     },
     {
-      "id": "g20261213-shepherdsarise",
-      "date": "2026-12-13",
-      "endDate": null,
-      "time": "14:30",
-      "title": "Shepherds Arise! – Old Sussex Carols",
-      "artist": "Shepherds Arise! Quire and Band",
-      "venue": "St Nicholas Church",
-      "area": "Arundel, West Sussex",
-      "genres": [
-        "English folk"
-      ],
-      "cost": "Free, with retiring collection",
-      "url": "https://arundelmuseum.org/events/shepherds-arise/",
-      "source": "Arundel Museum",
-      "confidence": "confirmed",
-      "note": "Sussex village carols, manuscript dance tunes and the Ovingdean mummers’ play, with fiddle, concertinas and serpent. Finishes 16:30. Day trip via Clapham Junction to Arundel, then an uphill walk to the church. Check Sunday trains."
-    },
-    {
       "id": "g20261222-ericranzoni",
       "date": "2026-12-22",
       "endDate": null,
@@ -3799,24 +3576,6 @@
       "note": "Wednesday afternoon roots-jazz session mixing swing-era jazz with blues, gospel and classic country."
     },
     {
-      "id": "g20261214-petrie",
-      "date": "2026-12-14",
-      "endDate": null,
-      "time": "20:15",
-      "title": "Ian Petrie Trio",
-      "artist": "Ian Petrie Trio",
-      "venue": "Croydon Folk Club at Ruskin House",
-      "area": "Croydon, South London",
-      "genres": [
-        "English folk"
-      ],
-      "cost": "£13.20 / £11 members",
-      "url": "https://wegottickets.com/f/31761",
-      "source": "Croydon Folk Club on WeGotTickets",
-      "confidence": "confirmed",
-      "note": "Kent folk-club and barn-dance repertoire for voice, accordion and fiddle."
-    },
-    {
       "id": "g20270118-dovesvagaries",
       "date": "2027-01-18",
       "endDate": null,
@@ -4036,24 +3795,6 @@
       "source": "Quaggy Morris events diary",
       "confidence": "confirmed",
       "note": "An hour of traditional song, Morris dancing and poetry around the apple trees."
-    },
-    {
-      "id": "g20261215-cutashine",
-      "date": "2026-12-15",
-      "endDate": null,
-      "time": "19:00",
-      "title": "Cut A Shine Christmas Ceilidh",
-      "artist": "Cut A Shine",
-      "venue": "Fox and Firkin",
-      "area": "Lewisham, London",
-      "genres": [
-        "folk dance / ceilidh"
-      ],
-      "cost": "£12–£15",
-      "url": "https://foxfirkin.com/event/cutashine-christmas-ceilidh-15th-december-2026/",
-      "source": "Fox and Firkin and Cut A Shine",
-      "confidence": "confirmed",
-      "note": "Called festive barn dance with a live band. Event runs until 22:30."
     },
     {
       "id": "g20261216-cutashine",
@@ -4642,25 +4383,6 @@
       "note": "Join-in tunes for the first hour, singing from noon and evening choruses after the supper break. Take the train via Clapham Junction to Lewes and arrange onward transport to Barcombe. The daytime session is the easier return trip."
     },
     {
-      "id": "g20261213-manospuestas-lamb",
-      "date": "2026-12-13",
-      "endDate": null,
-      "time": "16:30",
-      "title": "Manos Puestas Trio + Franc Cinelli",
-      "artist": "Manos Puestas Trio + Franc Cinelli",
-      "venue": "The Lamb",
-      "area": "Surbiton",
-      "genres": [
-        "gypsy jazz",
-        "Americana"
-      ],
-      "cost": "Free",
-      "url": "https://www.facebook.com/events/898063110035130/",
-      "source": "The Lamb Facebook event",
-      "confidence": "verify",
-      "note": "Two guitars and double bass play Django alongside bebop and rumba. Franc Cinelli follows with fingerstyle guitar and resonator slide."
-    },
-    {
       "id": "g20261227-kasparmia-lamb",
       "date": "2026-12-27",
       "endDate": null,
@@ -4931,25 +4653,6 @@
       "source": "Irish Cultural Centre",
       "confidence": "confirmed",
       "note": "Ulster songs and tunes arranged for voice, fiddle, harmonium and cello. Doors 19:30."
-    },
-    {
-      "id": "g20261214-ewanbleach-boheme",
-      "date": "2026-12-14",
-      "endDate": null,
-      "time": "16:00",
-      "title": "Ewan Bleach",
-      "artist": "Ewan Bleach",
-      "venue": "Café Bohème",
-      "area": "Soho, London",
-      "genres": [
-        "hot jazz",
-        "swing"
-      ],
-      "cost": "",
-      "url": "https://www.cafeboheme.co.uk/live-music",
-      "source": "Café Bohème December 2026 programme",
-      "confidence": "confirmed",
-      "note": "Foxtrots and dance-hall swing from the early jazz era."
     },
     {
       "id": "g20261216-savannahgardner-boheme",
@@ -5423,24 +5126,6 @@
       "source": "TwickFolk",
       "confidence": "confirmed",
       "note": "Anniversary folk-club night with returning performers. The advertised time is doors."
-    },
-    {
-      "id": "g20261215-sacredharp-oto",
-      "date": "2026-12-15",
-      "endDate": null,
-      "time": "19:30",
-      "title": "London Sacred Harp at Cafe OTO",
-      "artist": "London Sacred Harp",
-      "venue": "Cafe OTO",
-      "area": "Dalston, London",
-      "genres": [
-        "folk"
-      ],
-      "cost": "£12 advance / £14 standard / £7 members",
-      "url": "https://www.cafeoto.co.uk/events/london-sacred-harp-dec-2026/",
-      "source": "Cafe OTO",
-      "confidence": "confirmed",
-      "note": "Festive evening of unaccompanied American shape-note singing in four parts. The venue welcomes newcomers."
     },
     {
       "id": "g20261227-christianharmony",
@@ -6718,81 +6403,6 @@
       "source": "Doolally Tap official gig diary",
       "confidence": "confirmed",
       "note": "Free afternoon New Orleans jazz. The pub welcomes accompanied children until 20:00."
-    },
-    {
-      "id": "g20261213-edgelarks",
-      "date": "2026-12-13",
-      "endDate": null,
-      "time": "12:15",
-      "title": "Walton Folk with Edgelarks",
-      "artist": "Edgelarks",
-      "venue": "Riverhouse Barn",
-      "area": "Walton-on-Thames, Surrey",
-      "genres": [
-        "British folk",
-        "blues"
-      ],
-      "cost": "£18",
-      "url": "https://www.riverhousebarn.co.uk/events/180219",
-      "source": "Riverhouse Barn",
-      "confidence": "confirmed",
-      "note": "Phillip Henry and Hannah Martin bring fiddle, banjo, resonator guitar and harmonica to Walton Folk. Take the train to Walton-on-Thames and allow time to reach the riverside barn."
-    },
-    {
-      "id": "g20261213-irishsong",
-      "date": "2026-12-13",
-      "endDate": null,
-      "time": "18:00",
-      "title": "The Traditional Irish Song Calendar 2027 – London launch",
-      "artist": "Jerry O’Reilly, Annie Hughes, Spitzer Space Telescope and guests",
-      "venue": "Theatreship",
-      "area": "South Quay, London",
-      "genres": [
-        "Irish trad"
-      ],
-      "cost": "Free",
-      "url": "https://feverup.com/m/843844",
-      "source": "Theatreship / Fever",
-      "confidence": "confirmed",
-      "note": "Traditional Dublin singing and sean-nós at the London launch of the Irish song calendar. Take the DLR to South Quay. The theatre is down stairs."
-    },
-    {
-      "id": "g20261214-longlostfrets",
-      "date": "2026-12-14",
-      "endDate": null,
-      "time": "12:30",
-      "title": "Christmas Jazz Lunch with Long Lost Frets and Richard Hadfield",
-      "artist": "Long Lost Frets with Richard Hadfield",
-      "venue": "Boisdale of Belgravia",
-      "area": "Belgravia, London",
-      "genres": [
-        "gypsy jazz",
-        "swing"
-      ],
-      "cost": "£69.50 / £89.50 VIP with lunch",
-      "url": "https://boisdaletickets.co.uk/p/12961",
-      "source": "Boisdale Tickets",
-      "confidence": "confirmed",
-      "note": "Acoustic swing with vocals by Richard Hadfield in the Macdonald Restaurant. Lunch bookings from noon, live music 12:30 to 15:30."
-    },
-    {
-      "id": "g20261215-longlostfrets",
-      "date": "2026-12-15",
-      "endDate": null,
-      "time": "12:30",
-      "title": "Christmas Jazz Lunch with Long Lost Frets",
-      "artist": "Long Lost Frets",
-      "venue": "Boisdale of Belgravia",
-      "area": "Belgravia, London",
-      "genres": [
-        "gypsy jazz",
-        "swing"
-      ],
-      "cost": "£89.50 VIP with lunch, standard sold out",
-      "url": "https://boisdaletickets.co.uk/p/12949",
-      "source": "Boisdale Tickets",
-      "confidence": "confirmed",
-      "note": "Acoustic swing in the Macdonald Restaurant. Lunch bookings from noon, live music 12:30 to 15:30."
     },
     {
       "id": "g20261216-jamiesafir",
@@ -8629,6 +8239,114 @@
       "source": "The Jake Leg Jug Band official diary",
       "confidence": "verify",
       "note": "The band gives Friday 25 February 2028 and two sets. The club prints a conflicting year in its winter programme. Confirm before reserving and change at Weybridge for Addlestone."
+    },
+    {
+      "id": "g20270202-vishten",
+      "date": "2027-02-02",
+      "endDate": null,
+      "time": "20:15",
+      "title": "Vishtèn",
+      "artist": "Vishtèn",
+      "venue": "The Water Rats",
+      "area": "King's Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "£21.86",
+      "url": "https://events.liveit.io/folk-and-roots/vishten/",
+      "source": "Folk and Roots / LIVE IT",
+      "confidence": "confirmed",
+      "note": "Acadian songs and dance music from Prince Edward Island and the Magdalen Islands. Megan Bergeron rejoins Emmanuelle LeBlanc and Pascal Miousse. Doors 19:30."
+    },
+    {
+      "id": "g20270210-debchalmers",
+      "date": "2027-02-10",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Deb Chalmers - River-Borne album launch",
+      "artist": "Deb Chalmers",
+      "venue": "The Harrison",
+      "area": "King's Cross, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "£15.31",
+      "url": "https://events.liveit.io/folk-and-roots/deb-chalmers/",
+      "source": "Folk and Roots / LIVE IT",
+      "confidence": "confirmed",
+      "note": "Chalmers launches her first solo record with English dance tunes and new fiddle compositions. Doors 19:30."
+    },
+    {
+      "id": "g20270216-theenglishfiddleensemble",
+      "date": "2027-02-16",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The English Fiddle Ensemble",
+      "artist": "The English Fiddle Ensemble",
+      "venue": "Heath Street Baptist Church",
+      "area": "Hampstead, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "£19.68",
+      "url": "https://events.liveit.io/folk-and-roots/the-english-fiddle-ensemble/",
+      "source": "Folk and Roots / LIVE IT",
+      "confidence": "confirmed",
+      "note": "Four fiddlers play regional tunes from 18th- and 19th-century manuscripts alongside session favourites. Doors 19:30."
+    },
+    {
+      "id": "g20270306-kevinburke",
+      "date": "2027-03-06",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Kevin Burke",
+      "artist": "Kevin Burke",
+      "venue": "Heath Street Baptist Church",
+      "area": "Hampstead, London",
+      "genres": [
+        "Irish trad"
+      ],
+      "cost": "£21.86",
+      "url": "https://events.liveit.io/folk-and-roots/kevin-burke-2/",
+      "source": "Folk and Roots / LIVE IT",
+      "confidence": "confirmed",
+      "note": "The former Bothy Band fiddler brings his distinctive Sligo style to an intimate church concert. Doors 19:30."
+    },
+    {
+      "id": "g20270313-sonnybrazil",
+      "date": "2027-03-13",
+      "endDate": null,
+      "time": "19:45",
+      "title": "Sonny Brazil",
+      "artist": "Sonny Brazil",
+      "venue": "St James' Church, Prebend Street",
+      "area": "Islington, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "£13.12",
+      "url": "https://events.liveit.io/folk-and-roots/sonny-brazil-5/",
+      "source": "Folk and Roots / LIVE IT",
+      "confidence": "confirmed",
+      "note": "Traditional songs and squeezebox from a founding member of Goblin Band who lives and works on English waterways. Low-income tickets £9.84. Doors 19:30."
+    },
+    {
+      "id": "g20270420-salthouse",
+      "date": "2027-04-20",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Salt House",
+      "artist": "Salt House",
+      "venue": "The Water Rats",
+      "area": "King's Cross, London",
+      "genres": [
+        "British folk"
+      ],
+      "cost": "£19.68",
+      "url": "https://events.liveit.io/folk-and-roots/salt-house-2/",
+      "source": "Folk and Roots / LIVE IT",
+      "confidence": "confirmed",
+      "note": "Three voices, fiddle, viola and guitars frame old ballads and new songs from the Highlands, Shetland and Northumberland. Doors 19:30."
     }
   ],
   "watchlist": [
@@ -8762,7 +8480,7 @@
       "name": "The Lamb — weekly roots/folk/jazz",
       "venue": "Surbiton",
       "url": "https://www.lambsurbiton.co.uk/live-music-surbiton",
-      "note": "Still active (Sunday Sessions ~18:00 confirmed via FB) but forward line-ups genuinely don't exist publicly — Googlebot-UA fetches of facebook.com/TheLambSurbiton and IG post URLs (which DO return full captions + timelines) show acts are only ever named on the day, all recent ones blues/indie/alt-country. Next angle: poll a recent IG post URL Fri–Sun mornings to catch occasional 'this Sunday' pre-announcements. 19 Jul re-check: Googlebot-UA no longer returns IG captions (technique broken) and the venue's IG handle is @lamb_surbiton — needs a new approach."
+      "note": "Use the authenticated Facebook event cards for forward dates. The Pins plus guitar play holiday songs on 21 December 2026 at 19:30 (https://www.facebook.com/events/1882682626062040/). Check for a swing repertoire. Christmas Eve carols at 18:00 (https://www.facebook.com/events/1203038385497836/) invite families to sing, but live accompaniment is unclear."
     },
     {
       "name": "The Fighting Cocks — roots/trad one-offs only",

@@ -552,6 +552,11 @@
   ],
   "aggregators": [
     {
+      "name": "Folk and Roots at WeGotTickets",
+      "url": "https://wegottickets.com/Folkandroots",
+      "note": "Follow all pages and compare music times with LIVE IT. Look for traditional fiddle and ballad concerts at The Harrison, Heath Street Baptist Church and St James in Islington. Follow the current ticket links because repeat bookings can have older pages with similar URLs."
+    },
+    {
       "name": "TJ Johnson – public gig diary",
       "url": "https://www.tjjohnson.co.uk/gigs",
       "note": "Scan the musicians on each booking for priority acts, especially Ewan Bleach. Compare with dated venue pages for start times and tickets. Exclude private bookings."
@@ -856,6 +861,8 @@
     "site:folkengland.org/whats-on/ traditional 2027",
     "London Welsh Plygain January 2027 traditional carols",
     "site.kingsplace.co.uk ragtime stride 2027",
-    "Kathryn Tickell Mick McAuley 2027 Twyford concert"
+    "Kathryn Tickell Mick McAuley 2027 Twyford concert",
+    "site:events.liveit.io/folk-and-roots traditional fiddle London",
+    "site:wegottickets.com Folkandroots Heath Street Church traditional ballads"
   ]
 }
