@@ -82,7 +82,8 @@
     "generic community theatre in Barnes or similarly awkward outer-edge areas",
     "generic acoustic rock, blues-rock, singer-songwriter or rock-veteran shows that are not folk/trad/jazz-adjacent",
     "school-only or member-only events unless public access is explicit and the event is otherwise highly relevant",
-    "The Lamb \"Fiddly Diddly\" night (defunct - has not run for years per local knowledge; do not re-add even if it appears on a stale listing)"
+    "The Lamb \"Fiddly Diddly\" night (defunct - has not run for years per local knowledge; do not re-add even if it appears on a stale listing)",
+    "Exclude all events physically in the London Borough of Hackney, including Round Chapel, Cafe OTO and Nightjar Shoreditch, even for priority acts. Check the venue postcode for border locations. Keep these acts elsewhere."
   ],
   "sourceTrust": {
     "prefer": [

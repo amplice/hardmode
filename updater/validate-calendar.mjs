@@ -1,3 +1,4 @@
+import { isHackneyVenue } from './hackney-exclusion.mjs';
 import fs from "node:fs";
 import vm from "node:vm";
 
@@ -29,6 +30,7 @@ if (!fs.existsSync(icsPath)) throw new Error("Missing events.ics; run npm run ge
 
 const seen = new Map();
 for (const event of data.events || []) {
+  if (isHackneyVenue(event)) throw new Error('Excluded Hackney venue: ' + event.id);
   const key = `${event.date}|${event.time}|${event.title}|${event.venue}`;
   seen.set(key, (seen.get(key) || 0) + 1);
   if (!event.url) throw new Error(`Event missing source URL: ${event.id}`);

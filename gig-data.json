@@ -39,7 +39,7 @@
     ],
     "dateBasis": "2026-12-16",
     "counts": {
-      "upcoming": 446
+      "upcoming": 412
     }
   },
   "gigs": [
@@ -1673,24 +1673,6 @@
       "note": "Cape Breton traditional duo, formerly of Coig, with fiddle and multi-instrumental accompaniment; retain the specific Cape Breton tradition in the note. Reachable via Waterloo and the Tube to King's Cross."
     },
     {
-      "id": "g20261219-pinstripesuit-nightjar",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Pinstripe Suit at Nightjar",
-      "artist": "Pinstripe Suit",
-      "venue": "Nightjar",
-      "area": "Shoreditch, London",
-      "genres": [
-        "swing"
-      ],
-      "cost": "£10 music cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/pinstripe-suit-live",
-      "source": "Nightjar official live calendar and event feed",
-      "confidence": "confirmed",
-      "note": "Classic swing alongside swing revival numbers and originals by pianist Robin Phillips. The separate midnight set costs extra."
-    },
-    {
       "id": "g20270509-nothinginrambling-bromley",
       "date": "2027-05-09",
       "endDate": null,
@@ -1708,42 +1690,6 @@
       "source": "Rockin Roots Events / Bromley Blues Club",
       "confidence": "confirmed",
       "note": "Sister Suzie and Andy Twyman play early Delta blues, joined by Kaspar Berry Rapkin and Lucy Piper with Mississippi Hill Country blues. Doors 18:30. Longer cross-London trip via Waterloo East and onward rail to Bromley; strong acoustic-blues double bill justifies the journey. Check connections and ticket price before booking."
-    },
-    {
-      "id": "g20261216-danimilano-nightjar",
-      "date": "2026-12-16",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Dani Milano",
-      "artist": "Dani Milano",
-      "venue": "Nightjar Shoreditch",
-      "area": "Shoreditch, London",
-      "genres": [
-        "swing"
-      ],
-      "cost": "£6 cover charge",
-      "url": "https://www.barnightjar.com/shoreditch-listings/dani-milano-live",
-      "source": "Nightjar official live listings feed and event page",
-      "confidence": "confirmed",
-      "note": "1930s–40s swing with Italian standards and some originals."
-    },
-    {
-      "id": "g20270127-danimilano-nightjar",
-      "date": "2027-01-27",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Dani Milano",
-      "artist": "Dani Milano",
-      "venue": "Nightjar Shoreditch",
-      "area": "Shoreditch, London",
-      "genres": [
-        "swing"
-      ],
-      "cost": "£6 cover charge",
-      "url": "https://www.barnightjar.com/shoreditch-listings/dani-milano-duo",
-      "source": "Nightjar official live listings feed and event page",
-      "confidence": "confirmed",
-      "note": "1930s–40s swing with Italian standards and some originals."
     },
     {
       "id": "g20261220-goldeneagle-oldbarn",
@@ -1874,61 +1820,6 @@
       "source": "Official venue programme",
       "confidence": "confirmed",
       "note": "Song workshop followed by an acoustic traditional-music jam drawing on several folk traditions. Listeners welcome. Dated calendar and event header agree; recycled seasonal copy is not used as programme evidence."
-    },
-    {
-      "id": "g20270113-benmartyn-nightjar",
-      "date": "2027-01-13",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Ben Martyn",
-      "artist": "Ben Martyn",
-      "venue": "Nightjar",
-      "area": "Shoreditch, London",
-      "genres": [
-        "New Orleans / trad jazz",
-        "blues"
-      ],
-      "cost": "GBP6 cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/ben-martyn-new-orleans-jazz",
-      "source": "Nightjar official live Squarespace calendar",
-      "confidence": "confirmed",
-      "note": "Louisiana-rooted piano and vocals, spanning jazz, rhythm and blues and country; confirmed in the current venue feed. Cocktail-bar setting; drinks are additional."
-    },
-    {
-      "id": "g20270116-pinstripe-nightjar",
-      "date": "2027-01-16",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Pinstripe Suit",
-      "artist": "Pinstripe Suit",
-      "venue": "Nightjar",
-      "area": "Shoreditch, London",
-      "genres": [
-        "swing"
-      ],
-      "cost": "GBP10 cover; late set extra",
-      "url": "https://www.barnightjar.com/shoreditch-listings/pinstripe-suit-shoreditch",
-      "source": "Nightjar official live Squarespace calendar",
-      "confidence": "confirmed",
-      "note": "Live speakeasy swing, including classic repertoire and swing revival material. Main set 21:00; optional midnight late set costs extra. Cocktail-bar setting; drinks are additional."
-    },
-    {
-      "id": "g20270220-pinstripe-nightjar",
-      "date": "2027-02-20",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Pinstripe Suit",
-      "artist": "Pinstripe Suit",
-      "venue": "Nightjar",
-      "area": "Shoreditch, London",
-      "genres": [
-        "swing"
-      ],
-      "cost": "GBP10 cover; late set extra",
-      "url": "https://www.barnightjar.com/shoreditch-listings/pinstripe-suit-quartet",
-      "source": "Nightjar official live Squarespace calendar",
-      "confidence": "confirmed",
-      "note": "Live speakeasy swing, including classic repertoire and swing revival material. Main set 21:00; optional midnight late set costs extra. Cocktail-bar setting; drinks are additional."
     },
     {
       "id": "g20261220-antama-jamboree",
@@ -2190,66 +2081,6 @@
       "note": "Explicit 2027 band/date in programme revised 11 November 2026. Organiser gives dancing 20:00-23:00 and doors 19:30; check booking link for availability."
     },
     {
-      "id": "g20270104-daiprice-nightjar",
-      "date": "2027-01-04",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Dai Price with Al Dunn at Nightjar",
-      "artist": "Dai Price & Al Dunn",
-      "venue": "Nightjar",
-      "area": "Shoreditch, London",
-      "genres": [
-        "honky tonk",
-        "roots jazz",
-        "rhythm and blues"
-      ],
-      "cost": "?6 cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/dai-price-live",
-      "source": "Nightjar official calendar / live JSON",
-      "confidence": "confirmed",
-      "note": "Double bass, piano and vocals; the venue explicitly describes honky tonk, early jazz and rhythm and blues."
-    },
-    {
-      "id": "g20270108-timpenn-secondline",
-      "date": "2027-01-08",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Tim Penn & The Second Line at Nightjar",
-      "artist": "Tim Penn & The Second Line",
-      "venue": "Nightjar",
-      "area": "Shoreditch, London",
-      "genres": [
-        "New Orleans / trad jazz",
-        "blues",
-        "rhythm and blues"
-      ],
-      "cost": "?10 cover; additional late set ?6",
-      "url": "https://www.barnightjar.com/shoreditch-listings/tim-penn-the-second-line-bp9wz",
-      "source": "Nightjar official calendar / live JSON",
-      "confidence": "confirmed",
-      "note": "New Orleans piano-led roots/R&B with Louis Armstrong alongside Professor Longhair, Fats Domino and Dr John. Broader R&B programme; main set 21:00-23:00, separately charged late set 00:00-01:00."
-    },
-    {
-      "id": "g20270110-timpenn-chrisproctor",
-      "date": "2027-01-10",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Tim Penn & Chris Proctor at Nightjar",
-      "artist": "Tim Penn & Chris Proctor",
-      "venue": "Nightjar",
-      "area": "Shoreditch, London",
-      "genres": [
-        "New Orleans / trad jazz",
-        "blues",
-        "rhythm and blues"
-      ],
-      "cost": "?6 cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/tim-penn-duo-nightjar-rcjxn",
-      "source": "Nightjar official calendar / live JSON",
-      "confidence": "confirmed",
-      "note": "Piano/guitar duo spanning Jelly Roll Morton and New Orleans R&B, with gospel, soul jazz and original songs. Main set 21:00-23:00."
-    },
-    {
       "id": "g20270120-jimcausley-wassail",
       "date": "2027-01-20",
       "endDate": null,
@@ -2321,43 +2152,6 @@
       "source": "Jamboree official event + promoter ticket listing",
       "confidence": "confirmed",
       "note": "Pre-war Greek songs on folk guitar and violin with contemporary interpretations. Ticket listing confirms Wednesday 6 January 2027, resolving the malformed year-long range on the venue page. Doors 20:00; venue lists music 20:30. Under-18s welcome with an adult."
-    },
-    {
-      "id": "g20270107-louisemessenger-nightjar",
-      "date": "2027-01-07",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Louise Messenger Duo",
-      "artist": "Louise Messenger Duo",
-      "venue": "Nightjar Shoreditch",
-      "area": "Shoreditch, London",
-      "genres": [
-        "swing"
-      ],
-      "cost": "£6 music cover; drinks extra",
-      "url": "https://www.barnightjar.com/shoreditch-listings/louise-messenger-session",
-      "source": "Nightjar official calendar feed",
-      "confidence": "confirmed",
-      "note": "Classic American songbook swing influenced by Ella Fitzgerald, Keely Smith and the Boswell Sisters. Billed as a duo; a separately timed free Caroline Loftus set follows at 23:30."
-    },
-    {
-      "id": "g20270107-carolineloftus-nightjar-late",
-      "date": "2027-01-07",
-      "endDate": null,
-      "time": "23:30",
-      "title": "Caroline Loftus & Her Bellbird Boys — late set",
-      "artist": "Caroline Loftus & Her Bellbird Boys",
-      "venue": "Nightjar Shoreditch",
-      "area": "Shoreditch, London",
-      "genres": [
-        "hot jazz",
-        "swing"
-      ],
-      "cost": "Free late set; drinks extra",
-      "url": "https://www.barnightjar.com/shoreditch-listings/louise-messenger-session",
-      "source": "Nightjar official calendar feed",
-      "confidence": "confirmed",
-      "note": "Explicit 1920s–1930s hot-jazz programme, separately billed after Louise Messenger. Thursday Throwdown music 23:30–01:15; plan the late return to Surbiton."
     },
     {
       "id": "g20270109-amaraterra-jamboree",
@@ -2819,64 +2613,6 @@
       "source": "Ewan Bleach official diary",
       "confidence": "confirmed",
       "note": "An hour with the early-jazz clarinettist and his quartet, 18:30–19:30. Public booking via the artist diary."
-    },
-    {
-      "id": "g20261222-ericranzoni",
-      "date": "2026-12-22",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Eric Ranzoni at Nightjar",
-      "artist": "Eric Ranzoni",
-      "venue": "Nightjar",
-      "area": "Shoreditch, London",
-      "genres": [
-        "blues",
-        "country blues"
-      ],
-      "cost": "£6 cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/eric-ranzoni-w498p",
-      "source": "Nightjar official Shoreditch calendar",
-      "confidence": "confirmed",
-      "note": "Solo blues piano and vocals. Nightjar bills this as a Delta blues and boogie-woogie set."
-    },
-    {
-      "id": "g20261228-benmartyn",
-      "date": "2026-12-28",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Ben Martyn at Nightjar",
-      "artist": "Ben Martyn",
-      "venue": "Nightjar",
-      "area": "Shoreditch, London",
-      "genres": [
-        "rhythm and blues",
-        "blues"
-      ],
-      "cost": "£6 cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/ben-martyn-solo-blues-piano-ng7zk",
-      "source": "Nightjar official Shoreditch calendar",
-      "confidence": "confirmed",
-      "note": "Louisiana piano drawing on Fats Domino and Professor Longhair."
-    },
-    {
-      "id": "g20261230-tjjohnson",
-      "date": "2026-12-30",
-      "endDate": null,
-      "time": "21:00",
-      "title": "TJ Johnson at Nightjar",
-      "artist": "TJ Johnson",
-      "venue": "Nightjar",
-      "area": "Shoreditch, London",
-      "genres": [
-        "swing",
-        "blues",
-        "gospel"
-      ],
-      "cost": "£6 cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/tj-johnson-duo",
-      "source": "Nightjar official Shoreditch calendar",
-      "confidence": "confirmed",
-      "note": "Backroom swing and blues, with country and gospel in the repertoire."
     },
     {
       "id": "g20270122-porchesterburns",
@@ -3704,24 +3440,6 @@
       "note": "Monday afternoon trad jazz. The event card lists 13:00 and the club gives 13:30 as its usual music start. From Epsom station continue to St Margaret Drive."
     },
     {
-      "id": "g20270106-ranzoni",
-      "date": "2027-01-06",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Boogie blues and rhythm piano",
-      "artist": "Eric Ranzoni",
-      "venue": "Nightjar Shoreditch",
-      "area": "Shoreditch, London",
-      "genres": [
-        "blues"
-      ],
-      "cost": "£6 cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/eric-ranzoni-piano-duo",
-      "source": "Nightjar Shoreditch",
-      "confidence": "confirmed",
-      "note": "Blues piano and vocals from Mud Morganfield’s pianist."
-    },
-    {
       "id": "g20270518-griffinzango",
       "date": "2027-05-18",
       "endDate": null,
@@ -3813,118 +3531,6 @@
       "source": "Fox and Firkin and Cut A Shine",
       "confidence": "confirmed",
       "note": "Called festive barn dance with a live band. Event runs until 22:30."
-    },
-    {
-      "id": "g20261219-cutashinefamily",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": "13:00",
-      "title": "Festive Family Barn Dance",
-      "artist": "Cut A Shine with Mini Folk",
-      "venue": "Round Chapel",
-      "area": "Hackney, London",
-      "genres": [
-        "folk dance / ceilidh"
-      ],
-      "cost": "",
-      "url": "https://www.cutashine.co.uk/events/festive-family-barn-dance",
-      "source": "Cut A Shine event programme",
-      "confidence": "confirmed",
-      "note": "All ages, with dances taught for small children and adults. Event runs to 16:00."
-    },
-    {
-      "id": "g20261219-cutashine",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": "20:00",
-      "title": "Winter Ceilidh",
-      "artist": "Cut A Shine",
-      "venue": "Round Chapel",
-      "area": "Hackney, London",
-      "genres": [
-        "folk dance / ceilidh"
-      ],
-      "cost": "£14–£20",
-      "url": "https://www.cutashine.co.uk/events/winter-ceilidh-the-round-chapel",
-      "source": "Cut A Shine event programme",
-      "confidence": "confirmed",
-      "note": "Evening barn dance with live band and caller. Doors at 19:30 and first dances at 20:00."
-    },
-    {
-      "id": "g20270121-cutashine",
-      "date": "2027-01-21",
-      "endDate": null,
-      "time": "19:45",
-      "title": "Burns Night Ceilidh",
-      "artist": "Cut A Shine",
-      "venue": "Round Chapel",
-      "area": "Hackney, London",
-      "genres": [
-        "folk dance / ceilidh",
-        "Scottish folk"
-      ],
-      "cost": "",
-      "url": "https://www.cutashine.co.uk/events/burns-night-ceilidh-thurs-21st",
-      "source": "Cut A Shine event programme",
-      "confidence": "confirmed",
-      "note": "Scottish ceilidh with a live band and caller. Doors at 19:00 and first dances at 19:45."
-    },
-    {
-      "id": "g20270122-cutashine",
-      "date": "2027-01-22",
-      "endDate": null,
-      "time": "19:45",
-      "title": "Burns Night Ceilidh",
-      "artist": "Cut A Shine",
-      "venue": "Round Chapel",
-      "area": "Hackney, London",
-      "genres": [
-        "folk dance / ceilidh",
-        "Scottish folk"
-      ],
-      "cost": "",
-      "url": "https://www.cutashine.co.uk/events/burns-night-barn-dance-friday",
-      "source": "Cut A Shine event programme",
-      "confidence": "confirmed",
-      "note": "Scottish ceilidh with a live band and caller. Doors at 19:00 and first dances at 19:45."
-    },
-    {
-      "id": "g20270123-cutashine",
-      "date": "2027-01-23",
-      "endDate": null,
-      "time": "19:45",
-      "title": "Burns Night Ceilidh",
-      "artist": "Cut A Shine",
-      "venue": "Round Chapel",
-      "area": "Hackney, London",
-      "genres": [
-        "folk dance / ceilidh",
-        "Scottish folk"
-      ],
-      "cost": "",
-      "url": "https://www.cutashine.co.uk/events/burns-night-barn-dance-saturday-22nd-jan",
-      "source": "Cut A Shine event programme",
-      "confidence": "confirmed",
-      "note": "Scottish ceilidh with a live band and caller. Doors at 19:00 and first dances at 19:45."
-    },
-    {
-      "id": "g20270124-cutashine",
-      "date": "2027-01-24",
-      "endDate": null,
-      "time": "19:45",
-      "title": "Burns Night Ceilidh",
-      "artist": "Cut A Shine",
-      "venue": "Round Chapel",
-      "area": "Hackney, London",
-      "genres": [
-        "folk dance / ceilidh",
-        "Scottish folk"
-      ],
-      "cost": "",
-      "url": "https://www.cutashine.co.uk/events/burns-night-ceilidh-sunday-24th",
-      "source": "Cut A Shine event programme",
-      "confidence": "confirmed",
-      "note": "Scottish ceilidh with a live band and caller. Doors at 19:00 and first dances at 19:45."
     },
     {
       "id": "g20270223-martinharley",
@@ -4161,136 +3767,6 @@
       "source": "London Barndance Company",
       "confidence": "confirmed",
       "note": "Andrew Swaine calls the contra dances to live music from Box of Frogs, 20:00–23:00."
-    },
-    {
-      "id": "g20270124-dai-nightjar",
-      "date": "2027-01-24",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Dai Price at Nightjar",
-      "artist": "Dai Price",
-      "venue": "Nightjar Shoreditch",
-      "area": "Shoreditch, London",
-      "genres": [
-        "rhythm and blues"
-      ],
-      "cost": "£6 cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/dai-price-session",
-      "source": "Nightjar Shoreditch",
-      "confidence": "confirmed",
-      "note": "New Orleans rhythm and blues vocals from the singer of Dai and the Ramblers."
-    },
-    {
-      "id": "g20270203-eric-nightjar",
-      "date": "2027-02-03",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Eric Ranzoni at Nightjar",
-      "artist": "Eric Ranzoni",
-      "venue": "Nightjar Shoreditch",
-      "area": "Shoreditch, London",
-      "genres": [
-        "blues"
-      ],
-      "cost": "£6 cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/eric-ranzoni-session",
-      "source": "Nightjar Shoreditch",
-      "confidence": "confirmed",
-      "note": "Solo blues and boogie-woogie piano with vocals."
-    },
-    {
-      "id": "g20270205-the-nightjar",
-      "date": "2027-02-05",
-      "endDate": null,
-      "time": "21:00",
-      "title": "The Fallen Heroes at Nightjar",
-      "artist": "The Fallen Heroes",
-      "venue": "Nightjar Shoreditch",
-      "area": "Shoreditch, London",
-      "genres": [
-        "New Orleans / trad jazz",
-        "swing"
-      ],
-      "cost": "£10 cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/the-fallen-heroes-quartet",
-      "source": "Nightjar Shoreditch",
-      "confidence": "confirmed",
-      "note": "The Martyn brothers bring their New Orleans band to Shoreditch. The midnight set has a separate cover."
-    },
-    {
-      "id": "g20270303-eric-nightjar",
-      "date": "2027-03-03",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Eric Ranzoni at Nightjar",
-      "artist": "Eric Ranzoni",
-      "venue": "Nightjar Shoreditch",
-      "area": "Shoreditch, London",
-      "genres": [
-        "blues"
-      ],
-      "cost": "£6 cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/eric-ranzoni-live",
-      "source": "Nightjar Shoreditch",
-      "confidence": "confirmed",
-      "note": "Solo boogie-woogie and blues piano from Mud Morganfield’s pianist."
-    },
-    {
-      "id": "g20270305-tim-nightjar",
-      "date": "2027-03-05",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Tim Penn & The Second Line at Nightjar",
-      "artist": "Tim Penn & The Second Line",
-      "venue": "Nightjar Shoreditch",
-      "area": "Shoreditch, London",
-      "genres": [
-        "rhythm and blues",
-        "blues"
-      ],
-      "cost": "£10 cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/tim-penn-the-second-line-live",
-      "source": "Nightjar Shoreditch",
-      "confidence": "confirmed",
-      "note": "Piano-led band playing Professor Longhair, Fats Domino and Allen Toussaint alongside Penn’s own tunes. Midnight set charged separately."
-    },
-    {
-      "id": "g20270310-ben-nightjar",
-      "date": "2027-03-10",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Ben Martyn at Nightjar",
-      "artist": "Ben Martyn",
-      "venue": "Nightjar Shoreditch",
-      "area": "Shoreditch, London",
-      "genres": [
-        "roots jazz",
-        "rhythm and blues"
-      ],
-      "cost": "£6 cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/ben-martyn-solo",
-      "source": "Nightjar Shoreditch",
-      "confidence": "confirmed",
-      "note": "The Fallen Heroes musician explores Louisiana jazz and rhythm and blues."
-    },
-    {
-      "id": "g20270314-tim-nightjar",
-      "date": "2027-03-14",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Tim Penn & Chris Proctor at Nightjar",
-      "artist": "Tim Penn & Chris Proctor",
-      "venue": "Nightjar Shoreditch",
-      "area": "Shoreditch, London",
-      "genres": [
-        "blues",
-        "rhythm and blues"
-      ],
-      "cost": "£6 cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/tim-penn-duo-shoreditch",
-      "source": "Nightjar Shoreditch",
-      "confidence": "confirmed",
-      "note": "Piano and guitar duo with repertoire ranging from Jelly Roll Morton to Professor Longhair."
     },
     {
       "id": "g20261221-ansususo",
@@ -7157,25 +6633,6 @@
       "note": "A local night of 1950s New Orleans R&B with Dai Price, Al Dunn and a horn section. Doors 19:00. The venue lists tickets as coming soon."
     },
     {
-      "id": "g20270123-kittyburns",
-      "date": "2027-01-23",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Kitty Whitelaw’s Vintage All Stars Burns Night Special",
-      "artist": "Kitty Whitelaw, Curtis Volp and Magnus Pickering",
-      "venue": "Nightjar Shoreditch",
-      "area": "Shoreditch, London",
-      "genres": [
-        "Scottish folk",
-        "swing"
-      ],
-      "cost": "£10 music cover, late set extra",
-      "url": "https://www.barnightjar.com/shoreditch-listings/kitty-whitelaw-trio-burns-night",
-      "source": "Nightjar Shoreditch",
-      "confidence": "confirmed",
-      "note": "Burns Night trio with voice, guitar and trumpet. Scottish songs including Loch Lomond and Auld Lang Syne share the set with vintage swing."
-    },
-    {
       "id": "g20270124-theweaving",
       "date": "2027-01-24",
       "endDate": null,
@@ -8381,12 +7838,6 @@
       "note": "Premier London gypsy-jazz venue. Calendar now paginates through Dec 2026 via ?query-e166816d-page=2..5 — Boheme Hot Club 5 Sep and Biscuit Town 28 Nov added, La Bouche 19 Sep upgraded to confirmed, monthly first-Tuesday NO jam tracked (4 Aug row). Re-scrape monthly."
     },
     {
-      "name": "Vortex Jazz Club — 'Gypsy Jazz Monthly'",
-      "venue": "Dalston, London",
-      "url": "https://www.vortexjazz.co.uk/series/gypsyjazz/",
-      "note": "Dormant: Jul–Oct 2026 programme is all contemporary/free-improv, no gypsy or trad nights; series page still a 2014–2019 archive. Check monthly."
-    },
-    {
       "name": "Crazy Coqs / Brasserie Zedel",
       "venue": "Soho, London",
       "url": "https://www.brasseriezedel.com/calendar/",
@@ -8411,22 +7862,10 @@
       "note": "Show page live (title + video) but still no JSON-LD startDate — re-checked 19 Jul, not on sale yet. mattholborn.com is JS-only. Watch for the date drop."
     },
     {
-      "name": "The Hum — gypsy-jazz hub",
-      "venue": "Stoke Newington, London",
-      "url": "https://www.eventbrite.co.uk/o/the-hum-108764290631",
-      "note": "Weekly 'Midnight in Paris' is still live through its final published occurrence on 8 Sep 2026 (now on the main list), but no later autumn renewal or Gypsy Jazz Icons date is visible. Recheck the organiser profile next run."
-    },
-    {
       "name": "Boisdale (Belgravia & Canary Wharf)",
       "venue": "London",
       "url": "https://boisdaletickets.co.uk/",
       "note": "Full Jul–Dec diary (~486 items) retrieved via Chrome-UA curl: overwhelmingly soul/funk/reggae/tribute. In-genre finds captured (de Graaf 1 Sep + 11 Nov, Long Lost Frets Dec lunch residency). Listing page has no times/prices — use the /p/ event pages."
-    },
-    {
-      "name": "Nightjar",
-      "venue": "Shoreditch, London",
-      "url": "https://www.barnightjar.com/shoreditch-listings",
-      "note": "7 November 2026: checked current Shoreditch JSON upcoming array against held rows and private-hire dates. Added Dani Milano November 18/December 16/January 27 and Juke Joint Four November 20. Recheck reusable event slugs for changed bills; do not generate recurrences or include private hires."
     },
     {
       "name": "Shirt Tail Stompers — Sunday residency",

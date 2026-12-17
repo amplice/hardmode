@@ -85,7 +85,8 @@
     "rock, punk, metal, indie, electronic, DJ nights, tribute acts",
     "generic open-mic nights",
     "Whelan's Kingston traditional Irish session and exact recurring variants; user says the music was meh, so never include it, but use it as a negative quality comparator for weak nearby pub Irish sessions",
-    "anything with no confirmed specific date, or evidence of a stale prior-year listing"
+    "anything with no confirmed specific date, or evidence of a stale prior-year listing",
+    "Exclude all events physically in the London Borough of Hackney, including Round Chapel, Cafe OTO and Nightjar Shoreditch, even for priority acts. Check the venue postcode for border locations. Keep these acts elsewhere."
   ],
   "scope": {
     "core": "Greater London, prioritising what is easy from Surbiton (SW London: Surbiton, Kingston, Wimbledon, Richmond, Twickenham, Barnes, Putney; and central London via Waterloo).",

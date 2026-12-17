@@ -4,88 +4,192 @@
     {
       "name": "Ewan Bleach",
       "priority": "always-include",
-      "genres": ["hot jazz", "New Orleans / trad jazz", "swing"],
+      "genres": [
+        "hot jazz",
+        "New Orleans / trad jazz",
+        "swing"
+      ],
       "url": "https://www.ewanbleach.com/gigs",
-      "secondaryUrls": ["https://www.ewanbleach.com/","https://www.ewanbleach.com/events","https://www.ewanbleach.com/events?format=json","https://ewan-bleach-xdz4.squarespace.com/events","https://www.songkick.com/artists/4541743-ewan-bleach","https://www.ents24.com/uk/tour-dates/ewan-bleach","https://wegottickets.com/Ewanbleachmusic/","https://wegottickets.com/location/1774","https://www.tjjohnson.co.uk/gigs"],
-      "instagramHandles": ["ewanbleach"],
-      "instagramSearchQueries": ["Ewan Bleach Instagram gigs", "site:instagram.com/p ewanbleach Ewan Bleach gig", "Ewan Bleach Cable Street Rag Band Instagram", "Ewan Bleach Fleeting Paradise Orchestra gigs"],
+      "secondaryUrls": [
+        "https://www.ewanbleach.com/",
+        "https://www.ewanbleach.com/events",
+        "https://www.ewanbleach.com/events?format=json",
+        "https://ewan-bleach-xdz4.squarespace.com/events",
+        "https://www.songkick.com/artists/4541743-ewan-bleach",
+        "https://www.ents24.com/uk/tour-dates/ewan-bleach",
+        "https://wegottickets.com/Ewanbleachmusic/",
+        "https://wegottickets.com/location/1774",
+        "https://www.tjjohnson.co.uk/gigs"
+      ],
+      "instagramHandles": [
+        "ewanbleach"
+      ],
+      "instagramSearchQueries": [
+        "Ewan Bleach Instagram gigs",
+        "site:instagram.com/p ewanbleach Ewan Bleach gig",
+        "Ewan Bleach Cable Street Rag Band Instagram",
+        "Ewan Bleach Fleeting Paradise Orchestra gigs"
+      ],
       "crawlRule": "Read /gigs and the /events calendar and JSON feed. Cross-check @ewanbleach, Jamboree, Green Note, Songkick, Ents24, DICE and ticket pages. Search TJ Johnson’s diary and the full Spice of Life lunch line-ups for Ewan on reeds, even when another band leads the bill.",
       "includeRule": "Always include public future Ewan Bleach gigs, including solo dates, Cable Street Rag Band, Fleeting Paradise Orchestra, Ewan-led lunches/residencies and strong collaborations. If the style is outside the radar (e.g. Turkish classical), include only when Ewan is a named performer and label it clearly."
     },
     {
       "name": "Doolally Tap",
       "priority": "always-include",
-      "genres": ["New Orleans / trad jazz", "hot jazz", "swing"],
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz",
+        "swing"
+      ],
       "url": "https://www.doolallytap.net/upcoming-gigs",
-      "secondaryUrls": ["https://www.doolallytap.net/"],
-      "instagramHandles": ["doolallytapjazz"],
-      "instagramSearchQueries": ["Doolally Tap Instagram gigs", "Doolally Tap upcoming gigs London"],
+      "secondaryUrls": [
+        "https://www.doolallytap.net/"
+      ],
+      "instagramHandles": [
+        "doolallytapjazz"
+      ],
+      "instagramSearchQueries": [
+        "Doolally Tap Instagram gigs",
+        "Doolally Tap upcoming gigs London"
+      ],
       "crawlRule": "Crawl the official upcoming-gigs page every run and also check @doolallytapjazz, SwingdanceUK, venue pages and ticket pages for new or changed dates.",
       "includeRule": "Always include public future Doolally Tap gigs. User saw them and says they were great; treat them as a strong positive quality comparator for 1920s New Orleans/hot-jazz/jug-band style listings."
     },
     {
       "name": "Clay Bottom Jug Busters",
       "priority": "always-include-london",
-      "genres": ["jug band", "old-time", "skiffle", "hot jazz"],
+      "genres": [
+        "jug band",
+        "old-time",
+        "skiffle",
+        "hot jazz"
+      ],
       "url": "https://www.joestrouzer.com/clay-bottom-jug-busters",
-      "secondaryUrls": ["https://www.facebook.com/jugbusters/", "https://www.instagram.com/jugbusters/", "https://www.eventbrite.co.uk/d/united-kingdom--london/clay-bottom-jug-busters/", "https://wegottickets.com/"],
-      "instagramHandles": ["jugbusters"],
-      "instagramSearchQueries": ["Clay Bottom Jug Busters London Instagram", "site:instagram.com/p jugbusters Clay Bottom Jug Busters London", "Clay Bottom Jug Busters London gig"],
+      "secondaryUrls": [
+        "https://www.facebook.com/jugbusters/",
+        "https://www.instagram.com/jugbusters/",
+        "https://www.eventbrite.co.uk/d/united-kingdom--london/clay-bottom-jug-busters/",
+        "https://wegottickets.com/"
+      ],
+      "instagramHandles": [
+        "jugbusters"
+      ],
+      "instagramSearchQueries": [
+        "Clay Bottom Jug Busters London Instagram",
+        "site:instagram.com/p jugbusters Clay Bottom Jug Busters London",
+        "Clay Bottom Jug Busters London gig"
+      ],
       "crawlRule": "Search their Instagram @jugbusters, Facebook page, Joe Strouzer page, Eventbrite, WeGotTickets and broad web for London/South-East dates every run. Bristol/Somerset dates are useful context but should not flood the main radar unless travel is explicitly worthwhile.",
       "includeRule": "Always include public future London/South-East Clay Bottom Jug Busters gigs. Treat them as a strong positive comparator for Memphis jug band, hokum, old blues, skiffle and danceable pre-war roots listings."
     },
     {
       "name": "Tuba Skinny",
       "priority": "always-include-uk",
-      "genres": ["New Orleans / trad jazz", "hot jazz", "swing"],
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz",
+        "swing"
+      ],
       "url": "https://tubaskinny.com/new-events",
-      "secondaryUrls": ["https://tubaskinny.com/", "https://www.ronniescotts.co.uk/find-a-show/tuba-skinny", "https://www.songkick.com/artists/2903866-tuba-skinny", "https://www.ents24.com/uk/tour-dates/tuba-skinny"],
+      "secondaryUrls": [
+        "https://tubaskinny.com/",
+        "https://www.ronniescotts.co.uk/find-a-show/tuba-skinny",
+        "https://www.songkick.com/artists/2903866-tuba-skinny",
+        "https://www.ents24.com/uk/tour-dates/tuba-skinny"
+      ],
       "instagramHandles": [],
-      "instagramSearchQueries": ["Tuba Skinny Instagram UK tour", "Tuba Skinny London Ronnie Scott's 2026", "Tuba Skinny UK tour dates"],
+      "instagramSearchQueries": [
+        "Tuba Skinny Instagram UK tour",
+        "Tuba Skinny London Ronnie Scott's 2026",
+        "Tuba Skinny UK tour dates"
+      ],
       "crawlRule": "Crawl Tuba Skinny's official schedule every run and cross-check Ronnie Scott's, Songkick, Ents24, Bandsintown-powered pages and venue/ticket pages for UK/London dates. Search social/Instagram but do not configure a handle until verified.",
       "includeRule": "Always include public future London/South-East/UK Tuba Skinny gigs. They are a top positive comparator for New Orleans traditional jazz, early jazz, ragtime, blues and swing."
     },
     {
       "name": "The FoBo Jug Band",
       "priority": "priority-watch",
-      "genres": ["jug band", "old-time", "skiffle"],
+      "genres": [
+        "jug band",
+        "old-time",
+        "skiffle"
+      ],
       "url": "https://www.fobojugband.com/",
-      "secondaryUrls": ["https://www.greennote.co.uk/", "https://www.songkick.com/artists/5572518"],
+      "secondaryUrls": [
+        "https://www.greennote.co.uk/",
+        "https://www.songkick.com/artists/5572518"
+      ],
       "instagramHandles": [],
-      "instagramSearchQueries": ["FoBo Jug Band Instagram", "FoBo Jug Band London gigs", "site:greennote.co.uk FoBo Jug Band"],
+      "instagramSearchQueries": [
+        "FoBo Jug Band Instagram",
+        "FoBo Jug Band London gigs",
+        "site:greennote.co.uk FoBo Jug Band"
+      ],
       "crawlRule": "Search official site/social, Green Note, Folk and Honey, Data Thistle, ticketing and broad web for London/South-East dates every run.",
       "includeRule": "Priority-watch act. User says they are pretty good; include London/South-East public gigs unless the listing is vague or stale. Positive comparator for ragtime country-blues and jug-band listings."
     },
     {
       "name": "The Shirt Tail Stompers",
       "priority": "priority-watch",
-      "genres": ["swing", "hot jazz", "New Orleans / trad jazz"],
+      "genres": [
+        "swing",
+        "hot jazz",
+        "New Orleans / trad jazz"
+      ],
       "url": "https://www.shirttailstompers.com/",
-      "secondaryUrls": ["https://www.greennote.co.uk/production/shirt-tail-stompers/", "https://www.facebook.com/shirttailstompers/"],
+      "secondaryUrls": [
+        "https://www.greennote.co.uk/production/shirt-tail-stompers/",
+        "https://www.facebook.com/shirttailstompers/"
+      ],
       "instagramHandles": [],
-      "instagramSearchQueries": ["Shirt Tail Stompers Instagram gigs", "Shirt Tail Stompers London gigs", "site:greennote.co.uk Shirt Tail Stompers"],
+      "instagramSearchQueries": [
+        "Shirt Tail Stompers Instagram gigs",
+        "Shirt Tail Stompers London gigs",
+        "site:greennote.co.uk Shirt Tail Stompers"
+      ],
       "crawlRule": "Check official site, Green Note, Facebook/social, swing-dance listings, ticketing and broad web for London/South-East dates.",
       "includeRule": "Priority-watch act. User says they are pretty good; include public London/South-East gigs, especially danceable hot jazz, Harlem swing and 1920s-40s live-band swing."
     },
     {
       "name": "Dom Glynn & His Sunday Best",
       "priority": "priority-watch",
-      "genres": ["honky tonk", "old-school country"],
+      "genres": [
+        "honky tonk",
+        "old-school country"
+      ],
       "url": "https://www.domglynn.com/live",
-      "secondaryUrls": ["https://www.greennote.co.uk/production/dom-glynn/", "https://talentbanq.com/artist/dom-glynn-his-sunday-best/"],
+      "secondaryUrls": [
+        "https://www.greennote.co.uk/production/dom-glynn/",
+        "https://talentbanq.com/artist/dom-glynn-his-sunday-best/"
+      ],
       "instagramHandles": [],
-      "instagramSearchQueries": ["Dom Glynn His Sunday Best Instagram gigs", "Dom Glynn His Sunday Best London gigs", "Dom Glynn honky tonk London"],
+      "instagramSearchQueries": [
+        "Dom Glynn His Sunday Best Instagram gigs",
+        "Dom Glynn His Sunday Best London gigs",
+        "Dom Glynn honky tonk London"
+      ],
       "crawlRule": "Check Dom Glynn's official live page, Green Note, Talentbanq, Hootananny/Dukes/Spiritual Bar style venue pages, ticketing and social search.",
       "includeRule": "Priority-watch act. User says they are great; include public London/South-East/UK gigs. Strong positive comparator for honky-tonk and pre-1970s classic country."
     },
     {
       "name": "The Basin Street Brawlers",
       "priority": "priority-watch",
-      "genres": ["hot jazz", "New Orleans / trad jazz", "swing"],
+      "genres": [
+        "hot jazz",
+        "New Orleans / trad jazz",
+        "swing"
+      ],
       "url": "https://www.basinstreetbrawlers.com/",
-      "secondaryUrls": ["https://www.ronniescotts.co.uk/find-a-show/sunday-live-music-sessions-basin-street-brawlers", "https://www.barnightjar.com/shoreditch-listings/the-basin-street-brawlers-quartet"],
+      "secondaryUrls": [
+        "https://www.ronniescotts.co.uk/find-a-show/sunday-live-music-sessions-basin-street-brawlers",
+        "https://www.barnightjar.com/shoreditch-listings/the-basin-street-brawlers-quartet"
+      ],
       "instagramHandles": [],
-      "instagramSearchQueries": ["Basin Street Brawlers Instagram gigs", "Basin Street Brawlers London gigs", "Basin Street Brawlers Ewan Bleach"],
+      "instagramSearchQueries": [
+        "Basin Street Brawlers Instagram gigs",
+        "Basin Street Brawlers London gigs",
+        "Basin Street Brawlers Ewan Bleach"
+      ],
       "note": "Checked 8 Oct 2026: the nominal basinstreetbrawlers.com artist domain currently serves unrelated casino content. Do not treat it as artist authority or follow its promotions; use named venue/ticket listings and verified social profiles.",
       "crawlRule": "Check official site, Ronnie Scott's, Nightjar, Ents24, Skiddle, swing/jazz listings and social search for London/South-East dates.",
       "includeRule": "Priority-watch act. User says yes, and notes Ewan Bleach is/was in the band. Include public London/South-East gigs and use as a strong hot-jazz comparator."
@@ -93,22 +197,39 @@
     {
       "name": "Dunajska Kapelye",
       "priority": "priority-watch-outer-edge",
-      "genres": ["Balkan / klezmer", "gypsy jazz"],
+      "genres": [
+        "Balkan / klezmer",
+        "gypsy jazz"
+      ],
       "url": "https://www.ents24.com/uk/tour-dates/dunajska-kapelye",
-      "secondaryUrls": ["https://dice.fm/artist/dunajska-kapelye-py8ky", "https://www.greennote.co.uk/"],
+      "secondaryUrls": [
+        "https://dice.fm/artist/dunajska-kapelye-py8ky",
+        "https://www.greennote.co.uk/"
+      ],
       "instagramHandles": [],
-      "instagramSearchQueries": ["Dunajska Kapelye Instagram gigs", "Dunajska Kapelye London Green Note Vortex"],
+      "instagramSearchQueries": [
+        "Dunajska Kapelye Instagram gigs",
+        "Dunajska Kapelye London Green Note Vortex"
+      ],
       "crawlRule": "Check Ents24, DICE, Green Note, Vortex, Jamboree and social search for London dates.",
       "includeRule": "Priority-watch outer-edge act. User says yes. Include London/South-East gigs when Balkan/klezmer/gypsy-jazz live-band energy is central."
     },
     {
       "name": "Tropanka",
       "priority": "priority-watch-outer-edge",
-      "genres": ["Balkan / klezmer"],
+      "genres": [
+        "Balkan / klezmer"
+      ],
       "url": "https://folkandroots.co.uk/tropanka/",
-      "secondaryUrls": ["https://www.greennote.co.uk/production/folk-and-roots-presents-tropanka/"],
+      "secondaryUrls": [
+        "https://www.greennote.co.uk/production/folk-and-roots-presents-tropanka/"
+      ],
       "instagramHandles": [],
-      "instagramSearchQueries": ["Tropanka band Instagram gigs", "Tropanka Green Note London", "Tropanka Balkan Klezmer London gig"],
+      "instagramSearchQueries": [
+        "Tropanka band Instagram gigs",
+        "Tropanka Green Note London",
+        "Tropanka Balkan Klezmer London gig"
+      ],
       "crawlRule": "Check Folk and Roots, Green Note, Balkan/klezmer listings, ticketing and social search for London/South-East dates.",
       "includeRule": "Priority-watch outer-edge act. User says yes. Include London/South-East gigs when Eastern European/Balkan/klezmer live-band dance energy is central."
     }
@@ -119,9 +240,14 @@
       "area": "King's Cross, London",
       "priority": "highest",
       "url": "https://www.jamboreevenue.co.uk/upcoming-events/",
-      "secondaryUrls": ["https://wegottickets.com/JamboreeVenue"],
+      "secondaryUrls": [
+        "https://wegottickets.com/JamboreeVenue"
+      ],
       "instagramHandles": [],
-      "instagramSearchQueries": ["Jamboree Kings Cross Instagram live music", "site:instagram.com JamboreeVenue Jamboree Kings Cross"],
+      "instagramSearchQueries": [
+        "Jamboree Kings Cross Instagram live music",
+        "site:instagram.com JamboreeVenue Jamboree Kings Cross"
+      ],
       "crawlRule": "Crawl the official events and upcoming-events pages plus both pagination forms (/events/page/N/ and /upcoming-events/?pno=N) every run; use WeGotTickets as secondary confirmation. If direct requests return 406, use indexed official event pages and /events/artist/london-events/ for the individually dated Prospective Collective roster. Cached pagination can show different horizons; confirm each date rather than trusting page position.",
       "includeRule": "Low threshold: swing, cajun, trad jazz, old-time, jug band, Ewan Bleach/TJ Johnson/Cable Street style dates and strong one-off roots nights should normally be included."
     },
@@ -130,9 +256,16 @@
       "area": "Surbiton",
       "priority": "highest-local",
       "url": "https://www.lambsurbiton.co.uk/live-music-surbiton",
-      "secondaryUrls": ["https://www.facebook.com/thelambsurbiton/events"],
-      "instagramHandles": ["lamb_surbiton"],
-      "instagramSearchQueries": ["The Lamb Surbiton Instagram live music", "site:instagram.com/p lamb_surbiton live music Surbiton"],
+      "secondaryUrls": [
+        "https://www.facebook.com/thelambsurbiton/events"
+      ],
+      "instagramHandles": [
+        "lamb_surbiton"
+      ],
+      "instagramSearchQueries": [
+        "The Lamb Surbiton Instagram live music",
+        "site:instagram.com/p lamb_surbiton live music Surbiton"
+      ],
       "crawlRule": "Run the authenticated Facebook collector every time and treat the page's Upcoming Events list as the best forward programme; also check Instagram for flyer-only additions and the site for standing information.",
       "includeRule": "Very low threshold because it is hyper-local. Include almost any future live music, especially folk, trad Irish, country, old-time, swing, jazz and daytime/Sunday sessions. Skip generic DJ or private-party posts."
     },
@@ -141,9 +274,16 @@
       "area": "Camden, London",
       "priority": "high-genre",
       "url": "https://greennote.co.uk/events/",
-      "secondaryUrls": ["https://wegottickets.com/location/480"],
-      "instagramHandles": ["greennotemusic"],
-      "instagramSearchQueries": ["Green Note Camden Instagram folk roots gigs", "site:instagram.com/p greennotemusic Green Note gig"],
+      "secondaryUrls": [
+        "https://wegottickets.com/location/480"
+      ],
+      "instagramHandles": [
+        "greennotemusic"
+      ],
+      "instagramSearchQueries": [
+        "Green Note Camden Instagram folk roots gigs",
+        "site:instagram.com/p greennotemusic Green Note gig"
+      ],
       "crawlRule": "Crawl the official listings and check Instagram for new announcements or late additions.",
       "includeRule": "Medium-low threshold for folk, old-time, cajun, old-school country, gypsy jazz and high-quality roots nights; skip generic singer-songwriter listings unless clearly strong."
     },
@@ -152,22 +292,18 @@
       "area": "King's Cross, London",
       "priority": "high-genre",
       "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
-      "secondaryUrls": ["https://theharrisonpub.com/kings-cross-venue-gigs-live-music-comedy/"],
-      "instagramHandles": ["harrisonpub"],
-      "instagramSearchQueries": ["The Harrison Kings Cross Instagram folk roots gigs", "site:instagram.com/p harrisonpub folk gig Harrison"],
+      "secondaryUrls": [
+        "https://theharrisonpub.com/kings-cross-venue-gigs-live-music-comedy/"
+      ],
+      "instagramHandles": [
+        "harrisonpub"
+      ],
+      "instagramSearchQueries": [
+        "The Harrison Kings Cross Instagram folk roots gigs",
+        "site:instagram.com/p harrisonpub folk gig Harrison"
+      ],
       "crawlRule": "Check the venue listings and Instagram every run; do not limit this to the dormant cajun jam note. Reconcile cancellations and replacements against live HTML and linked LIVE IT tickets; cached detail pages can retain previous-year dates. Music time may differ from the venue calendar doors time.",
       "includeRule": "Medium threshold: include trad/folk/roots, cajun/old-time/singarounds and unusually good date-night folk bookings; skip comedy-only and ordinary singer-songwriter nights."
-    },
-    {
-      "name": "Nightjar",
-      "area": "Shoreditch, London",
-      "priority": "high-genre",
-      "url": "https://www.barnightjar.com/shoreditch-listings",
-      "secondaryUrls": ["https://www.barnightjar.com/carnaby-closure"],
-      "instagramHandles": [],
-      "instagramSearchQueries": ["Nightjar London Instagram live jazz swing", "site:instagram.com Nightjar London jazz"],
-      "crawlRule": "Use the Shoreditch Squarespace ?format=json feed. Carnaby is closed, so do not crawl its former listings; Instagram handle should be verified before adding as a configured profile.",
-      "includeRule": "Medium threshold: include hot jazz, swing, New Orleans/trad jazz and clearly vintage acts; filter Latin, soul, funk, modern jazz and generic cocktail-bar listings."
     },
     {
       "name": "Café Bohème",
@@ -185,9 +321,14 @@
       "area": "Soho, London",
       "priority": "high-daytime",
       "url": "https://www.spiceoflifesoho.com/events/",
-      "secondaryUrls": ["https://www.thejazzguide.co.uk/venues/listing/spice-of-life-jazz-club-soho-london"],
+      "secondaryUrls": [
+        "https://www.thejazzguide.co.uk/venues/listing/spice-of-life-jazz-club-soho-london"
+      ],
       "instagramHandles": [],
-      "instagramSearchQueries": ["Spice of Life Soho Instagram jazz lunch", "Spice of Life Monday jazz lunch Soho"],
+      "instagramSearchQueries": [
+        "Spice of Life Soho Instagram jazz lunch",
+        "Spice of Life Monday jazz lunch Soho"
+      ],
       "crawlRule": "Check the official events page and the Jazz Guide lunch programme. Open each dated record for the full line-up, entry price and music time. Check especially for Ewan Bleach as a sideman.",
       "includeRule": "Low threshold for daytime jazz plus clearly relevant Americana, roots, country, folk, skiffle, jug-band, swing and trad/New Orleans bills. Skip comedy, indie, generic open jams and modern/fusion nights without a strong requested-genre connection."
     },
@@ -196,9 +337,16 @@
       "area": "Kingston",
       "priority": "highest-local",
       "url": "https://www.ramjamrecords.co.uk/events",
-      "secondaryUrls": ["https://www.tickettailor.com/events/ramjamrecords"],
-      "instagramHandles": ["ram_jam_records"],
-      "instagramSearchQueries": ["Ram Jam Records Kingston Instagram jazz blues gigs", "site:instagram.com/p ram_jam_records Ram Jam Records Kingston"],
+      "secondaryUrls": [
+        "https://www.tickettailor.com/events/ramjamrecords"
+      ],
+      "instagramHandles": [
+        "ram_jam_records"
+      ],
+      "instagramSearchQueries": [
+        "Ram Jam Records Kingston Instagram jazz blues gigs",
+        "site:instagram.com/p ram_jam_records Ram Jam Records Kingston"
+      ],
       "crawlRule": "Use Squarespace month JSON feeds (/events?month=Month-YYYY&format=json) and per-event ?format=json; check Instagram for replacements and late changes.",
       "includeRule": "Low threshold because it is local. Include explicit jazz, blues, swing, New Orleans, roots and interesting daytime music; skip indie-rock, metal, DJ nights and weak genre fits."
     },
@@ -207,9 +355,17 @@
       "area": "Twickenham",
       "priority": "high-local-genre",
       "url": "https://www.twickfolk.co.uk/events/",
-      "secondaryUrls": ["https://wegottickets.com/twickfolk/", "https://www.cabbagepatch.co.uk/whats-on/"],
-      "instagramHandles": ["twickfolk"],
-      "instagramSearchQueries": ["TwickFolk Cabbage Patch Instagram", "site:instagram.com/p twickfolk TwickFolk"],
+      "secondaryUrls": [
+        "https://wegottickets.com/twickfolk/",
+        "https://www.cabbagepatch.co.uk/whats-on/"
+      ],
+      "instagramHandles": [
+        "twickfolk"
+      ],
+      "instagramSearchQueries": [
+        "TwickFolk Cabbage Patch Instagram",
+        "site:instagram.com/p twickfolk TwickFolk"
+      ],
       "crawlRule": "Check TwickFolk, WeGotTickets, The Cabbage Patch and Instagram every run.",
       "includeRule": "Low threshold for participatory folk, singarounds, trad and strong roots artists; Twickenham is easy enough to include most in-genre Sundays."
     },
@@ -219,8 +375,13 @@
       "priority": "medium-high-genre",
       "url": "https://magicgardenpub.com/",
       "secondaryUrls": [],
-      "instagramHandles": ["magic_pub"],
-      "instagramSearchQueries": ["Magic Garden Battersea Instagram live music", "site:instagram.com/p magic_pub Magic Garden Battersea"],
+      "instagramHandles": [
+        "magic_pub"
+      ],
+      "instagramSearchQueries": [
+        "Magic Garden Battersea Instagram live music",
+        "site:instagram.com/p magic_pub Magic Garden Battersea"
+      ],
       "crawlRule": "Use the official WordPress Tribe REST feed (/wp-json/tribe/events/v1/events?start_date=YYYY-MM-DD&per_page=50), then check the site and Instagram for late additions.",
       "includeRule": "Medium threshold: include cajun, klezmer, Balkan brass, swing, folk, New Orleans, old-time and strong world-roots nights; skip DJ/club nights and ordinary reggae/funk unless unusually relevant."
     },
@@ -229,9 +390,15 @@
       "area": "Epsom, Surrey",
       "priority": "high-daytime-local",
       "url": "https://www.thejazzguide.co.uk/venues/listing/epsom-hot-jazz-club-new-venue",
-      "secondaryUrls": ["https://epsomandewell.u3asite.uk/u3a_groups/jazz-group/","https://www.thejakelegjugband.com/upcoming-gigs"],
+      "secondaryUrls": [
+        "https://epsomandewell.u3asite.uk/u3a_groups/jazz-group/",
+        "https://www.thejakelegjugband.com/upcoming-gigs"
+      ],
       "instagramHandles": [],
-      "instagramSearchQueries": ["Epsom Hot Jazz Club Instagram", "Epsom Hot Jazz Club Monday jazz 2027"],
+      "instagramSearchQueries": [
+        "Epsom Hot Jazz Club Instagram",
+        "Epsom Hot Jazz Club Monday jazz 2027"
+      ],
       "crawlRule": "Check The Jazz Guide, web search and the host’s individual u3a event pages. Verify the printed year, member and public prices, and distinguish the hall opening time from the music. Cross-check longer-range dates in artist diaries.",
       "includeRule": "Monday-afternoon trad jazz is close to Surbiton by bus. Use a low threshold for dated public performances."
     },
@@ -240,9 +407,16 @@
       "area": "Great Bookham, Surrey",
       "priority": "high-daytime-local",
       "url": "https://www.thejazzguide.co.uk/venues/listing/old-barn-hall",
-      "secondaryUrls": ["https://www.gejb.co.uk/bookings-1","https://www.thejakelegjugband.com/upcoming-gigs","https://warrenjamesguitar.com/tour-dates/"],
+      "secondaryUrls": [
+        "https://www.gejb.co.uk/bookings-1",
+        "https://www.thejakelegjugband.com/upcoming-gigs",
+        "https://warrenjamesguitar.com/tour-dates/"
+      ],
       "instagramHandles": [],
-      "instagramSearchQueries": ["Old Barn Bookham Jazz Club Instagram", "Old Barn Hall Bookham trad jazz 2027"],
+      "instagramSearchQueries": [
+        "Old Barn Bookham Jazz Club Instagram",
+        "Old Barn Hall Bookham trad jazz 2027"
+      ],
       "crawlRule": "Check The Jazz Guide and web search, then compare individual Sundays with the Golden Eagle, Jake Leg and Warren James diaries. Read the year heading and check for special line-ups or changes. Never infer dates from the weekly pattern.",
       "includeRule": "Low threshold because Sunday-lunch trad jazz with dancing is exactly in scope and reachable from Surbiton."
     },
@@ -253,7 +427,10 @@
       "url": "https://irishculturalcentre.co.uk/whats-on/",
       "secondaryUrls": [],
       "instagramHandles": [],
-      "instagramSearchQueries": ["Irish Cultural Centre Hammersmith traditional music Instagram", "Irish Cultural Centre Hammersmith trad Irish gig 2026"],
+      "instagramSearchQueries": [
+        "Irish Cultural Centre Hammersmith traditional music Instagram",
+        "Irish Cultural Centre Hammersmith trad Irish gig 2026"
+      ],
       "crawlRule": "Crawl the official what's-on page every run; it is authoritative and date-rich for Irish music. Use social/search for late additions.",
       "includeRule": "Low threshold for traditional Irish music, ceili/band nights and strong touring Irish acts. Label these Irish trad directly; never map them to old-time."
     },
@@ -262,9 +439,15 @@
       "area": "Camden, London",
       "priority": "highest-folk-dance",
       "url": "https://www.cecilsharphouse.org/whats-on",
-      "secondaryUrls": ["https://sales.efdss.org/efdss/api/v3/events", "https://www.folkengland.org/whats-on/26-gigs"],
+      "secondaryUrls": [
+        "https://sales.efdss.org/efdss/api/v3/events",
+        "https://www.folkengland.org/whats-on/26-gigs"
+      ],
       "instagramHandles": [],
-      "instagramSearchQueries": ["Cecil Sharp House cajun old-time dance Instagram", "EFDSS cajun old-time square dance 2026"],
+      "instagramSearchQueries": [
+        "Cecil Sharp House cajun old-time dance Instagram",
+        "EFDSS cajun old-time square dance 2026"
+      ],
       "crawlRule": "Use the public EFDSS Spektrix API first, then the visible whats-on page for descriptions and late context. The new Folk England domain carries the detailed spring/summer 2027 programme; use its exact event pages for repertoire, prices and music/doors times, cross-checking Spektrix instances.",
       "includeRule": "Low threshold for cajun, zydeco, old-time, square dances, barndances and live-band folk dancing. Skip classes, talks and generic folk-adjacent theatre."
     },
@@ -273,9 +456,15 @@
       "area": "Wimbledon",
       "priority": "highest-local-irish",
       "url": "https://www.irishinbritain.org/who-we-are/our-members/south-london-irish-association",
-      "secondaryUrls": ["https://thesession.org/sessions/1618"],
+      "secondaryUrls": [
+        "https://thesession.org/sessions/1618"
+      ],
       "instagramHandles": [],
-      "instagramSearchQueries": ["South London Irish Centre Wimbledon live bands", "South London Irish Association Wimbledon Irish music", "South London Irish Centre Instagram music"],
+      "instagramSearchQueries": [
+        "South London Irish Centre Wimbledon live bands",
+        "South London Irish Association Wimbledon Irish music",
+        "South London Irish Centre Instagram music"
+      ],
       "crawlRule": "Official web listings are weak, so combine directory/session pages, web search and Instagram/Facebook search every run. Treat finds as leads unless date/time is explicit.",
       "includeRule": "Low threshold because it is near Surbiton and Irish/trad-relevant. Include explicit live-band Irish dances, traditional sessions and named Irish music nights; skip bingo, pool, darts, keep-fit, generic social club admin and weak recurring filler."
     },
@@ -284,9 +473,14 @@
       "area": "Putney",
       "priority": "watch-strict",
       "url": "https://www.halfmoon.co.uk/",
-      "secondaryUrls": ["https://www.songkick.com/venues/8751-half-moon"],
+      "secondaryUrls": [
+        "https://www.songkick.com/venues/8751-half-moon"
+      ],
       "instagramHandles": [],
-      "instagramSearchQueries": ["Half Moon Putney folk roots swing jazz Instagram", "Half Moon Putney old time cajun country gig"],
+      "instagramSearchQueries": [
+        "Half Moon Putney folk roots swing jazz Instagram",
+        "Half Moon Putney old time cajun country gig"
+      ],
       "crawlRule": "Check lightly but regularly; use official tickets/listings first, then Songkick/social search for leads.",
       "includeRule": "Strict filter. Most listings are too hokey or outside taste. Include only clear folk/trad, old-school country, cajun/zydeco, swing/hot jazz, genuinely strong blues-roots, or a rare/special artist."
     },
@@ -297,7 +491,10 @@
       "url": "https://www.riverhousebarn.co.uk/",
       "secondaryUrls": [],
       "instagramHandles": [],
-      "instagramSearchQueries": ["Riverhouse Barn Walton folk roots jazz gig 2026", "Riverhouse Barn Instagram music jazz folk"],
+      "instagramSearchQueries": [
+        "Riverhouse Barn Walton folk roots jazz gig 2026",
+        "Riverhouse Barn Instagram music jazz folk"
+      ],
       "crawlRule": "Check /music and individual /events/<id> pages. Their Event JSON-LD supplies full year, start/end times and prices when visible text is incomplete. Retain the strict traditional/roots filter; 26 October recovered GreenMatthews and Enrico Tomasso's Riverboat Shufflers.",
       "includeRule": "Medium filter. Include nearby folk/roots, trad jazz, swing, old-school country or unusually good chamber-adjacent music; skip theatre, comedy, generic classical filler and weak singer-songwriter rows."
     },
@@ -306,9 +503,14 @@
       "area": "Twickenham",
       "priority": "watch-strict-local",
       "url": "https://www.eelpieclub.com/club-dates",
-      "secondaryUrls": ["https://www.cabbagepatch.co.uk/whats-on/"],
+      "secondaryUrls": [
+        "https://www.cabbagepatch.co.uk/whats-on/"
+      ],
       "instagramHandles": [],
-      "instagramSearchQueries": ["Eel Pie Club Cabbage Patch Instagram roots blues", "Eel Pie Club Twickenham swing jazz country"],
+      "instagramSearchQueries": [
+        "Eel Pie Club Cabbage Patch Instagram roots blues",
+        "Eel Pie Club Twickenham swing jazz country"
+      ],
       "crawlRule": "Check the Eel Pie Club dates and Cabbage Patch whats-on alongside TwickFolk.",
       "includeRule": "Strict but local. Most blues/rock/R&B rows should be skipped. Include rootsy blues only when unusually strong, plus swing, trad jazz, old-school country, skiffle or folk-adjacent acts."
     }
@@ -325,9 +527,37 @@
       "url": "https://www.southbankcentre.co.uk/whats-on/",
       "note": "Check the Clore Ballroom, Winter and Imagine programmes. Read every time under Times & tickets, and distinguish live sets from dance lessons. Cross-check SwingdanceUK for Christmas Eve."
     },
-    { "name": "Union Chapel", "area": "Islington, London", "genres": ["British folk", "Scottish folk", "Irish trad"], "url": "https://unionchapel.org.uk/whats-on", "note": "Cross-check traditional touring bills with the promoter's dated London ticket page. Sea Song Sessions on 4 June 2027 was confirmed by both the venue and Crosstown Concerts. Apply the destination threshold." },
-    {"name": "The Guildford Institute GI Music Lounge", "area": "Guildford, Surrey", "genres": ["English folk", "British folk"], "url": "https://www.guildford-institute.org.uk/events/category/music-lounge/", "note": "Check individual Music Lounge bills for traditional repertoire and distinguish doors from music. Ward Street is reachable on foot from Guildford station."},
-    { "name": "Cajunbarn at Lewes Con Club", "area": "Lewes, East Sussex", "genres": ["cajun", "zydeco"], "url": "https://www.eventbrite.co.uk/o/17087941099", "note": "The promoter's current tickets give the band start and price. Its standalone website still displays older concerts." },
+    {
+      "name": "Union Chapel",
+      "area": "Islington, London",
+      "genres": [
+        "British folk",
+        "Scottish folk",
+        "Irish trad"
+      ],
+      "url": "https://unionchapel.org.uk/whats-on",
+      "note": "Cross-check traditional touring bills with the promoter's dated London ticket page. Sea Song Sessions on 4 June 2027 was confirmed by both the venue and Crosstown Concerts. Apply the destination threshold."
+    },
+    {
+      "name": "The Guildford Institute GI Music Lounge",
+      "area": "Guildford, Surrey",
+      "genres": [
+        "English folk",
+        "British folk"
+      ],
+      "url": "https://www.guildford-institute.org.uk/events/category/music-lounge/",
+      "note": "Check individual Music Lounge bills for traditional repertoire and distinguish doors from music. Ward Street is reachable on foot from Guildford station."
+    },
+    {
+      "name": "Cajunbarn at Lewes Con Club",
+      "area": "Lewes, East Sussex",
+      "genres": [
+        "cajun",
+        "zydeco"
+      ],
+      "url": "https://www.eventbrite.co.uk/o/17087941099",
+      "note": "The promoter's current tickets give the band start and price. Its standalone website still displays older concerts."
+    },
     {
       "name": "Dorking Folk Club",
       "area": "Dorking, Surrey",
@@ -390,66 +620,591 @@
       "url": "https://bigpennysocial.co.uk/whats-on",
       "note": "Check named live bands and individually ticketed Burns-week slots. Family and evening tickets differ. Check the year on DICE bundles and skip DJ-only events."
     },
-    {"name":"Karamel - Collage Arts roots and vintage jazz","area":"Wood Green, London","genres":["country blues","ragtime","skiffle","gypsy jazz","swing"],"url":"https://www.musicglue.com/karamel","note":"Exact Collage Arts ticket pages distinguish doors and performance times. Productive for acoustic country blues and Django-era swing. Filter the broad modern jazz and other listings."},
+    {
+      "name": "Karamel - Collage Arts roots and vintage jazz",
+      "area": "Wood Green, London",
+      "genres": [
+        "country blues",
+        "ragtime",
+        "skiffle",
+        "gypsy jazz",
+        "swing"
+      ],
+      "url": "https://www.musicglue.com/karamel",
+      "note": "Exact Collage Arts ticket pages distinguish doors and performance times. Productive for acoustic country blues and Django-era swing. Filter the broad modern jazz and other listings."
+    },
     {
       "name": "Kings Place - traditional folk and early-jazz programmes",
       "area": "King's Cross, London",
-      "genres": ["English folk","Irish trad","Scottish folk","British folk","folk","Balkan / klezmer","ragtime","swing","roots jazz"],
+      "genres": [
+        "English folk",
+        "Irish trad",
+        "Scottish folk",
+        "British folk",
+        "folk",
+        "Balkan / klezmer",
+        "ragtime",
+        "swing",
+        "roots jazz"
+      ],
       "url": "https://www.kingsplace.co.uk/whats-on/folk/",
-      "secondaryUrls": ["https://www.kingsplace.co.uk/whats-on/jazz/"],
+      "secondaryUrls": [
+        "https://www.kingsplace.co.uk/whats-on/jazz/"
+      ],
       "note": "Productive for named traditional singers, concertina/fiddle players and visiting Quebec or Cape Breton ensembles. Open each event detail and confirm its year in the current programme or tickets. Use performance time, not doors; retain booking-fee caveats. Filter indie-folk, generic singer-songwriters, fusion and electronic bills rather than importing the whole folk category. 16 Nov 2026: named early-jazz programmes also proved productive (Joe Webb’s 7-A-Side and Giacomo Smith’s Routes In Ragtime). Check each programme explicitly for ragtime/stride/early-jazz content; do not import the modern-jazz category wholesale. Note future booking-open dates."
     },
-    { "name": "Coin Street / Gabriel's Wharf", "area": "Waterloo / South Bank, London", "genres": ["hot jazz", "New Orleans / trad jazz", "swing"], "url": "https://www.coinstreet.org/whats-on", "note": "Family-crossover source rather than a regular music venue. Check for free all-ages festivals and inspect every date in multi-date event pages. The 2026 Arts Festival had different priority acts on 5 Sep (Doolally Tap) and 19 Sep (Ewan Bleach/Cable Street Rag Band). Checked 26 October 2026: the official /gabriels-wharf page now says the Wharf is closed. Continue watching Coin Street neighbourhood announcements, but do not assume the old site or September festival will recur." },
-    { "name": "Toulouse Lautrec Jazz Club", "area": "Kennington, London", "genres": ["gypsy jazz", "hot jazz"], "url": "https://toulouselautrec.co.uk/", "note": "CURRENT premier London gypsy-jazz venue (La Bouche Manouche, London Django Collective). Regular manouche nights + annual London Gypsy Jazz Festival (Apr, out of the summer window). Ticketing subdomain sometimes 403s — read the main site." },
-    { "name": "Vortex Jazz Club — 'Gypsy Jazz Monthly'", "area": "Dalston, London", "genres": ["gypsy jazz", "New Orleans / trad jazz"], "url": "https://www.vortexjazz.co.uk/", "note": "Monthly manouche residency (Gina Boreham) since 2006, plus trad acts (Tuba Skinny played here). JS calendar — dates appear closer to the time." },
-    { "name": "Cecil Sharp House (EFDSS)", "area": "Camden, London", "genres": ["English folk", "Irish trad", "Scottish folk", "folk dance / ceilidh", "cajun", "zydeco", "old-time", "western swing"], "url": "https://www.cecilsharphouse.org/whats-on", "note": "English, Irish and Scottish traditional music, ceilidhs, cajun/zydeco dances, old-time jams, string-band nights and square dances." },
-    { "name": "SwingdanceUK special events", "area": "London (Regent's Park, 100 Club, Southbank, museums)", "genres": ["swing"], "url": "https://swingdanceuk.com/socials/special-events/", "note": "RICHEST confirmed source for live-band classic swing: free Regent's Park Sunday big bands (summer), 'Stompin' at the 100 Club', seasonal dances. Well-dated far ahead." },
-    { "name": "Nightjar", "area": "Shoreditch, London", "genres": ["hot jazz", "swing", "New Orleans / trad jazz"], "url": "https://www.barnightjar.com/shoreditch-listings", "note": "Nightly hot jazz/swing/New Orleans acts. Use /shoreditch-listings?format=json and per-event ?format=json; checked 29 Oct 2026 with selected listings into December and a January entry. Reconcile old rows against changed bills and private-hire closures: 5 Nov Lapazoos and 21 Nov Pinstripe listings were superseded. Search caches can lag the live feed. Filter Latin, soul, modern jazz, generic cocktail-bar entertainment and private events. Carnaby is closed." },
-    { "name": "The 100 Club", "area": "Oxford St, London", "genres": ["New Orleans / trad jazz", "swing"], "url": "https://www.the100club.co.uk/100club-events/", "note": "Trad-jazz strands + hosts SwingdanceUK's 'Stompin' at the 100 Club' nights. NB: old /listings/ URL now 404s — use /100club-events/. TRAP (2026-07-22): event-slug date suffixes lie ('roots-of-the-king...-09-26' is actually Sun 16 Aug) — trust the event page's printed date; site only renders ~6 weeks ahead, use Halibuts for its Oct–Dec strand." },
-    { "name": "Plaquemine Lock (Louisiana pub)", "area": "Islington (Angel), London", "genres": ["cajun", "zydeco", "jug band", "New Orleans / trad jazz"], "url": "https://plaqlock.com/live-music-islington", "note": "Official weekly roster refreshed 25 Sep 2026; now covers 21 Sep-18 Oct with named Ewan Bleach brunches and Jack Jules/Dai Price dinner dates. Follow redirects and read live HTML: search-engine cache can show an older roster. Check dateModified and exact weekday/date pairs; never extrapolate recurring dates. Times are approximate: brunch 12:30, dinner 20:30." },
-    { "name": "Fidelio Cafe", "area": "Clerkenwell, London", "genres": ["gypsy jazz"], "url": "https://www.fideliocafe.com/whats-on", "note": "Productive intimate 'Django at the Cafe' Monday series. REFRESHED 2026-08-30: Fidelio's rebuilt official diary now carries exact dates, times, prices and line-ups (14 Sep and 12 Oct); use it first and Sol Grimshaw's guide as a cross-check." },
-    { "name": "The Hum", "area": "Stoke Newington, London", "genres": ["gypsy jazz"], "url": "https://www.eventbrite.co.uk/o/the-hum-108764290631", "note": "Emerging gypsy-jazz hub: free weekly Tuesday 'Midnight in Paris' manouche night + 'Gypsy Jazz Icons' concert series (Romane, Robin Nolan). Listings live on their Eventbrite organiser page." },
-    { "name": "Ram Jam Records at The Grey Horse", "area": "Kingston", "genres": ["New Orleans / trad jazz", "swing"], "url": "https://www.ramjamrecords.co.uk/events", "note": "LOCAL — Kingston home turf. Occasional New Orleans bookings among mixed jazz/blues + a Sunday jazz jam. KEY TRICK: append ?format=json to the Squarespace events URL for the complete machine-readable calendar with timestamps (135 events retrieved 2026-07-10); works on any Squarespace site (also The Betsey Trotwood). PRIORITY 2026-08-28: also check @ram_jam_records and TicketTailor for late replacements." },
-    { "name": "The Lamb Surbiton", "area": "Surbiton", "genres": ["English folk", "Irish trad", "Americana", "blues", "French chanson", "Afro-roots", "old-time", "old-school country", "New Orleans / trad jazz", "swing"], "url": "https://www.facebook.com/thelambsurbiton/events", "note": "HIGHEST LOCAL PRIORITY. Run the authenticated Facebook collector every update; its Upcoming Events page is the best forward programme. Also check Instagram @lamb_surbiton for flyer-only additions. Include almost any future live music because it is hyper-local and label its actual genre." },
-    { "name": "The Dukes of Highgate", "area": "Highgate, London", "genres": ["honky tonk", "old-school country"], "url": "https://www.thedukesofhighgate.co.uk/events/", "note": "London's dedicated honky-tonk bar: free Sunday sessions, country jam nights, US trad-country bookings. KEY TRICK: their WordPress tribe/events REST API is open — /wp-json/tribe/events/v1/events?per_page=50&start_date=YYYY-MM-DD returns every booked event with exact timestamps (proved nothing after 11 Sep 2026 as of 10 Jul). Poll it each run instead of the calendar widget." },
-    { "name": "Ron's Honky Tonk (promoter)", "area": "Bermondsey, London (Fabal Beerhall; formerly Water Rats)", "genres": ["honky tonk", "old-school country"], "url": "https://hiverbeers.com/pages/rons-honky-tonk", "note": "Current official home is Hiver/Fabal Beerhall. Cross-check the venue page with Southwark's event listing for exact monthly dates, but ignore the council page's automated long-range recurrence and hold unnamed line-ups until the country style is clear." },
-    { "name": "Jamboree", "area": "King's Cross, London", "genres": ["swing", "hot jazz", "cajun", "jug band"], "url": "https://www.jamboreevenue.co.uk/upcoming-events/", "note": "TOP source: weekly free swing afternoons, Tuesday Celtic sessions, Thursday Cable Street Rag Band dance nights, monthly 2nd-Sat Cajun Après-Midi, Ewan Bleach lunches and strong one-offs. REFRESHED 2026-09-08: crawl both /events/page/N/ and /upcoming-events/?pno=N; pagination reached pno=9 and exposed exact Celtic/Cable Street dates through 8 Dec. Cable Street and TJ Johnson are published into Jan 2027. Keep a rolling main-list window to avoid flooding. WeGotTickets /JamboreeVenue is a useful cross-check." },
-    { "name": "Epsom Hot Jazz Club", "area": "Epsom, Surrey", "genres": ["hot jazz", "New Orleans / trad jazz", "jug band"], "url": "https://www.thejazzguide.co.uk/venues/listing/epsom-hot-jazz-club-new-venue", "secondaryUrls": ["https://epsomandewell.u3asite.uk/u3a_groups/jazz-group/"], "note": "Monday trad jazz at St Joseph’s Church Hall. Check the u3a event card for special prices and door times. Music usually starts at 13:30. Allow for the bus from Surbiton to Epsom." },
-    { "name": "Runnymede Jazz Club", "area": "Addlestone, Surrey", "genres": ["New Orleans / trad jazz", "hot jazz", "swing"], "url": "https://runnymedejazzclub.chessck.co.uk/ForthcomingBands", "secondaryUrls": ["https://runnymedejazzclub.chessck.co.uk/Programme"], "note": "Check both the band profiles and the full season table for replacements and dates. Concerts run 19:30–21:45 at The Addlestone Centre. Booking essential by phone. Change at Weybridge for Addlestone." },
-    { "name": "Old Barn Hall trad jazz Sundays", "area": "Great Bookham, Surrey", "genres": ["New Orleans / trad jazz"], "url": "https://www.thejazzguide.co.uk/venues/listing/old-barn-hall", "note": "Weekly Sunday-lunch trad club (13:00, £15 cash, dancing, light lunches) — very reachable from Surbiton. Dated diary via The Jazz Guide." },
-    { "name": "Spice of Life jazz and Americana", "area": "Soho, London", "genres": ["New Orleans / trad jazz", "swing", "jug band", "Americana", "old-school country", "English folk", "Irish trad"], "url": "https://www.spiceoflifesoho.com/events/", "note": "Check the official programme plus The Jazz Guide every run. Include relevant daytime jazz and explicit Americana/roots/country/folk/skiffle bills; exclude comedy, indie, generic open jams and unsuitable modern/fusion." },
-    { "name": "Ronnie Scott's", "area": "Soho, London", "genres": ["New Orleans / trad jazz", "swing"], "url": "https://www.ronniescotts.co.uk/find-a-show", "secondaryUrls": ["https://www.ronniescotts.co.uk/show-calendar"], "note": "Use /show-calendar?month=M&year=YYYY to distinguish individual lunches, upstairs sets and main shows. Check date headings and dedicated show pages. Mostly modern, but carries trad/swing strands (Tuba Skinny, TJ Johnson, Giacomo Smith, Nora Germain, Ray Gelato Christmas run). Plain fetch 403s — curl with a Chrome UA works; the full find-a-show listing (~20 pages) is crawlable and per-show JSON-LD carries dates (empty array = not on sale yet). TRAP (2026-07-19): show pages can exist before tickets go on sale, and the 'you may also like' sidebar dates look like the show's own date in scraped text — trust only the page's own JSON-LD startDate." },
-    { "name": "Green Note", "area": "Camden, London", "genres": ["Americana", "English folk", "Irish trad", "Scottish folk", "old-school country", "old-time", "cajun", "country blues", "ragtime"], "url": "https://greennote.co.uk/events/", "note": "Roots/Americana/folk; cherry-pick strong traditional and pre-war-roots acts plus London Django Collective dates. PRIORITY 2026-08-28: also check @greennotemusic for announcements." },
-    { "name": "The Harrison", "area": "King's Cross, London", "genres": ["English folk", "Irish trad", "folk", "old-time", "cajun", "Americana", "old-school country", "skiffle"], "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/", "note": "User-requested priority venue. Check full venue programme and Instagram @harrisonpub every run, not just the dormant cajun-jam lead. Include folk/trad/roots, cajun/old-time/singarounds and unusually good date-night folk bookings; skip comedy-only and weak singer-songwriter nights." },
-    { "name": "Hackney Folk Club", "area": "Homerton, London", "genres": ["English folk", "Irish trad", "Scottish folk", "old-time", "Americana"], "url": "https://www.hackneyfolk.club/events", "note": "Productive recurring folk-club catalogue with exact times, prices and artist detail. Farther from Surbiton, so include only standout traditional bookings or unusually strong roots visitors; the bar session and floorspots can add date-night value." },
-    { "name": "Irish Cultural Centre", "area": "Hammersmith, London", "genres": ["Irish trad"], "url": "https://irishculturalcentre.co.uk/whats-on/", "note": "HIGHEST IRISH PRIORITY. Exceptionally productive authoritative source for dated traditional Irish sessions and touring acts. Hammersmith is easy enough from Surbiton for a low threshold on clearly traditional bookings. Label Irish traditional music as Irish trad, not old-time." },
-    { "name": "South London Irish Centre", "area": "Wimbledon", "genres": ["Irish trad"], "url": "https://www.irishinbritain.org/who-we-are/our-members/south-london-irish-association", "note": "HIGHEST LOCAL IRISH PRIORITY. Official web listings are weak; combine directory/session pages, The Session entry, web search and Instagram/Facebook search. Include explicit live-band Irish dances, traditional sessions and named Irish music nights; skip bingo, pool, darts, keep-fit, admin and weak recurring filler. Whelan's Kingston session is specifically not a positive comparator." },
-    { "name": "TwickFolk at The Cabbage Patch", "area": "Twickenham", "genres": ["English folk", "Irish trad", "Scottish folk", "British folk", "folk", "Americana", "old-time", "old-school country", "skiffle"], "url": "https://www.twickfolk.co.uk/events/", "note": "User-requested priority local-ish folk source. Cross-check WeGotTickets /twickfolk/, The Cabbage Patch whats-on and Instagram @twickfolk. Low threshold for participatory folk, singarounds, trad and strong roots artists." },
-    { "name": "Eel Pie Club at The Cabbage Patch", "area": "Twickenham", "genres": ["old-time", "old-school country", "skiffle", "swing", "New Orleans / trad jazz"], "url": "https://www.eelpieclub.com/club-dates", "note": "Watch as part of The Cabbage Patch cluster. Strict filter because much of it is blues/rock/R&B. Include only unusually strong rootsy blues, swing, trad jazz, old-school country, skiffle or folk-adjacent acts." },
-    { "name": "The Magic Garden", "area": "Battersea", "genres": ["cajun", "zydeco", "swing", "New Orleans / trad jazz", "old-time"], "url": "https://magicgardenpub.com/", "note": "User-requested priority. KEY TRICK 2026-08-30: use /wp-json/tribe/events/v1/events?start_date=YYYY-MM-DD&per_page=50 for the full dated programme, then check Instagram @magic_pub. Include cajun, rootsy Balkan brass, swing, folk, New Orleans and old-time; skip DJ/club nights and ordinary reggae/funk." },
-    { "name": "Half Moon Putney", "area": "Putney", "genres": ["old-time", "old-school country", "cajun", "zydeco", "swing", "New Orleans / trad jazz"], "url": "https://www.halfmoon.co.uk/", "note": "Watch but apply strict taste filter: user found most visible autumn listings hokey/weak. Include only clear folk/trad, old-school country, cajun/zydeco, swing/hot jazz, genuinely strong blues-roots, or a rare/special artist." },
-    { "name": "Riverhouse Barn", "area": "Walton-on-Thames", "genres": ["old-time", "old-school country", "swing", "New Orleans / trad jazz"], "url": "https://www.riverhousebarn.co.uk/", "note": "Reachable Walton venue with a strict traditional/roots filter. Use /music then individual /events/<id> pages: these contain authoritative Event JSON-LD with full date/year, start time and offers even when visible text omits them. 5 Oct 2026: recovered Budapest Cafe Orchestra and Peter Knight's Gigspanner Trio. Filter generic songwriting, tribute, theatre and modern/classical bills." },
-    { "name": "The Slaughtered Lamb", "area": "Clerkenwell, London", "genres": ["old-school country", "old-time"], "url": "https://www.theslaughteredlambpub.com/", "note": "Americana/roots basement gigs; Come Down and Meet the Folks nights." },
-    { "name": "What's Cookin'", "area": "Leytonstone, London", "genres": ["western swing", "honky tonk", "old-school country", "cajun"], "url": "https://whatscookin.co.uk/", "note": "Long-running roots/americana club — strong trad-country/western-swing source. Own website carries listings through 2 Dec (2026-07-25): August is a FULL summer break (nothing 29 Jul–2 Sep) and most Saturdays simply unprogrammed. Strong autumn country strand (John Miller 14 Oct, Bard Edrington 21 Oct)." },
-    { "name": "The Fighting Cocks", "area": "Kingston", "genres": ["hot jazz", "cajun", "old-school country", "western swing", "skiffle"], "url": "https://the-fighting-cocks.co.uk/gigs-events/", "note": "LOCAL. Only roots/trad nights count here (ignore rock/punk/indie/metal), matching the calendar's Fighting Cocks rule. Re-checked through Oct 2026 on 18 Aug: zero qualifying again; the published run remains rock/punk/indie/metal/open-mic." },
-    { "name": "The Bull's Head", "area": "Barnes", "genres": ["New Orleans / trad jazz", "hot jazz"], "url": "https://www.thebullsheadbarnes.com/", "note": "LOCAL-ish. Historic jazz pub; trad/hot jazz acts. DOMAIN FIX (2026-07-22): old thebullshead.com refuses connections — listings at tickets.thebullsheadbarnes.com. Current Jul–Oct diary has zero trad (Brazilian jazz, rock school, tribute-framed nights)." },
-    { "name": "Crazy Coqs (Live at Zedel)", "area": "Piccadilly, London", "genres": ["swing", "hot jazz", "gypsy jazz"], "url": "https://www.brasseriezedel.com/crazy-coqs/", "note": "Cabaret/vintage-jazz room; hot-jazz, Café Django, hot-harmonica swing. Event system occasionally errors — retry." },
-    { "name": "Boisdale (Belgravia & Canary Wharf)", "area": "London", "genres": ["gypsy jazz", "swing", "New Orleans / trad jazz"], "url": "https://boisdaletickets.co.uk/", "note": "Daily live jazz; Chrome-UA curl retrieves the full diary (~486 items) but it is overwhelmingly soul/funk/tribute — grep for jazz/swing tags. Listing page has no times/prices; use the /p/ event pages." },
-    { "name": "Cadogan Hall", "area": "Sloane Square, SW London", "genres": ["swing"], "url": "https://cadoganhall.com/whats-on/", "note": "Concert hall; seasonal big-band swing (Down for the Count 'Swing Into Christmas') PLUS the Jazz Repertory Company series page — swing-repertory concerts several times a year ('1956' 27 Sep, Ella & Louis 22 Nov, Goodman Carnegie recreation Jan 2027). NB series URL moved 2026-07: use cadoganhall.com/series/the-jazz-repertory-company-presents/ (the /whats-on/series/ path 404s). DFTC also booked 10 Oct + 29 Dec; skip their 'Voices of Soul' shows." },
-    { "name": "Wilton's Music Hall", "area": "Whitechapel, London", "genres": ["swing", "hot jazz"], "url": "https://wiltons.org.uk/whats-on/", "note": "Historic music hall booking vintage-swing acts (Tricity Vogue 11 Nov). What's-on grid is JS but per-event pages are server-rendered with the date in an EventpostDate span. KEY TRICK (2026-07-22): full programme via WP REST /wp-json/wp/v2/whatson?per_page=50." },
-    { "name": "46 Club", "area": "Uxbridge, Middlesex", "genres": ["New Orleans / trad jazz"], "url": "https://www.thejazzguide.co.uk/venues/listing/46-club-uxbridge", "note": "Standing weekly Thursday 20:00 New Orleans residency (New Orleans Jazz Bandits) — found via The Jazz Guide 2026-07-10. Far NW from Surbiton but reliable." },
-    { "name": "Vout-O-Reenees", "area": "Tower Hill, London", "genres": ["hot jazz", "gypsy jazz", "swing"], "url": "https://www.vout-o-reenees.co.uk/events", "note": "Members' club with regular hot-jazz/manouche nights. KEY TRICK (2026-07-13): it's Wix Events — the full event list (ids/slugs/ISO dates) is embedded in the /events page HTML as warmupData JSON; plain curl + regex reads it. Bookings are ad hoc — re-scrape each run." },
-    { "name": "The Pheasantry (PizzaExpress Live)", "area": "Chelsea, SW London", "genres": ["swing", "western swing"], "url": "https://www.pizzaexpresslive.com/whats-on?venue=the-pheasantry", "note": "NEW 2026-07-13: Chelsea supper-club room booking a steady vintage-swing strand (Swing Commanders western swing 4 Sep, Jive Aces 13 Sep, Blue Harlem 18 Sep). PizzaExpress's own site is JS/JWT-walled — harvest its diary via Halibuts instead." },
-    { "name": "Oriole Bar", "area": "Covent Garden, London", "genres": ["gypsy jazz", "hot jazz", "swing", "New Orleans / trad jazz"], "url": "https://www.oriolebar.com/oriole-music", "note": "7 Slingsby Place, Covent Garden; /oriole-music?format=json exposes a forward programme through December 2026 (checked 5 Oct). Cross-check per-event ?format=json, as reused slugs can have stale dates in search caches. Added Dom Pipkin 14 Oct and explicitly billed swing/blues Aisha Khan 19 Dec. Strictly filter Latin/global/soul and private-hire placeholders; cover charges and late-set supplements vary." },
-    { "name": "Morocco Bound (Wandsworth & Bermondsey)", "area": "Wandsworth + Bermondsey, London", "genres": ["gypsy jazz"], "url": "https://dice.fm/event/q2veox-jazz-manouche-at-morocco-bound-4th-aug-morocco-bound-wandsworth-london-tickets", "note": "NEW 2026-07-19: bookshop-bar 'Jazz Manouche' series roughly fortnightly, alternating branches (£12, 19:00); Wandsworth branch is on the Surbiton side. Found via the DICE API — query the venue name on api.dice.fm unified_search each run." },
-    { "name": "Ongar Jazz Club", "area": "Ongar, Essex", "genres": ["gypsy jazz", "swing", "hot jazz"], "url": "https://www.thejazzguide.co.uk/venues/listing/ongar-jazz-club", "note": "NEW 2026-07-19: Friday-night club booking manouche/swing (Djangoliers 9 Oct, Chris Dean's Swing Shift 18 Sep, Bronxville Babies 13 Nov). Far side — Central line to Epping + ~20 min bus/taxi. Dated diary via The Jazz Guide." },
-    { "name": "Colchester Jazz Club", "area": "Colchester, Essex", "genres": ["New Orleans / trad jazz"], "url": "https://www.thejazzguide.co.uk/venues/listing/colchester-jazz-club", "note": "NEW 2026-07-19: occasionally books touring trad bands (Sarah Spencer 26 Jul) — cheap Jazz Guide re-check; ~55 min from Liverpool Street." },
-    { "name": "The Jazz Centre UK", "area": "Southend-on-Sea, Essex", "genres": ["hot jazz", "New Orleans / trad jazz", "swing"], "url": "https://www.thejazzcentreuk.co.uk/upcoming-events", "note": "NEW 2026-09-08: productive authoritative heritage-jazz calendar with exact dates, times, prices and individual Wix event pages. Mixed programme, so filter out modern/free-improv rows; the strong trad/hot-jazz strand surfaced Great British Jazz Band, Shirt Tail Stompers, Duncan Hemstock and Rico Tomasso. Southend is a long day-trip from Surbiton, so require a very strong genre or priority-act match." },
-    { "name": "Twickenham Jazz Club", "area": "The Cabbage Patch, Twickenham", "genres": ["gypsy jazz", "hot jazz", "swing"], "url": "https://twickenhamjazzclub.com/", "note": "NEW 2026-09-02: easy-local Wednesday club with a server-rendered season programme and exact Eventbrite listings. Filter its predominantly mainstream/modern calendar, but prioritise Django, early-jazz and classic-swing programmes; surfaced Harry Diplock on 30 Sep." },
-    { "name": "Paper Moon at Hargrave Hall", "area": "Archway, North London", "genres": ["gypsy jazz", "hot jazz", "swing"], "url": "https://papermoonclub.wordpress.com/", "note": "NEW 2026-09-02: recurring vintage-jazz social-dance club. The organiser diary gives exact dates and named live bands, but ticket pages may be Cloudflare-walled; never infer times or prices from older posts. Surfaced Benoit Viellefon on 18 Oct and a 13 Dec Christmas lead." },
-    { "name": "Café Boheme", "area": "Soho, London", "genres": ["hot jazz", "gypsy jazz", "New Orleans / trad jazz", "swing", "Americana", "honky tonk", "cajun", "blues", "country blues", "ragtime"], "url": "https://www.cafeboheme.co.uk/live-music", "note": "Productive official monthly daytime roster with exact artist/date pairings. Apply strict artist-by-artist genre filtering because the wider schedule is mixed, and use each act's actual genre rather than a proxy." },
-    { "name": "Waterloo Ceilidhs at St John's Waterloo", "area": "Waterloo, London", "genres": ["English folk", "folk dance / ceilidh"], "url": "https://waterlooceilidhs.co.uk/", "note": "Named live-band traditional English dances opposite Waterloo station. Check https://wegottickets.com/waterlooceilidhs for exact dates, start times and lineups. 30 Oct Brown Boots Boogie Band and 4 Dec Banter confirmed for 2026." },
-    { "name": "Folk at the cornerHOUSE", "area": "Surbiton / Tolworth", "genres": ["English folk", "Irish trad", "Scottish folk", "British folk"], "url": "https://www.thecornerhouse.org/whats-on", "note": "Very local recurring folk strand. Use the current /whats-on route, not old /events/. Cross-check artist tour pages and ticket times; Wilderness Yet 13 Oct 2026 surfaced here. Skip tribute/theatre and generic singer-songwriter bills." },
+    {
+      "name": "Coin Street / Gabriel's Wharf",
+      "area": "Waterloo / South Bank, London",
+      "genres": [
+        "hot jazz",
+        "New Orleans / trad jazz",
+        "swing"
+      ],
+      "url": "https://www.coinstreet.org/whats-on",
+      "note": "Family-crossover source rather than a regular music venue. Check for free all-ages festivals and inspect every date in multi-date event pages. The 2026 Arts Festival had different priority acts on 5 Sep (Doolally Tap) and 19 Sep (Ewan Bleach/Cable Street Rag Band). Checked 26 October 2026: the official /gabriels-wharf page now says the Wharf is closed. Continue watching Coin Street neighbourhood announcements, but do not assume the old site or September festival will recur."
+    },
+    {
+      "name": "Toulouse Lautrec Jazz Club",
+      "area": "Kennington, London",
+      "genres": [
+        "gypsy jazz",
+        "hot jazz"
+      ],
+      "url": "https://toulouselautrec.co.uk/",
+      "note": "CURRENT premier London gypsy-jazz venue (La Bouche Manouche, London Django Collective). Regular manouche nights + annual London Gypsy Jazz Festival (Apr, out of the summer window). Ticketing subdomain sometimes 403s — read the main site."
+    },
+    {
+      "name": "Cecil Sharp House (EFDSS)",
+      "area": "Camden, London",
+      "genres": [
+        "English folk",
+        "Irish trad",
+        "Scottish folk",
+        "folk dance / ceilidh",
+        "cajun",
+        "zydeco",
+        "old-time",
+        "western swing"
+      ],
+      "url": "https://www.cecilsharphouse.org/whats-on",
+      "note": "English, Irish and Scottish traditional music, ceilidhs, cajun/zydeco dances, old-time jams, string-band nights and square dances."
+    },
+    {
+      "name": "SwingdanceUK special events",
+      "area": "London (Regent's Park, 100 Club, Southbank, museums)",
+      "genres": [
+        "swing"
+      ],
+      "url": "https://swingdanceuk.com/socials/special-events/",
+      "note": "RICHEST confirmed source for live-band classic swing: free Regent's Park Sunday big bands (summer), 'Stompin' at the 100 Club', seasonal dances. Well-dated far ahead."
+    },
+    {
+      "name": "The 100 Club",
+      "area": "Oxford St, London",
+      "genres": [
+        "New Orleans / trad jazz",
+        "swing"
+      ],
+      "url": "https://www.the100club.co.uk/100club-events/",
+      "note": "Trad-jazz strands + hosts SwingdanceUK's 'Stompin' at the 100 Club' nights. NB: old /listings/ URL now 404s — use /100club-events/. TRAP (2026-07-22): event-slug date suffixes lie ('roots-of-the-king...-09-26' is actually Sun 16 Aug) — trust the event page's printed date; site only renders ~6 weeks ahead, use Halibuts for its Oct–Dec strand."
+    },
+    {
+      "name": "Plaquemine Lock (Louisiana pub)",
+      "area": "Islington (Angel), London",
+      "genres": [
+        "cajun",
+        "zydeco",
+        "jug band",
+        "New Orleans / trad jazz"
+      ],
+      "url": "https://plaqlock.com/live-music-islington",
+      "note": "Official weekly roster refreshed 25 Sep 2026; now covers 21 Sep-18 Oct with named Ewan Bleach brunches and Jack Jules/Dai Price dinner dates. Follow redirects and read live HTML: search-engine cache can show an older roster. Check dateModified and exact weekday/date pairs; never extrapolate recurring dates. Times are approximate: brunch 12:30, dinner 20:30."
+    },
+    {
+      "name": "Fidelio Cafe",
+      "area": "Clerkenwell, London",
+      "genres": [
+        "gypsy jazz"
+      ],
+      "url": "https://www.fideliocafe.com/whats-on",
+      "note": "Productive intimate 'Django at the Cafe' Monday series. REFRESHED 2026-08-30: Fidelio's rebuilt official diary now carries exact dates, times, prices and line-ups (14 Sep and 12 Oct); use it first and Sol Grimshaw's guide as a cross-check."
+    },
+    {
+      "name": "Ram Jam Records at The Grey Horse",
+      "area": "Kingston",
+      "genres": [
+        "New Orleans / trad jazz",
+        "swing"
+      ],
+      "url": "https://www.ramjamrecords.co.uk/events",
+      "note": "LOCAL — Kingston home turf. Occasional New Orleans bookings among mixed jazz/blues + a Sunday jazz jam. KEY TRICK: append ?format=json to the Squarespace events URL for the complete machine-readable calendar with timestamps (135 events retrieved 2026-07-10); works on any Squarespace site (also The Betsey Trotwood). PRIORITY 2026-08-28: also check @ram_jam_records and TicketTailor for late replacements."
+    },
+    {
+      "name": "The Lamb Surbiton",
+      "area": "Surbiton",
+      "genres": [
+        "English folk",
+        "Irish trad",
+        "Americana",
+        "blues",
+        "French chanson",
+        "Afro-roots",
+        "old-time",
+        "old-school country",
+        "New Orleans / trad jazz",
+        "swing"
+      ],
+      "url": "https://www.facebook.com/thelambsurbiton/events",
+      "note": "HIGHEST LOCAL PRIORITY. Run the authenticated Facebook collector every update; its Upcoming Events page is the best forward programme. Also check Instagram @lamb_surbiton for flyer-only additions. Include almost any future live music because it is hyper-local and label its actual genre."
+    },
+    {
+      "name": "The Dukes of Highgate",
+      "area": "Highgate, London",
+      "genres": [
+        "honky tonk",
+        "old-school country"
+      ],
+      "url": "https://www.thedukesofhighgate.co.uk/events/",
+      "note": "London's dedicated honky-tonk bar: free Sunday sessions, country jam nights, US trad-country bookings. KEY TRICK: their WordPress tribe/events REST API is open — /wp-json/tribe/events/v1/events?per_page=50&start_date=YYYY-MM-DD returns every booked event with exact timestamps (proved nothing after 11 Sep 2026 as of 10 Jul). Poll it each run instead of the calendar widget."
+    },
+    {
+      "name": "Ron's Honky Tonk (promoter)",
+      "area": "Bermondsey, London (Fabal Beerhall; formerly Water Rats)",
+      "genres": [
+        "honky tonk",
+        "old-school country"
+      ],
+      "url": "https://hiverbeers.com/pages/rons-honky-tonk",
+      "note": "Current official home is Hiver/Fabal Beerhall. Cross-check the venue page with Southwark's event listing for exact monthly dates, but ignore the council page's automated long-range recurrence and hold unnamed line-ups until the country style is clear."
+    },
+    {
+      "name": "Jamboree",
+      "area": "King's Cross, London",
+      "genres": [
+        "swing",
+        "hot jazz",
+        "cajun",
+        "jug band"
+      ],
+      "url": "https://www.jamboreevenue.co.uk/upcoming-events/",
+      "note": "TOP source: weekly free swing afternoons, Tuesday Celtic sessions, Thursday Cable Street Rag Band dance nights, monthly 2nd-Sat Cajun Après-Midi, Ewan Bleach lunches and strong one-offs. REFRESHED 2026-09-08: crawl both /events/page/N/ and /upcoming-events/?pno=N; pagination reached pno=9 and exposed exact Celtic/Cable Street dates through 8 Dec. Cable Street and TJ Johnson are published into Jan 2027. Keep a rolling main-list window to avoid flooding. WeGotTickets /JamboreeVenue is a useful cross-check."
+    },
+    {
+      "name": "Epsom Hot Jazz Club",
+      "area": "Epsom, Surrey",
+      "genres": [
+        "hot jazz",
+        "New Orleans / trad jazz",
+        "jug band"
+      ],
+      "url": "https://www.thejazzguide.co.uk/venues/listing/epsom-hot-jazz-club-new-venue",
+      "secondaryUrls": [
+        "https://epsomandewell.u3asite.uk/u3a_groups/jazz-group/"
+      ],
+      "note": "Monday trad jazz at St Joseph’s Church Hall. Check the u3a event card for special prices and door times. Music usually starts at 13:30. Allow for the bus from Surbiton to Epsom."
+    },
+    {
+      "name": "Runnymede Jazz Club",
+      "area": "Addlestone, Surrey",
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz",
+        "swing"
+      ],
+      "url": "https://runnymedejazzclub.chessck.co.uk/ForthcomingBands",
+      "secondaryUrls": [
+        "https://runnymedejazzclub.chessck.co.uk/Programme"
+      ],
+      "note": "Check both the band profiles and the full season table for replacements and dates. Concerts run 19:30–21:45 at The Addlestone Centre. Booking essential by phone. Change at Weybridge for Addlestone."
+    },
+    {
+      "name": "Old Barn Hall trad jazz Sundays",
+      "area": "Great Bookham, Surrey",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "url": "https://www.thejazzguide.co.uk/venues/listing/old-barn-hall",
+      "note": "Weekly Sunday-lunch trad club (13:00, £15 cash, dancing, light lunches) — very reachable from Surbiton. Dated diary via The Jazz Guide."
+    },
+    {
+      "name": "Spice of Life jazz and Americana",
+      "area": "Soho, London",
+      "genres": [
+        "New Orleans / trad jazz",
+        "swing",
+        "jug band",
+        "Americana",
+        "old-school country",
+        "English folk",
+        "Irish trad"
+      ],
+      "url": "https://www.spiceoflifesoho.com/events/",
+      "note": "Check the official programme plus The Jazz Guide every run. Include relevant daytime jazz and explicit Americana/roots/country/folk/skiffle bills; exclude comedy, indie, generic open jams and unsuitable modern/fusion."
+    },
+    {
+      "name": "Ronnie Scott's",
+      "area": "Soho, London",
+      "genres": [
+        "New Orleans / trad jazz",
+        "swing"
+      ],
+      "url": "https://www.ronniescotts.co.uk/find-a-show",
+      "secondaryUrls": [
+        "https://www.ronniescotts.co.uk/show-calendar"
+      ],
+      "note": "Use /show-calendar?month=M&year=YYYY to distinguish individual lunches, upstairs sets and main shows. Check date headings and dedicated show pages. Mostly modern, but carries trad/swing strands (Tuba Skinny, TJ Johnson, Giacomo Smith, Nora Germain, Ray Gelato Christmas run). Plain fetch 403s — curl with a Chrome UA works; the full find-a-show listing (~20 pages) is crawlable and per-show JSON-LD carries dates (empty array = not on sale yet). TRAP (2026-07-19): show pages can exist before tickets go on sale, and the 'you may also like' sidebar dates look like the show's own date in scraped text — trust only the page's own JSON-LD startDate."
+    },
+    {
+      "name": "Green Note",
+      "area": "Camden, London",
+      "genres": [
+        "Americana",
+        "English folk",
+        "Irish trad",
+        "Scottish folk",
+        "old-school country",
+        "old-time",
+        "cajun",
+        "country blues",
+        "ragtime"
+      ],
+      "url": "https://greennote.co.uk/events/",
+      "note": "Roots/Americana/folk; cherry-pick strong traditional and pre-war-roots acts plus London Django Collective dates. PRIORITY 2026-08-28: also check @greennotemusic for announcements."
+    },
+    {
+      "name": "The Harrison",
+      "area": "King's Cross, London",
+      "genres": [
+        "English folk",
+        "Irish trad",
+        "folk",
+        "old-time",
+        "cajun",
+        "Americana",
+        "old-school country",
+        "skiffle"
+      ],
+      "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
+      "note": "User-requested priority venue. Check full venue programme and Instagram @harrisonpub every run, not just the dormant cajun-jam lead. Include folk/trad/roots, cajun/old-time/singarounds and unusually good date-night folk bookings; skip comedy-only and weak singer-songwriter nights."
+    },
+    {
+      "name": "Irish Cultural Centre",
+      "area": "Hammersmith, London",
+      "genres": [
+        "Irish trad"
+      ],
+      "url": "https://irishculturalcentre.co.uk/whats-on/",
+      "note": "HIGHEST IRISH PRIORITY. Exceptionally productive authoritative source for dated traditional Irish sessions and touring acts. Hammersmith is easy enough from Surbiton for a low threshold on clearly traditional bookings. Label Irish traditional music as Irish trad, not old-time."
+    },
+    {
+      "name": "South London Irish Centre",
+      "area": "Wimbledon",
+      "genres": [
+        "Irish trad"
+      ],
+      "url": "https://www.irishinbritain.org/who-we-are/our-members/south-london-irish-association",
+      "note": "HIGHEST LOCAL IRISH PRIORITY. Official web listings are weak; combine directory/session pages, The Session entry, web search and Instagram/Facebook search. Include explicit live-band Irish dances, traditional sessions and named Irish music nights; skip bingo, pool, darts, keep-fit, admin and weak recurring filler. Whelan's Kingston session is specifically not a positive comparator."
+    },
+    {
+      "name": "TwickFolk at The Cabbage Patch",
+      "area": "Twickenham",
+      "genres": [
+        "English folk",
+        "Irish trad",
+        "Scottish folk",
+        "British folk",
+        "folk",
+        "Americana",
+        "old-time",
+        "old-school country",
+        "skiffle"
+      ],
+      "url": "https://www.twickfolk.co.uk/events/",
+      "note": "User-requested priority local-ish folk source. Cross-check WeGotTickets /twickfolk/, The Cabbage Patch whats-on and Instagram @twickfolk. Low threshold for participatory folk, singarounds, trad and strong roots artists."
+    },
+    {
+      "name": "Eel Pie Club at The Cabbage Patch",
+      "area": "Twickenham",
+      "genres": [
+        "old-time",
+        "old-school country",
+        "skiffle",
+        "swing",
+        "New Orleans / trad jazz"
+      ],
+      "url": "https://www.eelpieclub.com/club-dates",
+      "note": "Watch as part of The Cabbage Patch cluster. Strict filter because much of it is blues/rock/R&B. Include only unusually strong rootsy blues, swing, trad jazz, old-school country, skiffle or folk-adjacent acts."
+    },
+    {
+      "name": "The Magic Garden",
+      "area": "Battersea",
+      "genres": [
+        "cajun",
+        "zydeco",
+        "swing",
+        "New Orleans / trad jazz",
+        "old-time"
+      ],
+      "url": "https://magicgardenpub.com/",
+      "note": "User-requested priority. KEY TRICK 2026-08-30: use /wp-json/tribe/events/v1/events?start_date=YYYY-MM-DD&per_page=50 for the full dated programme, then check Instagram @magic_pub. Include cajun, rootsy Balkan brass, swing, folk, New Orleans and old-time; skip DJ/club nights and ordinary reggae/funk."
+    },
+    {
+      "name": "Half Moon Putney",
+      "area": "Putney",
+      "genres": [
+        "old-time",
+        "old-school country",
+        "cajun",
+        "zydeco",
+        "swing",
+        "New Orleans / trad jazz"
+      ],
+      "url": "https://www.halfmoon.co.uk/",
+      "note": "Watch but apply strict taste filter: user found most visible autumn listings hokey/weak. Include only clear folk/trad, old-school country, cajun/zydeco, swing/hot jazz, genuinely strong blues-roots, or a rare/special artist."
+    },
+    {
+      "name": "Riverhouse Barn",
+      "area": "Walton-on-Thames",
+      "genres": [
+        "old-time",
+        "old-school country",
+        "swing",
+        "New Orleans / trad jazz"
+      ],
+      "url": "https://www.riverhousebarn.co.uk/",
+      "note": "Reachable Walton venue with a strict traditional/roots filter. Use /music then individual /events/<id> pages: these contain authoritative Event JSON-LD with full date/year, start time and offers even when visible text omits them. 5 Oct 2026: recovered Budapest Cafe Orchestra and Peter Knight's Gigspanner Trio. Filter generic songwriting, tribute, theatre and modern/classical bills."
+    },
+    {
+      "name": "The Slaughtered Lamb",
+      "area": "Clerkenwell, London",
+      "genres": [
+        "old-school country",
+        "old-time"
+      ],
+      "url": "https://www.theslaughteredlambpub.com/",
+      "note": "Americana/roots basement gigs; Come Down and Meet the Folks nights."
+    },
+    {
+      "name": "What's Cookin'",
+      "area": "Leytonstone, London",
+      "genres": [
+        "western swing",
+        "honky tonk",
+        "old-school country",
+        "cajun"
+      ],
+      "url": "https://whatscookin.co.uk/",
+      "note": "Long-running roots/americana club — strong trad-country/western-swing source. Own website carries listings through 2 Dec (2026-07-25): August is a FULL summer break (nothing 29 Jul–2 Sep) and most Saturdays simply unprogrammed. Strong autumn country strand (John Miller 14 Oct, Bard Edrington 21 Oct)."
+    },
+    {
+      "name": "The Fighting Cocks",
+      "area": "Kingston",
+      "genres": [
+        "hot jazz",
+        "cajun",
+        "old-school country",
+        "western swing",
+        "skiffle"
+      ],
+      "url": "https://the-fighting-cocks.co.uk/gigs-events/",
+      "note": "LOCAL. Only roots/trad nights count here (ignore rock/punk/indie/metal), matching the calendar's Fighting Cocks rule. Re-checked through Oct 2026 on 18 Aug: zero qualifying again; the published run remains rock/punk/indie/metal/open-mic."
+    },
+    {
+      "name": "The Bull's Head",
+      "area": "Barnes",
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz"
+      ],
+      "url": "https://www.thebullsheadbarnes.com/",
+      "note": "LOCAL-ish. Historic jazz pub; trad/hot jazz acts. DOMAIN FIX (2026-07-22): old thebullshead.com refuses connections — listings at tickets.thebullsheadbarnes.com. Current Jul–Oct diary has zero trad (Brazilian jazz, rock school, tribute-framed nights)."
+    },
+    {
+      "name": "Crazy Coqs (Live at Zedel)",
+      "area": "Piccadilly, London",
+      "genres": [
+        "swing",
+        "hot jazz",
+        "gypsy jazz"
+      ],
+      "url": "https://www.brasseriezedel.com/crazy-coqs/",
+      "note": "Cabaret/vintage-jazz room; hot-jazz, Café Django, hot-harmonica swing. Event system occasionally errors — retry."
+    },
+    {
+      "name": "Boisdale (Belgravia & Canary Wharf)",
+      "area": "London",
+      "genres": [
+        "gypsy jazz",
+        "swing",
+        "New Orleans / trad jazz"
+      ],
+      "url": "https://boisdaletickets.co.uk/",
+      "note": "Daily live jazz; Chrome-UA curl retrieves the full diary (~486 items) but it is overwhelmingly soul/funk/tribute — grep for jazz/swing tags. Listing page has no times/prices; use the /p/ event pages."
+    },
+    {
+      "name": "Cadogan Hall",
+      "area": "Sloane Square, SW London",
+      "genres": [
+        "swing"
+      ],
+      "url": "https://cadoganhall.com/whats-on/",
+      "note": "Concert hall; seasonal big-band swing (Down for the Count 'Swing Into Christmas') PLUS the Jazz Repertory Company series page — swing-repertory concerts several times a year ('1956' 27 Sep, Ella & Louis 22 Nov, Goodman Carnegie recreation Jan 2027). NB series URL moved 2026-07: use cadoganhall.com/series/the-jazz-repertory-company-presents/ (the /whats-on/series/ path 404s). DFTC also booked 10 Oct + 29 Dec; skip their 'Voices of Soul' shows."
+    },
+    {
+      "name": "Wilton's Music Hall",
+      "area": "Whitechapel, London",
+      "genres": [
+        "swing",
+        "hot jazz"
+      ],
+      "url": "https://wiltons.org.uk/whats-on/",
+      "note": "Historic music hall booking vintage-swing acts (Tricity Vogue 11 Nov). What's-on grid is JS but per-event pages are server-rendered with the date in an EventpostDate span. KEY TRICK (2026-07-22): full programme via WP REST /wp-json/wp/v2/whatson?per_page=50."
+    },
+    {
+      "name": "46 Club",
+      "area": "Uxbridge, Middlesex",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "url": "https://www.thejazzguide.co.uk/venues/listing/46-club-uxbridge",
+      "note": "Standing weekly Thursday 20:00 New Orleans residency (New Orleans Jazz Bandits) — found via The Jazz Guide 2026-07-10. Far NW from Surbiton but reliable."
+    },
+    {
+      "name": "Vout-O-Reenees",
+      "area": "Tower Hill, London",
+      "genres": [
+        "hot jazz",
+        "gypsy jazz",
+        "swing"
+      ],
+      "url": "https://www.vout-o-reenees.co.uk/events",
+      "note": "Members' club with regular hot-jazz/manouche nights. KEY TRICK (2026-07-13): it's Wix Events — the full event list (ids/slugs/ISO dates) is embedded in the /events page HTML as warmupData JSON; plain curl + regex reads it. Bookings are ad hoc — re-scrape each run."
+    },
+    {
+      "name": "The Pheasantry (PizzaExpress Live)",
+      "area": "Chelsea, SW London",
+      "genres": [
+        "swing",
+        "western swing"
+      ],
+      "url": "https://www.pizzaexpresslive.com/whats-on?venue=the-pheasantry",
+      "note": "NEW 2026-07-13: Chelsea supper-club room booking a steady vintage-swing strand (Swing Commanders western swing 4 Sep, Jive Aces 13 Sep, Blue Harlem 18 Sep). PizzaExpress's own site is JS/JWT-walled — harvest its diary via Halibuts instead."
+    },
+    {
+      "name": "Oriole Bar",
+      "area": "Covent Garden, London",
+      "genres": [
+        "gypsy jazz",
+        "hot jazz",
+        "swing",
+        "New Orleans / trad jazz"
+      ],
+      "url": "https://www.oriolebar.com/oriole-music",
+      "note": "7 Slingsby Place, Covent Garden; /oriole-music?format=json exposes a forward programme through December 2026 (checked 5 Oct). Cross-check per-event ?format=json, as reused slugs can have stale dates in search caches. Added Dom Pipkin 14 Oct and explicitly billed swing/blues Aisha Khan 19 Dec. Strictly filter Latin/global/soul and private-hire placeholders; cover charges and late-set supplements vary."
+    },
+    {
+      "name": "Morocco Bound (Wandsworth & Bermondsey)",
+      "area": "Wandsworth + Bermondsey, London",
+      "genres": [
+        "gypsy jazz"
+      ],
+      "url": "https://dice.fm/event/q2veox-jazz-manouche-at-morocco-bound-4th-aug-morocco-bound-wandsworth-london-tickets",
+      "note": "NEW 2026-07-19: bookshop-bar 'Jazz Manouche' series roughly fortnightly, alternating branches (£12, 19:00); Wandsworth branch is on the Surbiton side. Found via the DICE API — query the venue name on api.dice.fm unified_search each run."
+    },
+    {
+      "name": "Ongar Jazz Club",
+      "area": "Ongar, Essex",
+      "genres": [
+        "gypsy jazz",
+        "swing",
+        "hot jazz"
+      ],
+      "url": "https://www.thejazzguide.co.uk/venues/listing/ongar-jazz-club",
+      "note": "NEW 2026-07-19: Friday-night club booking manouche/swing (Djangoliers 9 Oct, Chris Dean's Swing Shift 18 Sep, Bronxville Babies 13 Nov). Far side — Central line to Epping + ~20 min bus/taxi. Dated diary via The Jazz Guide."
+    },
+    {
+      "name": "Colchester Jazz Club",
+      "area": "Colchester, Essex",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "url": "https://www.thejazzguide.co.uk/venues/listing/colchester-jazz-club",
+      "note": "NEW 2026-07-19: occasionally books touring trad bands (Sarah Spencer 26 Jul) — cheap Jazz Guide re-check; ~55 min from Liverpool Street."
+    },
+    {
+      "name": "The Jazz Centre UK",
+      "area": "Southend-on-Sea, Essex",
+      "genres": [
+        "hot jazz",
+        "New Orleans / trad jazz",
+        "swing"
+      ],
+      "url": "https://www.thejazzcentreuk.co.uk/upcoming-events",
+      "note": "NEW 2026-09-08: productive authoritative heritage-jazz calendar with exact dates, times, prices and individual Wix event pages. Mixed programme, so filter out modern/free-improv rows; the strong trad/hot-jazz strand surfaced Great British Jazz Band, Shirt Tail Stompers, Duncan Hemstock and Rico Tomasso. Southend is a long day-trip from Surbiton, so require a very strong genre or priority-act match."
+    },
+    {
+      "name": "Twickenham Jazz Club",
+      "area": "The Cabbage Patch, Twickenham",
+      "genres": [
+        "gypsy jazz",
+        "hot jazz",
+        "swing"
+      ],
+      "url": "https://twickenhamjazzclub.com/",
+      "note": "NEW 2026-09-02: easy-local Wednesday club with a server-rendered season programme and exact Eventbrite listings. Filter its predominantly mainstream/modern calendar, but prioritise Django, early-jazz and classic-swing programmes; surfaced Harry Diplock on 30 Sep."
+    },
+    {
+      "name": "Paper Moon at Hargrave Hall",
+      "area": "Archway, North London",
+      "genres": [
+        "gypsy jazz",
+        "hot jazz",
+        "swing"
+      ],
+      "url": "https://papermoonclub.wordpress.com/",
+      "note": "NEW 2026-09-02: recurring vintage-jazz social-dance club. The organiser diary gives exact dates and named live bands, but ticket pages may be Cloudflare-walled; never infer times or prices from older posts. Surfaced Benoit Viellefon on 18 Oct and a 13 Dec Christmas lead."
+    },
+    {
+      "name": "Café Boheme",
+      "area": "Soho, London",
+      "genres": [
+        "hot jazz",
+        "gypsy jazz",
+        "New Orleans / trad jazz",
+        "swing",
+        "Americana",
+        "honky tonk",
+        "cajun",
+        "blues",
+        "country blues",
+        "ragtime"
+      ],
+      "url": "https://www.cafeboheme.co.uk/live-music",
+      "note": "Productive official monthly daytime roster with exact artist/date pairings. Apply strict artist-by-artist genre filtering because the wider schedule is mixed, and use each act's actual genre rather than a proxy."
+    },
+    {
+      "name": "Waterloo Ceilidhs at St John's Waterloo",
+      "area": "Waterloo, London",
+      "genres": [
+        "English folk",
+        "folk dance / ceilidh"
+      ],
+      "url": "https://waterlooceilidhs.co.uk/",
+      "note": "Named live-band traditional English dances opposite Waterloo station. Check https://wegottickets.com/waterlooceilidhs for exact dates, start times and lineups. 30 Oct Brown Boots Boogie Band and 4 Dec Banter confirmed for 2026."
+    },
+    {
+      "name": "Folk at the cornerHOUSE",
+      "area": "Surbiton / Tolworth",
+      "genres": [
+        "English folk",
+        "Irish trad",
+        "Scottish folk",
+        "British folk"
+      ],
+      "url": "https://www.thecornerhouse.org/whats-on",
+      "note": "Very local recurring folk strand. Use the current /whats-on route, not old /events/. Cross-check artist tour pages and ticket times; Wilderness Yet 13 Oct 2026 surfaced here. Skip tribute/theatre and generic singer-songwriter bills."
+    },
     {
       "name": "Knees Up Cecil Sharp Ceilidhs",
       "area": "Camden, London",
@@ -474,8 +1229,27 @@
       "url": "https://www.islingtonfolkclub.co.uk/programme.html",
       "note": "NEW 2 Oct 2026: explicit 2026/2027 dated programme at Brewhouse & Kitchen, 2a Corsica Street. Homepage supplies 20:00 start, 19:30 doors and public admission. Productive for English traditional song, dance tunes and Appalachian old-time; filter generic songwriting, folk-rock and comedy. Direct HTML works when web extraction returns 403."
     },
-    {"name": "Fiddle Paradiddle Pop-up Ceilidh", "area": "Balham, London", "genres": ["folk dance / ceilidh", "Scottish folk"], "url": "https://popupceilidh.co.uk/", "note": "NEW 8 Oct 2026: named live band and callers, with individually dated pages for The Bedford and St Thomas Church in Balham. Follow each event ticket link to DesignMyNight for admission and first-dance times; distinguish doors from dancing. Do not extrapolate recurrence. Balham via Clapham Junction is the priority; apply a stricter travel threshold to Reading and other branches."},
-    {"name": "Jazz Caf? POSK", "area": "Hammersmith, London", "genres": ["gypsy jazz", "Balkan / klezmer", "swing"], "url": "https://posk.org/en/events/", "note": "NEW 8 Oct 2026: Polish cultural centre programme and official ticket organiser https://www.eventbrite.co.uk/o/jazz-cafe-posk-75916550803 . Productive for 23 Oct Jakub Cywi?ski with Piotr Jordan, Zac Gvi and Charlie Wheatley. Much of the programme is modern jazz: include only explicit traditional, gypsy-jazz or Eastern European repertoire. Check the exact date, line-up and King Street venue, not just the word jazz."},
+    {
+      "name": "Fiddle Paradiddle Pop-up Ceilidh",
+      "area": "Balham, London",
+      "genres": [
+        "folk dance / ceilidh",
+        "Scottish folk"
+      ],
+      "url": "https://popupceilidh.co.uk/",
+      "note": "NEW 8 Oct 2026: named live band and callers, with individually dated pages for The Bedford and St Thomas Church in Balham. Follow each event ticket link to DesignMyNight for admission and first-dance times; distinguish doors from dancing. Do not extrapolate recurrence. Balham via Clapham Junction is the priority; apply a stricter travel threshold to Reading and other branches."
+    },
+    {
+      "name": "Jazz Caf? POSK",
+      "area": "Hammersmith, London",
+      "genres": [
+        "gypsy jazz",
+        "Balkan / klezmer",
+        "swing"
+      ],
+      "url": "https://posk.org/en/events/",
+      "note": "NEW 8 Oct 2026: Polish cultural centre programme and official ticket organiser https://www.eventbrite.co.uk/o/jazz-cafe-posk-75916550803 . Productive for 23 Oct Jakub Cywi?ski with Piotr Jordan, Zac Gvi and Charlie Wheatley. Much of the programme is modern jazz: include only explicit traditional, gypsy-jazz or Eastern European repertoire. Check the exact date, line-up and King Street venue, not just the word jazz."
+    },
     {
       "name": "London Balfolk - named-band Grand Bals",
       "area": "Hampstead, London",
@@ -531,7 +1305,11 @@
     {
       "name": "The Rose Hill",
       "area": "Brighton, East Sussex",
-      "genres": ["old-time", "folk", "folk dance / ceilidh"],
+      "genres": [
+        "old-time",
+        "folk",
+        "folk dance / ceilidh"
+      ],
       "url": "https://therosehill.co.uk/",
       "note": "Selective day-trip source: Appalachian step-dance networks led to the dated 29 November 2026 old-time session with Guy Hayes and Ian Kearey. Inspect individual event pages for full year, workshop versus music-session times and separate prices. Require a strong traditional/acoustic match and explicit travel note; most experimental, electronic and contemporary programming is outside scope. Do not infer a recurring session from one date."
     },
@@ -546,9 +1324,18 @@
     }
   ],
   "closedOrDefunct": [
-    { "name": "Le QuecumBar & Brasserie", "note": "PERMANENTLY CLOSED since April 2022 after 19 years. Was 'the' London gypsy-jazz venue — do NOT re-add or chase for listings." },
-    { "name": "Kansas Smitty's (Broadway Market bar)", "note": "Bar closed; the house band now plays mainly private bookings/festivals, not a fixed public London residency. Watch for one-off/festival dates only." },
-    { "name": "Nightjar Carnaby", "note": "CLOSED. The official site now has a closure notice; only crawl the Shoreditch listings/feed." }
+    {
+      "name": "Le QuecumBar & Brasserie",
+      "note": "PERMANENTLY CLOSED since April 2022 after 19 years. Was 'the' London gypsy-jazz venue — do NOT re-add or chase for listings."
+    },
+    {
+      "name": "Kansas Smitty's (Broadway Market bar)",
+      "note": "Bar closed; the house band now plays mainly private bookings/festivals, not a fixed public London residency. Watch for one-off/festival dates only."
+    },
+    {
+      "name": "Nightjar Carnaby",
+      "note": "CLOSED. The official site now has a closure notice; only crawl the Shoreditch listings/feed."
+    }
   ],
   "aggregators": [
     {
@@ -591,7 +1378,14 @@
       "url": "https://thenestcollective.co.uk/events",
       "note": "Promoter for live folk concerts and Ceilidh Liberation Front dances. Check family and evening bookings separately on shared dates."
     },
-    {"name":"Pilgrim Morris - Guildford traditional music and customs","url":"https://www.pilgrimmorris.org.uk/events/","secondaryUrls":["https://www.pilgrimmorris.org.uk/twelfth-night/"],"note":"Official Guildford-area dance-out diary and Twelfth Night route for traditional carols and Morris. Pair the annual itinerary with a dated current-year listing before including it."},
+    {
+      "name": "Pilgrim Morris - Guildford traditional music and customs",
+      "url": "https://www.pilgrimmorris.org.uk/events/",
+      "secondaryUrls": [
+        "https://www.pilgrimmorris.org.uk/twelfth-night/"
+      ],
+      "note": "Official Guildford-area dance-out diary and Twelfth Night route for traditional carols and Morris. Pair the annual itinerary with a dated current-year listing before including it."
+    },
     {
       "name": "Kathryn Tickell - official live dates",
       "url": "https://www.kathryntickell.com/live-dates",
@@ -610,7 +1404,9 @@
     {
       "name": "London Sacred Harp - annual singing gatherings",
       "url": "https://londonsacredharp.org/london-all-day/",
-      "secondaryUrls": ["https://londonsacredharp.org/upcoming-singings/"],
+      "secondaryUrls": [
+        "https://londonsacredharp.org/upcoming-singings/"
+      ],
       "note": "29 Oct 2026: annual 31 Oct / 1 Nov 2026 gathering is explicitly dated. Participatory American shape-note folk-hymn singing, not a staged concert; new singers and all beliefs welcome. Prefer the dedicated current-year section over the general calendar for singing versus registration times. Older years share the same page; never mix them. Keep ordinary singing-school classes out of the radar."
     },
     {
@@ -618,34 +1414,146 @@
       "url": "https://rockinrootsevents.co.uk/",
       "note": "29 Oct 2026: exact promoter page and Gigantic ticket confirm Nothing in Rambling plus Kaspar & Lucy at Bromley Little Theatre on 9 May 2027. Productive for early acoustic Delta/Hill Country blues. Apply strict repertoire and travel checks; do not import generic electric blues-rock or tribute shows."
     },
-    { "name": "Mambo Jambo official dates", "url": "https://mambojambo.co.uk/events/list/", "note": "Artist-owned calendar recovered The Lamb Surbiton on 24 Sep 2026 while the pub roster lagged. Acoustic roots duo with traditional tunes and vintage swing in a broader world/folk repertoire: low local threshold at The Lamb, strict filter elsewhere. Do not confuse with Spanish band Los Mambo Jambo. Start time was not published." },
-    { "name": "Songkick", "url": "https://www.songkick.com/", "note": "Artist/venue calendar pages work via plain fetch when you know the exact ID (Rob Heron 3743871, Boaters Inn 4052839); search is JS-walled and feeds curl decoy trending artists — WebSearch for the ID first." },
-    { "name": "Bandsintown", "url": "https://www.bandsintown.com/", "note": "Effectively DEAD 2026-07-19: browse 403s even with Chrome UA and rest.bandsintown.com now returns an explicit auth-deny. Don't retry." },
-    { "name": "DICE API (unified_search)", "url": "https://dice.fm/", "note": "CRACKED 2026-07-19: unauthenticated POST to api.dice.fm/unified_search with {\"q\":\"<venue or artist>\",\"lat\":51.5074,\"lng\":-0.1278} returns dated events with venue and price (prices in pence: 2225 = £22.25). VENUE-NAME queries sweep whole programmes (Toulouse Lautrec, Morocco Bound, Piano Smithfield); genre keywords mostly return fallback/trending noise — filter by expected venue. The JS-only browse pages remain useless." },
-    { "name": "FOAOTMAD session list", "url": "https://foaotmad.weebly.com/session-list.html", "note": "NEW 2026-07-19: the old-time association's London/SE session map — Cock Tavern slow jam (explicit summer dates), Lucas Arms 1st/3rd Sun, Biddle Brothers 1st Wed, Prince of Wales Feathers (no anchor date). First old-time fixtures for the radar; re-check for date exceptions each run." },
-    { "name": "SwingPlanIt", "url": "https://www.swingplanit.com/", "note": "NEW 2026-07-22: worldwide swing-dance festival calendar — clean UK weekender list with live-band flags in the event blurbs (source of Cambridge Lindy Exchange 30 Oct–1 Nov). Check each run for new UK/SE weekenders." },
-    { "name": "Bishopsgate Institute Spektrix API", "url": "https://system.spektrix.com/bishopsgateinstitute/api/v3/events", "note": "NEW 2026-07-22: the whats-on page is a Vue app, but this public Spektrix API (+ /events/{id}/instances) lists everything on sale — authoritative for Swing Live (2026 run ends 18 Sep; Horsfall 20 Nov + 19 Dec party not on sale yet). Beats swingpatrol.co.uk's stale pages." },
-    { "name": "WeGotTickets venue/promoter pages", "url": "https://wegottickets.com/JamboreeVenue", "note": "NEW 2026-07-25: site SEARCH is broken (params ignored) but venue pages (/JamboreeVenue) and promoter feeds (/f/NNNNN) are fully server-rendered — find entry points via WebSearch site:wegottickets.com. Good secondary confirmation source." },
-    { "name": "Skiddle", "url": "https://www.skiddle.com/", "note": "UK-wide listings; date-filter." },
-    { "name": "Ents24", "url": "https://www.ents24.com/", "note": "UK gig aggregator." },
-    { "name": "Gypsy Jazz Agenda", "url": "https://tbouttaz.github.io/GypsyJazzAgenda/", "note": "Community-maintained gypsy-jazz festival/gig calendar. 2026-07 check: festivals listed by month with no years — low value for dated London gigs." },
-    { "name": "Sol Grimshaw gig guide", "url": "https://www.solgrimshaw.com/events-1", "note": "STRONG find (2026-07): London gypsy-jazz guitarist's own guide lists full dates for Fidelio Hot Club, Crazy Coqs and other Hot Club-circuit shows. Artist gig guides beat broken venue calendars." },
-    { "name": "Doolally Tap gig diary", "url": "https://doolallytap.net/upcoming-gigs", "note": "ALWAYS-INCLUDE artist source. Official hot-jazz/jug-band diary with exact times and venues; surfaced Sidcup Jazz Club, Gabriel's Wharf and a monthly Ivy House Sunday run through Dec. User saw them in Sep 2026 and says they were great. Prefer this over generic artist aggregators and check @doolallytapjazz for late additions." },
-    { "name": "Halibuts swing listings", "url": "https://halibuts.com/genre/swing", "note": "London swing-genre gig aggregator; surfaced Jamboree/Nightjar/Pheasantry swing nights. KEY TRICK (2026-07-13): pagination ?page=N steps week-by-week (date-filter GET params are ignored); event-detail pages carry full date/time. 2026-07-19: swing genre exhausted at ~page 17 (late Dec 2026); heavy noise from Sinatra The Musical and Boisdale crooner residencies tagged 'swing' — filter by venue/title. Dates still worth year-verification against the venue." },
-    { "name": "Down for the Count — live dates", "url": "https://www.downforthecount.co.uk/live-dates/", "note": "UK's busiest vintage-swing orchestra; own tour page is well-dated (Cadogan Hall, Pizza Express Live shows)." },
-    { "name": "EFDSS Spektrix API", "url": "https://sales.efdss.org/efdss/api/v3/events", "note": "Cecil Sharp House HTML 403s scrapers, but this public API returns the full event feed as JSON — the reliable way to check for cajun/old-time/square-dance programming. The /instances endpoint gives per-date times (used for Barndance Nov/Dec 2026)." },
-    { "name": "The Jazz Guide", "url": "https://www.thejazzguide.co.uk/", "note": "MAJOR find (2026-07): dated diaries for the suburban trad-jazz club circuit (Epsom Hot Jazz Club, Old Barn Hall Bookham, Pump House Watford, Amersham Jazz Club, Spice of Life lunches, Winning Post, 46 Club Uxbridge, Riverhead Sevenoaks). Year unprinted — weekday-check every date. Venue index paginates ?start=N (11 pages, ~85 venues); the national /gigs-and-events/ listing also paginates ?start=N (steps of 20, last page start=140) and is server-rendered. PARSING TRAP (2026-07-19): the national listing interleaves Premium Listing cards (h3.card__title) with plain rows (h4) — naive scraping pairs a row's title with a card's venue and fabricates phantom gigs; parse them separately. WebFetch summaries also invent weekdays on these pages — cross-check raw HTML. Winning Post venue page now 404s (its gigs still appear in the national listing). Diaries are rolling ~4–7 week windows — re-scrape monthly." },
-    { "name": "Swing Patrol — Bishopsgate Swing Live", "url": "https://www.swingpatrol.co.uk/events/", "note": "Monthly LIVE-BAND swing dances and balls at Bishopsgate Institute — distinct from the DJ-only 'Swing Den' first-Fridays (skip those). REFRESHED 2026-08-18: Performance Ball 17 Oct and Christmas Party 19 Dec are dated/on sale; bands remain TBA, so keep the explicit TBA artist labels until announced. URL pattern /events/{slug}/DD-MM-YYYY/ can redirect; verify the final page." },
-    { "name": "Swingland live-music events", "url": "https://www.swingland.com/live-music-events/", "note": "REFRESHED 2 Oct 2026: read /live-music-events/ highlights and follow individual /c-jam/schedule/YYYYMMDD/ pages. The generic timetable differs from Christmas live-band timings. Confirmed Shirt Tail Stompers at The Bedford 15 Dec and Rhythm Kitchen/Louise Cookman Winter Swing Ball 12 Dec. Filter ordinary DJ-only socials." },
-    { "name": "UK Jazz News", "url": "https://ukjazznews.com/", "note": "londonjazznews.com 301s here. WebFetch 403s but Chrome-UA curl works; article index is JS-loaded BUT the WordPress REST API works: /wp-json/wp/v2/posts?search=... — useful for previews/leads rather than dated listings. Article pages 403 too, but /wp-json/wp/v2/posts?slug=<slug> returns the full article body via curl (2026-07-13: surfaced the Ewan Bleach Fleeting Paradise Jamboree residency)." },
-    { "name": "Jive Aces tour page", "url": "https://jiveaces.org/tour", "note": "UK's hardest-gigging jump-jive/swing band; own gig guide is fully dated (100 Club, Gatehouse, Beaverwood + South-East one-offs)." },
-    { "name": "Ags Connolly shows page", "url": "https://agsconnolly.com/shows/", "note": "Primary source for UK trad-country dates (403s WebFetch — use Chrome-UA curl); also surfaces Dave Sutherland bookings." },
-    { "name": "Benoit Viellefon concerts page", "url": "https://benoitviellefon.com/concerts", "note": "Artist gig guide (Bandsintown widget) for hot-club swing dates: Bishopsgate Swing Den, Green Note, South-coast day-trips." },
-    { "name": "Eventbrite keyword-search pages", "url": "https://www.eventbrite.co.uk/d/united-kingdom--london/gypsy-jazz/", "note": "PRODUCTIVE angle (2026-07-13): the /d/united-kingdom--london/<keyword>/ search pages read fine via plain fetch and event pages embed JSON-LD dates. Best keywords: gypsy jazz, trad jazz, honky tonk, swing dance live band, cajun ('zydeco'/'skiffle' return noise). Surfaced Charles Morris Jazzmen + cross-confirmed Jamboree one-offs. NB See Tickets and TicketSource are bot-blocked/JS-only — dead ends, don't retry." },
-    { "name": "Shrewsbury Django Fest", "url": "https://www.shrewsburydjangofest.co.uk/", "note": "NEW 2026-09-02: annual specialist gypsy-jazz weekend whose homepage and ticket page expose current-year dates, artists and weekend price. The schedule page can lag a year, so do not borrow daily times until it is refreshed; far/overnight threshold applies." },
-    { "name": "Irish Music and Dance in London tickets", "url": "https://imdl.giftpro.co.uk/", "note": "Promoter-owned traditional Irish concerts and Return to London Town ceili tickets. Exact date/year, named musicians and venue changes are explicit; use the Irish trad canonical label and stricter travel filter for north London." },
-    {"name": "Jazz in The Spa - priority-act tour cross-check", "url": "https://www.jazzinthespa.co.uk/", "note": "Boston Spa Village Hall, West Yorkshire. Official programme explicitly pairs artists with month/year and date. Productive on 5 Oct 2026: Ewan Bleach and Cable Street Rag Band, 7 Nov at 20:00, absent from the artist diary. Far outside normal radius: use for mandatory priority-act public dates with an overnight-travel note; do not import the whole programme."},
-    {"name": "Fever - exact roots gig ticket pages", "url": "https://feverup.com/en/london", "note": "NEW 8 Oct 2026: exact bookable listing https://feverup.com/m/791290 resolved Sol?s Hot Town Stompers at Morocco Bound Bermondsey on 22 Nov. Useful alternative when DICE or a venue embed is thin; verify the year, selected date, named band and venue branch against organiser context. Exclude candlelight tributes, generic jazz experiences and algorithmic similar-event suggestions."},
+    {
+      "name": "Mambo Jambo official dates",
+      "url": "https://mambojambo.co.uk/events/list/",
+      "note": "Artist-owned calendar recovered The Lamb Surbiton on 24 Sep 2026 while the pub roster lagged. Acoustic roots duo with traditional tunes and vintage swing in a broader world/folk repertoire: low local threshold at The Lamb, strict filter elsewhere. Do not confuse with Spanish band Los Mambo Jambo. Start time was not published."
+    },
+    {
+      "name": "Songkick",
+      "url": "https://www.songkick.com/",
+      "note": "Artist/venue calendar pages work via plain fetch when you know the exact ID (Rob Heron 3743871, Boaters Inn 4052839); search is JS-walled and feeds curl decoy trending artists — WebSearch for the ID first."
+    },
+    {
+      "name": "Bandsintown",
+      "url": "https://www.bandsintown.com/",
+      "note": "Effectively DEAD 2026-07-19: browse 403s even with Chrome UA and rest.bandsintown.com now returns an explicit auth-deny. Don't retry."
+    },
+    {
+      "name": "DICE API (unified_search)",
+      "url": "https://dice.fm/",
+      "note": "CRACKED 2026-07-19: unauthenticated POST to api.dice.fm/unified_search with {\"q\":\"<venue or artist>\",\"lat\":51.5074,\"lng\":-0.1278} returns dated events with venue and price (prices in pence: 2225 = £22.25). VENUE-NAME queries sweep whole programmes (Toulouse Lautrec, Morocco Bound, Piano Smithfield); genre keywords mostly return fallback/trending noise — filter by expected venue. The JS-only browse pages remain useless."
+    },
+    {
+      "name": "FOAOTMAD session list",
+      "url": "https://foaotmad.weebly.com/session-list.html",
+      "note": "NEW 2026-07-19: the old-time association's London/SE session map — Cock Tavern slow jam (explicit summer dates), Lucas Arms 1st/3rd Sun, Biddle Brothers 1st Wed, Prince of Wales Feathers (no anchor date). First old-time fixtures for the radar; re-check for date exceptions each run."
+    },
+    {
+      "name": "SwingPlanIt",
+      "url": "https://www.swingplanit.com/",
+      "note": "NEW 2026-07-22: worldwide swing-dance festival calendar — clean UK weekender list with live-band flags in the event blurbs (source of Cambridge Lindy Exchange 30 Oct–1 Nov). Check each run for new UK/SE weekenders."
+    },
+    {
+      "name": "Bishopsgate Institute Spektrix API",
+      "url": "https://system.spektrix.com/bishopsgateinstitute/api/v3/events",
+      "note": "NEW 2026-07-22: the whats-on page is a Vue app, but this public Spektrix API (+ /events/{id}/instances) lists everything on sale — authoritative for Swing Live (2026 run ends 18 Sep; Horsfall 20 Nov + 19 Dec party not on sale yet). Beats swingpatrol.co.uk's stale pages."
+    },
+    {
+      "name": "WeGotTickets venue/promoter pages",
+      "url": "https://wegottickets.com/JamboreeVenue",
+      "note": "NEW 2026-07-25: site SEARCH is broken (params ignored) but venue pages (/JamboreeVenue) and promoter feeds (/f/NNNNN) are fully server-rendered — find entry points via WebSearch site:wegottickets.com. Good secondary confirmation source."
+    },
+    {
+      "name": "Skiddle",
+      "url": "https://www.skiddle.com/",
+      "note": "UK-wide listings; date-filter."
+    },
+    {
+      "name": "Ents24",
+      "url": "https://www.ents24.com/",
+      "note": "UK gig aggregator."
+    },
+    {
+      "name": "Gypsy Jazz Agenda",
+      "url": "https://tbouttaz.github.io/GypsyJazzAgenda/",
+      "note": "Community-maintained gypsy-jazz festival/gig calendar. 2026-07 check: festivals listed by month with no years — low value for dated London gigs."
+    },
+    {
+      "name": "Sol Grimshaw gig guide",
+      "url": "https://www.solgrimshaw.com/events-1",
+      "note": "STRONG find (2026-07): London gypsy-jazz guitarist's own guide lists full dates for Fidelio Hot Club, Crazy Coqs and other Hot Club-circuit shows. Artist gig guides beat broken venue calendars."
+    },
+    {
+      "name": "Doolally Tap gig diary",
+      "url": "https://doolallytap.net/upcoming-gigs",
+      "note": "ALWAYS-INCLUDE artist source. Official hot-jazz/jug-band diary with exact times and venues; surfaced Sidcup Jazz Club, Gabriel's Wharf and a monthly Ivy House Sunday run through Dec. User saw them in Sep 2026 and says they were great. Prefer this over generic artist aggregators and check @doolallytapjazz for late additions."
+    },
+    {
+      "name": "Halibuts swing listings",
+      "url": "https://halibuts.com/genre/swing",
+      "note": "London swing-genre gig aggregator; surfaced Jamboree/Nightjar/Pheasantry swing nights. KEY TRICK (2026-07-13): pagination ?page=N steps week-by-week (date-filter GET params are ignored); event-detail pages carry full date/time. 2026-07-19: swing genre exhausted at ~page 17 (late Dec 2026); heavy noise from Sinatra The Musical and Boisdale crooner residencies tagged 'swing' — filter by venue/title. Dates still worth year-verification against the venue."
+    },
+    {
+      "name": "Down for the Count — live dates",
+      "url": "https://www.downforthecount.co.uk/live-dates/",
+      "note": "UK's busiest vintage-swing orchestra; own tour page is well-dated (Cadogan Hall, Pizza Express Live shows)."
+    },
+    {
+      "name": "EFDSS Spektrix API",
+      "url": "https://sales.efdss.org/efdss/api/v3/events",
+      "note": "Cecil Sharp House HTML 403s scrapers, but this public API returns the full event feed as JSON — the reliable way to check for cajun/old-time/square-dance programming. The /instances endpoint gives per-date times (used for Barndance Nov/Dec 2026)."
+    },
+    {
+      "name": "The Jazz Guide",
+      "url": "https://www.thejazzguide.co.uk/",
+      "note": "MAJOR find (2026-07): dated diaries for the suburban trad-jazz club circuit (Epsom Hot Jazz Club, Old Barn Hall Bookham, Pump House Watford, Amersham Jazz Club, Spice of Life lunches, Winning Post, 46 Club Uxbridge, Riverhead Sevenoaks). Year unprinted — weekday-check every date. Venue index paginates ?start=N (11 pages, ~85 venues); the national /gigs-and-events/ listing also paginates ?start=N (steps of 20, last page start=140) and is server-rendered. PARSING TRAP (2026-07-19): the national listing interleaves Premium Listing cards (h3.card__title) with plain rows (h4) — naive scraping pairs a row's title with a card's venue and fabricates phantom gigs; parse them separately. WebFetch summaries also invent weekdays on these pages — cross-check raw HTML. Winning Post venue page now 404s (its gigs still appear in the national listing). Diaries are rolling ~4–7 week windows — re-scrape monthly."
+    },
+    {
+      "name": "Swing Patrol — Bishopsgate Swing Live",
+      "url": "https://www.swingpatrol.co.uk/events/",
+      "note": "Monthly LIVE-BAND swing dances and balls at Bishopsgate Institute — distinct from the DJ-only 'Swing Den' first-Fridays (skip those). REFRESHED 2026-08-18: Performance Ball 17 Oct and Christmas Party 19 Dec are dated/on sale; bands remain TBA, so keep the explicit TBA artist labels until announced. URL pattern /events/{slug}/DD-MM-YYYY/ can redirect; verify the final page."
+    },
+    {
+      "name": "Swingland live-music events",
+      "url": "https://www.swingland.com/live-music-events/",
+      "note": "REFRESHED 2 Oct 2026: read /live-music-events/ highlights and follow individual /c-jam/schedule/YYYYMMDD/ pages. The generic timetable differs from Christmas live-band timings. Confirmed Shirt Tail Stompers at The Bedford 15 Dec and Rhythm Kitchen/Louise Cookman Winter Swing Ball 12 Dec. Filter ordinary DJ-only socials."
+    },
+    {
+      "name": "UK Jazz News",
+      "url": "https://ukjazznews.com/",
+      "note": "londonjazznews.com 301s here. WebFetch 403s but Chrome-UA curl works; article index is JS-loaded BUT the WordPress REST API works: /wp-json/wp/v2/posts?search=... — useful for previews/leads rather than dated listings. Article pages 403 too, but /wp-json/wp/v2/posts?slug=<slug> returns the full article body via curl (2026-07-13: surfaced the Ewan Bleach Fleeting Paradise Jamboree residency)."
+    },
+    {
+      "name": "Jive Aces tour page",
+      "url": "https://jiveaces.org/tour",
+      "note": "UK's hardest-gigging jump-jive/swing band; own gig guide is fully dated (100 Club, Gatehouse, Beaverwood + South-East one-offs)."
+    },
+    {
+      "name": "Ags Connolly shows page",
+      "url": "https://agsconnolly.com/shows/",
+      "note": "Primary source for UK trad-country dates (403s WebFetch — use Chrome-UA curl); also surfaces Dave Sutherland bookings."
+    },
+    {
+      "name": "Benoit Viellefon concerts page",
+      "url": "https://benoitviellefon.com/concerts",
+      "note": "Artist gig guide (Bandsintown widget) for hot-club swing dates: Bishopsgate Swing Den, Green Note, South-coast day-trips."
+    },
+    {
+      "name": "Eventbrite keyword-search pages",
+      "url": "https://www.eventbrite.co.uk/d/united-kingdom--london/gypsy-jazz/",
+      "note": "PRODUCTIVE angle (2026-07-13): the /d/united-kingdom--london/<keyword>/ search pages read fine via plain fetch and event pages embed JSON-LD dates. Best keywords: gypsy jazz, trad jazz, honky tonk, swing dance live band, cajun ('zydeco'/'skiffle' return noise). Surfaced Charles Morris Jazzmen + cross-confirmed Jamboree one-offs. NB See Tickets and TicketSource are bot-blocked/JS-only — dead ends, don't retry."
+    },
+    {
+      "name": "Shrewsbury Django Fest",
+      "url": "https://www.shrewsburydjangofest.co.uk/",
+      "note": "NEW 2026-09-02: annual specialist gypsy-jazz weekend whose homepage and ticket page expose current-year dates, artists and weekend price. The schedule page can lag a year, so do not borrow daily times until it is refreshed; far/overnight threshold applies."
+    },
+    {
+      "name": "Irish Music and Dance in London tickets",
+      "url": "https://imdl.giftpro.co.uk/",
+      "note": "Promoter-owned traditional Irish concerts and Return to London Town ceili tickets. Exact date/year, named musicians and venue changes are explicit; use the Irish trad canonical label and stricter travel filter for north London."
+    },
+    {
+      "name": "Jazz in The Spa - priority-act tour cross-check",
+      "url": "https://www.jazzinthespa.co.uk/",
+      "note": "Boston Spa Village Hall, West Yorkshire. Official programme explicitly pairs artists with month/year and date. Productive on 5 Oct 2026: Ewan Bleach and Cable Street Rag Band, 7 Nov at 20:00, absent from the artist diary. Far outside normal radius: use for mandatory priority-act public dates with an overnight-travel note; do not import the whole programme."
+    },
+    {
+      "name": "Fever - exact roots gig ticket pages",
+      "url": "https://feverup.com/en/london",
+      "note": "NEW 8 Oct 2026: exact bookable listing https://feverup.com/m/791290 resolved Sol?s Hot Town Stompers at Morocco Bound Bermondsey on 22 Nov. Useful alternative when DICE or a venue embed is thin; verify the year, selected date, named band and venue branch against organiser context. Exclude candlelight tributes, generic jazz experiences and algorithmic similar-event suggestions."
+    },
     {
       "name": "Music at Marigolds - priority jug/trad bookings",
       "url": "https://musicatmarigolds.co.uk/pages/gigs.htm",
@@ -735,7 +1643,6 @@
     "jug band skiffle London 2026",
     "trad jazz Kingston Richmond Twickenham 2026",
     "Fidelio Hot Club Clerkenwell",
-    "gypsy jazz The Hum Stoke Newington",
     "Plaquemine Lock live music zydeco",
     "Ram Jam Records Grey Horse Kingston jazz",
     "gypsy jazz festival UK 2026",
@@ -796,7 +1703,6 @@
     "Eel Pie Club Cabbage Patch roots blues swing 2026",
     "Twickenham Jazz Club Django swing programme 2026",
     "Paper Moon Hargrave Hall live gypsy jazz dance 2026",
-    "Hackney Folk Club old-time traditional London 2026",
     "Ron's Honky Tonk Fabal Beerhall dates",
     "Café Boheme Soho live music Ewan Bleach hot jazz",
     "Waterloo Ceilidhs Brown Boots Banter WeGotTickets",

@@ -1,6 +1,7 @@
 // Validates gig-data.json and the generated gig-radar files.
 // Prints a JSON summary and exits non-zero on any hard error.
 
+import { isHackneyVenue } from './hackney-exclusion.mjs';
 import fs from "node:fs";
 import vm from "node:vm";
 
@@ -45,6 +46,7 @@ const seen = new Map();
 let past = 0;
 
 for (const g of data.gigs || []) {
+  if (isHackneyVenue(g)) throw new Error('Excluded Hackney venue: ' + g.id);
   if (!g.id || !ID_RE.test(g.id)) throw new Error(`Gig has bad/missing id: ${JSON.stringify(g.id)}`);
   if (ids.has(g.id)) throw new Error(`Duplicate gig id: ${g.id}`);
   ids.add(g.id);
