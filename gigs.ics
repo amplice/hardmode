@@ -231,6 +231,15 @@ DESCRIPTION:Genres: swing · blues\nCost: £12 cover\; late set from 22:30 £6\n
 URL:https://www.oriolebar.com/oriole-music/aisha-khan-trio-oriole
 END:VEVENT
 BEGIN:VEVENT
+UID:g20261219-pinstripesuit-nightjar@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20261219T210000
+SUMMARY:Pinstripe Suit — Pinstripe Suit at Nightjar
+LOCATION:Nightjar\, Shoreditch\, London
+DESCRIPTION:Genres: swing\nCost: £10 music cover\nClassic swing alongside swing revival numbers and originals by pianist Robin Phillips. The separate midnight set costs extra.\nhttps://www.barnightjar.com/shoreditch-listings/pinstripe-suit-live
+URL:https://www.barnightjar.com/shoreditch-listings/pinstripe-suit-live
+END:VEVENT
+BEGIN:VEVENT
 UID:g20261219-raygelato@local-events-gig-radar
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261219
@@ -422,6 +431,15 @@ DESCRIPTION:Genres: English folk · folk dance / ceilidh\nThe dance side starts 
 URL:https://www.quaggymorris.co.uk/events.html
 END:VEVENT
 BEGIN:VEVENT
+UID:g20261222-ericranzoni@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20261222T210000
+SUMMARY:Eric Ranzoni — Eric Ranzoni at Nightjar
+LOCATION:Nightjar\, Shoreditch\, London
+DESCRIPTION:Genres: blues · country blues\nCost: £6 cover\nSolo blues piano and vocals. Nightjar bills this as a Delta blues and boogie-woogie set.\nhttps://www.barnightjar.com/shoreditch-listings/eric-ranzoni-w498p
+URL:https://www.barnightjar.com/shoreditch-listings/eric-ranzoni-w498p
+END:VEVENT
+BEGIN:VEVENT
 UID:g20261223-jamiesafir@local-events-gig-radar
 DTSTAMP:20261217T000000Z
 DTSTART:20261223T123000
@@ -521,6 +539,15 @@ DESCRIPTION:Genres: Afro-roots\nCost: Free\nGuinean singer and guitarist playing
 URL:https://magicgardenpub.com/event/world-music-method-presents-mosi-conde-guinea-the-magic-garden/
 END:VEVENT
 BEGIN:VEVENT
+UID:g20261228-benmartyn@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20261228T210000
+SUMMARY:Ben Martyn — Ben Martyn at Nightjar
+LOCATION:Nightjar\, Shoreditch\, London
+DESCRIPTION:Genres: rhythm and blues · blues\nCost: £6 cover\nLouisiana piano drawing on Fats Domino and Professor Longhair.\nhttps://www.barnightjar.com/shoreditch-listings/ben-martyn-solo-blues-piano-ng7zk
+URL:https://www.barnightjar.com/shoreditch-listings/ben-martyn-solo-blues-piano-ng7zk
+END:VEVENT
+BEGIN:VEVENT
 UID:g20261229-dftccadogan@local-events-gig-radar
 DTSTAMP:20261217T000000Z
 DTSTART:20261229T140000
@@ -582,6 +609,15 @@ SUMMARY:Eric Ranzoni — Eric Ranzoni
 LOCATION:Oriole Bar\, Covent Garden\, London
 DESCRIPTION:Genres: blues\nCost: £6 music cover\nSolo blues piano and vocals from the pianist who plays with Mud Morganfield.\nhttps://www.oriolebar.com/oriole-music/eric-ranzoni-solo
 URL:https://www.oriolebar.com/oriole-music/eric-ranzoni-solo
+END:VEVENT
+BEGIN:VEVENT
+UID:g20261230-tjjohnson@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20261230T210000
+SUMMARY:TJ Johnson — TJ Johnson at Nightjar
+LOCATION:Nightjar\, Shoreditch\, London
+DESCRIPTION:Genres: swing · blues · gospel\nCost: £6 cover\nBackroom swing and blues\, with country and gospel in the repertoire.\nhttps://www.barnightjar.com/shoreditch-listings/tj-johnson-duo
+URL:https://www.barnightjar.com/shoreditch-listings/tj-johnson-duo
 END:VEVENT
 BEGIN:VEVENT
 UID:g20261231-fifilamer-boheme@local-events-gig-radar
@@ -701,6 +737,15 @@ DESCRIPTION:Genres: hot jazz · New Orleans / trad jazz · swing\nCost: £10 on 
 URL:https://www.thejazzguide.co.uk/gigs-and-events/gigs-concerts/listing/the-lamb-and-flag-band/
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270104-daiprice-nightjar@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20270104T210000
+SUMMARY:Dai Price & Al Dunn — Dai Price with Al Dunn at Nightjar
+LOCATION:Nightjar\, Shoreditch\, London
+DESCRIPTION:Genres: honky tonk · roots jazz · rhythm and blues\nCost: ?6 cover\nDouble bass\, piano and vocals\; the venue explicitly describes honky tonk\, early jazz and rhythm and blues.\nhttps://www.barnightjar.com/shoreditch-listings/dai-price-live
+URL:https://www.barnightjar.com/shoreditch-listings/dai-price-live
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270105-celticsession@local-events-gig-radar
 DTSTAMP:20261217T000000Z
 DTSTART:20270105T203000
@@ -737,6 +782,15 @@ DESCRIPTION:Genres: folk\nCost: £13.20 advance\; £8.80 low income/student\, in
 URL:https://wegottickets.com/f/32432
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270106-ranzoni@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20270106T210000
+SUMMARY:Eric Ranzoni — Boogie blues and rhythm piano
+LOCATION:Nightjar Shoreditch\, Shoreditch\, London
+DESCRIPTION:Genres: blues\nCost: £6 cover\nBlues piano and vocals from Mud Morganfield’s pianist.\nhttps://www.barnightjar.com/shoreditch-listings/eric-ranzoni-piano-duo
+URL:https://www.barnightjar.com/shoreditch-listings/eric-ranzoni-piano-duo
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270107-sacredharp-southwark@local-events-gig-radar
 DTSTAMP:20261217T000000Z
 DTSTART:20270107T193000
@@ -753,6 +807,24 @@ SUMMARY:Ewan Bleach & The Cable Street Rag Band — Limehouse de Reverie with Th
 LOCATION:Jamboree\, King's Cross\, London
 DESCRIPTION:Genres: hot jazz · swing\nCost: £9–£22 advance / class option\nLive 1920s and 1930s jazz and swing dance night\; optional taster class from 19:00.\nhttps://www.jamboreevenue.co.uk/events/live-jazz-and-swing-in-london-12/
 URL:https://www.jamboreevenue.co.uk/events/live-jazz-and-swing-in-london-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270107-louisemessenger-nightjar@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20270107T210000
+SUMMARY:Louise Messenger Duo — Louise Messenger Duo
+LOCATION:Nightjar Shoreditch\, Shoreditch\, London
+DESCRIPTION:Genres: swing\nCost: £6 music cover\; drinks extra\nClassic American songbook swing influenced by Ella Fitzgerald\, Keely Smith and the Boswell Sisters. Billed as a duo\; a separately timed free Caroline Loftus set follows at 23:30.\nhttps://www.barnightjar.com/shoreditch-listings/louise-messenger-session
+URL:https://www.barnightjar.com/shoreditch-listings/louise-messenger-session
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270107-carolineloftus-nightjar-late@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20270107T233000
+SUMMARY:Caroline Loftus & Her Bellbird Boys — Caroline Loftus & Her Bellbird Boys — late set
+LOCATION:Nightjar Shoreditch\, Shoreditch\, London
+DESCRIPTION:Genres: hot jazz · swing\nCost: Free late set\; drinks extra\nExplicit 1920s–1930s hot-jazz programme\, separately billed after Louise Messenger. Thursday Throwdown music 23:30–01:15\; plan the late return to Surbiton.\nhttps://www.barnightjar.com/shoreditch-listings/louise-messenger-session
+URL:https://www.barnightjar.com/shoreditch-listings/louise-messenger-session
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270108-sassenachs-cecilsharp@local-events-gig-radar
@@ -780,6 +852,15 @@ SUMMARY:Gnawavan — Gnawavan
 LOCATION:The Magic Garden\, Battersea\, London
 DESCRIPTION:Genres: Afro-roots\nMouad Neghma leads a Moroccan Gnawa set on vocals and guembri\, with bass\, keys and drums. DJ Jamie Renton also appears.\nhttps://magicgardenpub.com/event/the-neghma-band-the-magic-garden-2/
 URL:https://magicgardenpub.com/event/the-neghma-band-the-magic-garden-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270108-timpenn-secondline@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20270108T210000
+SUMMARY:Tim Penn & The Second Line — Tim Penn & The Second Line at Nightjar
+LOCATION:Nightjar\, Shoreditch\, London
+DESCRIPTION:Genres: New Orleans / trad jazz · blues · rhythm and blues\nCost: ?10 cover\; additional late set ?6\nNew Orleans piano-led roots/R&B with Louis Armstrong alongside Professor Longhair\, Fats Domino and Dr John. Broader R&B programme\; main set 21:00-23:00\, separately charged late set 00:00-01:00.\nhttps://www.barnightjar.com/shoreditch-listings/tim-penn-the-second-line-bp9wz
+URL:https://www.barnightjar.com/shoreditch-listings/tim-penn-the-second-line-bp9wz
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270109-copperfamily-lewes@local-events-gig-radar
@@ -864,6 +945,15 @@ DESCRIPTION:Genres: English folk · Irish trad · folk\nCost: £12 advance\nTami
 URL:https://events.liveit.io/folk-and-roots/si-brunert-and-tamise/
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270110-timpenn-chrisproctor@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20270110T210000
+SUMMARY:Tim Penn & Chris Proctor — Tim Penn & Chris Proctor at Nightjar
+LOCATION:Nightjar\, Shoreditch\, London
+DESCRIPTION:Genres: New Orleans / trad jazz · blues · rhythm and blues\nCost: ?6 cover\nPiano/guitar duo spanning Jelly Roll Morton and New Orleans R&B\, with gospel\, soul jazz and original songs. Main set 21:00-23:00.\nhttps://www.barnightjar.com/shoreditch-listings/tim-penn-duo-nightjar-rcjxn
+URL:https://www.barnightjar.com/shoreditch-listings/tim-penn-duo-nightjar-rcjxn
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270110-agsconnolly@local-events-gig-radar
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270110
@@ -917,6 +1007,15 @@ SUMMARY:Lee Collinson — Lee Collinson
 LOCATION:Dorking Folk Club at Dorking Golf Club\, Dorking\, Surrey
 DESCRIPTION:Genres: folk\nCost: £15\nAcoustic guitar set spanning traditional folk and blues. From Surbiton change at Wimbledon for Dorking\, then take a taxi to Deepdene Avenue. Doors 20:00.\nhttps://dorkingfolkclub.org.uk/
 URL:https://dorkingfolkclub.org.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270113-benmartyn-nightjar@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20270113T210000
+SUMMARY:Ben Martyn — Ben Martyn
+LOCATION:Nightjar\, Shoreditch\, London
+DESCRIPTION:Genres: New Orleans / trad jazz · blues\nCost: GBP6 cover\nLouisiana-rooted piano and vocals\, spanning jazz\, rhythm and blues and country\; confirmed in the current venue feed. Cocktail-bar setting\; drinks are additional.\nhttps://www.barnightjar.com/shoreditch-listings/ben-martyn-new-orleans-jazz
+URL:https://www.barnightjar.com/shoreditch-listings/ben-martyn-new-orleans-jazz
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270114-londonklezmer-islington@local-events-gig-radar
@@ -1035,6 +1134,15 @@ SUMMARY:Balamuc and Zelt — Balamuc and Zelt
 LOCATION:Jamboree\, King's Cross\, London
 DESCRIPTION:Genres: Balkan / klezmer\nCost: Price to be announced\nBalamuc play Balkan Romani dance music led by violin. Zelt open the evening. Check with Jamboree before booking as its ticket link points to an older show.\nhttps://www.jamboreevenue.co.uk/events/live-balkan-music-in-london-16/
 URL:https://www.jamboreevenue.co.uk/events/live-balkan-music-in-london-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270116-pinstripe-nightjar@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20270116T210000
+SUMMARY:Pinstripe Suit — Pinstripe Suit
+LOCATION:Nightjar\, Shoreditch\, London
+DESCRIPTION:Genres: swing\nCost: GBP10 cover\; late set extra\nLive speakeasy swing\, including classic repertoire and swing revival material. Main set 21:00\; optional midnight late set costs extra. Cocktail-bar setting\; drinks are additional.\nhttps://www.barnightjar.com/shoreditch-listings/pinstripe-suit-shoreditch
+URL:https://www.barnightjar.com/shoreditch-listings/pinstripe-suit-shoreditch
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270117-fleetingparadise@local-events-gig-radar
@@ -1308,6 +1416,15 @@ DESCRIPTION:Genres: rhythm and blues\nA local night of 1950s New Orleans R&B wit
 URL:https://www.ramjamrecords.co.uk/events/23/02/26-the-cosimo-matassa-project
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270123-kittyburns@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20270123T210000
+SUMMARY:Kitty Whitelaw\, Curtis Volp and Magnus Pickering — Kitty Whitelaw’s Vintage All Stars Burns Night Special
+LOCATION:Nightjar Shoreditch\, Shoreditch\, London
+DESCRIPTION:Genres: Scottish folk · swing\nCost: £10 music cover\, late set extra\nBurns Night trio with voice\, guitar and trumpet. Scottish songs including Loch Lomond and Auld Lang Syne share the set with vintage swing.\nhttps://www.barnightjar.com/shoreditch-listings/kitty-whitelaw-trio-burns-night
+URL:https://www.barnightjar.com/shoreditch-listings/kitty-whitelaw-trio-burns-night
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270123-sassenachs2200@local-events-gig-radar
 DTSTAMP:20261217T000000Z
 DTSTART:20270123T220000
@@ -1390,6 +1507,15 @@ DESCRIPTION:Genres: folk\nCost: Donation\nAnniversary folk-club night with retur
 URL:https://www.twickfolk.co.uk/events/twickfolk-birthday-concert-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270124-dai-nightjar@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20270124T210000
+SUMMARY:Dai Price — Dai Price at Nightjar
+LOCATION:Nightjar Shoreditch\, Shoreditch\, London
+DESCRIPTION:Genres: rhythm and blues\nCost: £6 cover\nNew Orleans rhythm and blues vocals from the singer of Dai and the Ramblers.\nhttps://www.barnightjar.com/shoreditch-listings/dai-price-session
+URL:https://www.barnightjar.com/shoreditch-listings/dai-price-session
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270124-theweaving@local-events-gig-radar
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270124
@@ -1452,6 +1578,15 @@ SUMMARY:TJ Johnson — Afternoon Show: TJ Johnson's Peak of the Week
 LOCATION:Jamboree\, King's Cross\, London
 DESCRIPTION:Genres: swing · old-school country · blues · gospel\nCost: Free / donations\nWednesday afternoon roots-jazz session mixing swing-era jazz with blues\, gospel and classic country.\nhttps://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-100/
 URL:https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-100/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270127-danimilano-nightjar@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20270127T210000
+SUMMARY:Dani Milano — Dani Milano
+LOCATION:Nightjar Shoreditch\, Shoreditch\, London
+DESCRIPTION:Genres: swing\nCost: £6 cover charge\n1930s–40s swing with Italian standards and some originals.\nhttps://www.barnightjar.com/shoreditch-listings/dani-milano-duo
+URL:https://www.barnightjar.com/shoreditch-listings/dani-milano-duo
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270128-ceilidhliberation@local-events-gig-radar
@@ -1706,6 +1841,15 @@ DESCRIPTION:Genres: English folk\nCost: ?18.75\; ?10.75 under 30\nSolo tradition
 URL:https://www.folkengland.org/whats-on/26-gigs/16388-alistair-anderson-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270203-eric-nightjar@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20270203T210000
+SUMMARY:Eric Ranzoni — Eric Ranzoni at Nightjar
+LOCATION:Nightjar Shoreditch\, Shoreditch\, London
+DESCRIPTION:Genres: blues\nCost: £6 cover\nSolo blues and boogie-woogie piano with vocals.\nhttps://www.barnightjar.com/shoreditch-listings/eric-ranzoni-session
+URL:https://www.barnightjar.com/shoreditch-listings/eric-ranzoni-session
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270204-sacredharp-southwark@local-events-gig-radar
 DTSTAMP:20261217T000000Z
 DTSTART:20270204T193000
@@ -1731,6 +1875,15 @@ SUMMARY:The Claras — The Claras at the GI Music Lounge
 LOCATION:The Guildford Institute\, Guildford\, Surrey
 DESCRIPTION:Genres: English folk\nCost: £15\nSussex harp and harmony duo singing traditional songs and new songs drawn from folklore. Train from Surbiton to Guildford\, then walk to Ward Street. Doors 19:00.\nhttps://www.guildford-institute.org.uk/event/the-claras-we021/
 URL:https://www.guildford-institute.org.uk/event/the-claras-we021/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270205-the-nightjar@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20270205T210000
+SUMMARY:The Fallen Heroes — The Fallen Heroes at Nightjar
+LOCATION:Nightjar Shoreditch\, Shoreditch\, London
+DESCRIPTION:Genres: New Orleans / trad jazz · swing\nCost: £10 cover\nThe Martyn brothers bring their New Orleans band to Shoreditch. The midnight set has a separate cover.\nhttps://www.barnightjar.com/shoreditch-listings/the-fallen-heroes-quartet
+URL:https://www.barnightjar.com/shoreditch-listings/the-fallen-heroes-quartet
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270206-balkanromajam@local-events-gig-radar
@@ -2105,6 +2258,15 @@ DESCRIPTION:Genres: Irish trad\nCost: £18 / £20\nNew Irish jigs and reels from
 URL:https://irishculturalcentre.co.uk/event/stevie-dunne-album-launch-duisigh-featuring-gino-lupari-dermot-byrne-john-mc-cartain-with-special-guest-sinead-willox/
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270220-pinstripe-nightjar@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20270220T210000
+SUMMARY:Pinstripe Suit — Pinstripe Suit
+LOCATION:Nightjar\, Shoreditch\, London
+DESCRIPTION:Genres: swing\nCost: GBP10 cover\; late set extra\nLive speakeasy swing\, including classic repertoire and swing revival material. Main set 21:00\; optional midnight late set costs extra. Cocktail-bar setting\; drinks are additional.\nhttps://www.barnightjar.com/shoreditch-listings/pinstripe-suit-quartet
+URL:https://www.barnightjar.com/shoreditch-listings/pinstripe-suit-quartet
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270221-foresthillowls@local-events-gig-radar
 DTSTAMP:20261217T000000Z
 DTSTART:20270221T121500
@@ -2366,6 +2528,15 @@ DESCRIPTION:Genres: English folk · folk\nSelected for the new album’s traditi
 URL:https://events.liveit.io/folk-and-roots/maz-oconnor-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:g20270303-eric-nightjar@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20270303T210000
+SUMMARY:Eric Ranzoni — Eric Ranzoni at Nightjar
+LOCATION:Nightjar Shoreditch\, Shoreditch\, London
+DESCRIPTION:Genres: blues\nCost: £6 cover\nSolo boogie-woogie and blues piano from Mud Morganfield’s pianist.\nhttps://www.barnightjar.com/shoreditch-listings/eric-ranzoni-live
+URL:https://www.barnightjar.com/shoreditch-listings/eric-ranzoni-live
+END:VEVENT
+BEGIN:VEVENT
 UID:g20270305-mcgoldrick-icc@local-events-gig-radar
 DTSTAMP:20261217T000000Z
 DTSTART:20270305T200000
@@ -2391,6 +2562,15 @@ SUMMARY:Paprika — Paprika
 LOCATION:Green Note\, Camden\, London
 DESCRIPTION:Genres: Balkan / klezmer\nCost: £22 including booking fee\nBalkan dance music in the main room. Doors 19:00. Ewan Bleach plays a separate show in the basement.\nhttps://wegottickets.com/f/32933
 URL:https://wegottickets.com/f/32933
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270305-tim-nightjar@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20270305T210000
+SUMMARY:Tim Penn & The Second Line — Tim Penn & The Second Line at Nightjar
+LOCATION:Nightjar Shoreditch\, Shoreditch\, London
+DESCRIPTION:Genres: rhythm and blues · blues\nCost: £10 cover\nPiano-led band playing Professor Longhair\, Fats Domino and Allen Toussaint alongside Penn’s own tunes. Midnight set charged separately.\nhttps://www.barnightjar.com/shoreditch-listings/tim-penn-the-second-line-live
+URL:https://www.barnightjar.com/shoreditch-listings/tim-penn-the-second-line-live
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270306-balkanromajam@local-events-gig-radar
@@ -2455,6 +2635,15 @@ SUMMARY:Henty and English — Henty and English
 LOCATION:Dorking Folk Club at Dorking Golf Club\, Dorking\, Surrey
 DESCRIPTION:Genres: English folk\nCost: £13\nKevin Henty and Matthew English play traditional English tunes. From Surbiton change at Wimbledon for Dorking\, then take a taxi to Deepdene Avenue. Doors 20:00.\nhttps://dorkingfolkclub.org.uk/
 URL:https://dorkingfolkclub.org.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270310-ben-nightjar@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20270310T210000
+SUMMARY:Ben Martyn — Ben Martyn at Nightjar
+LOCATION:Nightjar Shoreditch\, Shoreditch\, London
+DESCRIPTION:Genres: roots jazz · rhythm and blues\nCost: £6 cover\nThe Fallen Heroes musician explores Louisiana jazz and rhythm and blues.\nhttps://www.barnightjar.com/shoreditch-listings/ben-martyn-solo
+URL:https://www.barnightjar.com/shoreditch-listings/ben-martyn-solo
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270311-doolally@local-events-gig-radar
@@ -2536,6 +2725,15 @@ SUMMARY:Family Barn Dance
 LOCATION:Cecil Sharp House\, Camden\, London
 DESCRIPTION:Genres: folk dance / ceilidh\nCost: £11 adults\, £9 under 18\, £2.50 under 2\nLive band and caller. Family groups only. Children under five dance with an adult.\nhttps://www.folkengland.org/whats-on/27-dances/16307-14-03-27-familybarndance
 URL:https://www.folkengland.org/whats-on/27-dances/16307-14-03-27-familybarndance
+END:VEVENT
+BEGIN:VEVENT
+UID:g20270314-tim-nightjar@local-events-gig-radar
+DTSTAMP:20261217T000000Z
+DTSTART:20270314T210000
+SUMMARY:Tim Penn & Chris Proctor — Tim Penn & Chris Proctor at Nightjar
+LOCATION:Nightjar Shoreditch\, Shoreditch\, London
+DESCRIPTION:Genres: blues · rhythm and blues\nCost: £6 cover\nPiano and guitar duo with repertoire ranging from Jelly Roll Morton to Professor Longhair.\nhttps://www.barnightjar.com/shoreditch-listings/tim-penn-duo-shoreditch
+URL:https://www.barnightjar.com/shoreditch-listings/tim-penn-duo-shoreditch
 END:VEVENT
 BEGIN:VEVENT
 UID:g20270315-dippermalkin@local-events-gig-radar

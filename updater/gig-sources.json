@@ -306,6 +306,22 @@
       "includeRule": "Medium threshold: include trad/folk/roots, cajun/old-time/singarounds and unusually good date-night folk bookings; skip comedy-only and ordinary singer-songwriter nights."
     },
     {
+      "name": "Nightjar",
+      "area": "Shoreditch, London",
+      "priority": "high-genre",
+      "url": "https://www.barnightjar.com/shoreditch-listings",
+      "secondaryUrls": [
+        "https://www.barnightjar.com/carnaby-closure"
+      ],
+      "instagramHandles": [],
+      "instagramSearchQueries": [
+        "Nightjar London Instagram live jazz swing",
+        "site:instagram.com Nightjar London jazz"
+      ],
+      "crawlRule": "Use the Shoreditch Squarespace ?format=json feed. Carnaby is closed, so do not crawl its former listings; Instagram handle should be verified before adding as a configured profile.",
+      "includeRule": "Medium threshold: include hot jazz, swing, New Orleans/trad jazz and clearly vintage acts; filter Latin, soul, funk, modern jazz and generic cocktail-bar listings."
+    },
+    {
       "name": "Café Bohème",
       "area": "Soho, London",
       "priority": "high-daytime",
@@ -675,6 +691,16 @@
       "note": "CURRENT premier London gypsy-jazz venue (La Bouche Manouche, London Django Collective). Regular manouche nights + annual London Gypsy Jazz Festival (Apr, out of the summer window). Ticketing subdomain sometimes 403s — read the main site."
     },
     {
+      "name": "Vortex Jazz Club — 'Gypsy Jazz Monthly'",
+      "area": "Dalston, London",
+      "genres": [
+        "gypsy jazz",
+        "New Orleans / trad jazz"
+      ],
+      "url": "https://www.vortexjazz.co.uk/",
+      "note": "Monthly manouche residency (Gina Boreham) since 2006, plus trad acts (Tuba Skinny played here). JS calendar — dates appear closer to the time."
+    },
+    {
       "name": "Cecil Sharp House (EFDSS)",
       "area": "Camden, London",
       "genres": [
@@ -698,6 +724,17 @@
       ],
       "url": "https://swingdanceuk.com/socials/special-events/",
       "note": "RICHEST confirmed source for live-band classic swing: free Regent's Park Sunday big bands (summer), 'Stompin' at the 100 Club', seasonal dances. Well-dated far ahead."
+    },
+    {
+      "name": "Nightjar",
+      "area": "Shoreditch, London",
+      "genres": [
+        "hot jazz",
+        "swing",
+        "New Orleans / trad jazz"
+      ],
+      "url": "https://www.barnightjar.com/shoreditch-listings",
+      "note": "Nightly hot jazz/swing/New Orleans acts. Use /shoreditch-listings?format=json and per-event ?format=json; checked 29 Oct 2026 with selected listings into December and a January entry. Reconcile old rows against changed bills and private-hire closures: 5 Nov Lapazoos and 21 Nov Pinstripe listings were superseded. Search caches can lag the live feed. Filter Latin, soul, modern jazz, generic cocktail-bar entertainment and private events. Carnaby is closed."
     },
     {
       "name": "The 100 Club",
@@ -729,6 +766,15 @@
       ],
       "url": "https://www.fideliocafe.com/whats-on",
       "note": "Productive intimate 'Django at the Cafe' Monday series. REFRESHED 2026-08-30: Fidelio's rebuilt official diary now carries exact dates, times, prices and line-ups (14 Sep and 12 Oct); use it first and Sol Grimshaw's guide as a cross-check."
+    },
+    {
+      "name": "The Hum",
+      "area": "Stoke Newington, London",
+      "genres": [
+        "gypsy jazz"
+      ],
+      "url": "https://www.eventbrite.co.uk/o/the-hum-108764290631",
+      "note": "Emerging gypsy-jazz hub: free weekly Tuesday 'Midnight in Paris' manouche night + 'Gypsy Jazz Icons' concert series (Romane, Robin Nolan). Listings live on their Eventbrite organiser page."
     },
     {
       "name": "Ram Jam Records at The Grey Horse",
@@ -1643,6 +1689,7 @@
     "jug band skiffle London 2026",
     "trad jazz Kingston Richmond Twickenham 2026",
     "Fidelio Hot Club Clerkenwell",
+    "gypsy jazz The Hum Stoke Newington",
     "Plaquemine Lock live music zydeco",
     "Ram Jam Records Grey Horse Kingston jazz",
     "gypsy jazz festival UK 2026",
