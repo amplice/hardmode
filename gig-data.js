@@ -38,13 +38,13 @@ window.GIG_DATA = {
       "balfolk",
       "roots jazz"
     ],
-    "dateBasis": "2026-12-17",
+    "dateBasis": "2026-12-18",
     "counts": {
       "total": 439,
-      "upcoming": 434,
+      "upcoming": 428,
       "watchlist": 86
     },
-    "generated": "2026-12-17T17:15:26.342Z",
+    "generated": "2026-12-18T07:34:49.487Z",
     "genres": [
       "Afro-roots",
       "Americana",
@@ -245,7 +245,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-17 12:30",
       "travel": "Central London",
       "genresLabel": "swing",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -273,7 +273,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-17 15:00",
       "travel": "Central London",
       "genresLabel": "swing · blues",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -300,7 +300,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-17 17:15",
       "travel": "Central London",
       "genresLabel": "swing",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -328,7 +328,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-17 20:00",
       "travel": "Central London",
       "genresLabel": "English folk · folk",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -356,7 +356,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-17 20:00",
       "travel": "Central London",
       "genresLabel": "honky tonk · Americana",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -384,7 +384,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-17 20:30",
       "travel": "Central London",
       "genresLabel": "hot jazz · swing",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {

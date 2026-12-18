@@ -1414,6 +1414,55 @@
       "checkFor": [
         "Check dates, shuttle hours and combined admission against Kew Bridge and borough listings. Recheck the product for each new programme."
       ]
+    },
+    {
+      "name": "National Garden Scheme open gardens directory",
+      "url": "https://ngs.org.uk/gardens/sitemap/",
+      "checkFor": [
+        "Find KT1, KT2, KT5, KT6, KT7 and KT8 gardens. Check both addresses on joint tickets, dates, child prices, paths and access restrictions."
+      ]
+    },
+    {
+      "name": "Surrey Libraries at Dittons Library",
+      "url": "https://surrey.events.mylibrary.digital/?locations=68",
+      "checkFor": [
+        "Read each Events in Series table for Storytime and Rhymetime. Check branch closures, overlapping sessions and reservations."
+      ]
+    },
+    {
+      "name": "Thames Concerts market day coffee concerts",
+      "url": "https://www.thamesconcerts.com/farmers-market-day-coffee-concerts-2026-27/",
+      "checkFor": [
+        "Match each St Andrew’s Church performer and start time to the Maple Road market date. Look for the new season each autumn."
+      ]
+    },
+    {
+      "name": "Half-Diminished Band at the Rose Café",
+      "url": "https://www.rosetheatre.org/whats-on/jazz-with-the-half-diminished-band-rwj7",
+      "checkFor": [
+        "Check individual free lunchtime dates, venue and times against the Rose Theatre calendar."
+      ]
+    },
+    {
+      "name": "Spice of Life Jazz Club in The Jazz Guide",
+      "url": "https://www.thejazzguide.co.uk/venues/listing/spice-of-life-jazz-club-soho-london/",
+      "checkFor": [
+        "Check each Monday lunchtime line-up, cover charge and child admission. Match Ewan Bleach and other bands to Gig Radar."
+      ]
+    },
+    {
+      "name": "Mrs Bennet’s Ballroom special events",
+      "url": "https://mrsbennetsballroom.wixsite.com/site/upcoming-events",
+      "checkFor": [
+        "Look for one-off live folk dances, charity balls and accessible venues. Skip regular classes."
+      ]
+    },
+    {
+      "name": "Hampton Court Palace Festival stages and gardens",
+      "url": "https://www.hamptoncourtpalacefestival.com/stages-and-areas/",
+      "checkFor": [
+        "Cross-check Base Court set times with each artist, garden opening times with the festival guide and separate extras with ticketing."
+      ]
     }
   ],
   "searchQueries": [
@@ -1607,6 +1656,15 @@
     "site:southbankcentre.co.uk \"Imagine\" \"Clore Ballroom\" free under 5s ceilidh",
     "site:southbankcentre.co.uk \"OAE TOTS\" individual times Royal Festival Hall",
     "pianist concert diary \"Monday Music\" Kingston \"St John’s\" Wimbledon lunchtime recital",
-    "Kew Bridge Kempton steam up Routemaster shuttle dates model railway site:inhounslow.com"
+    "Kew Bridge Kempton steam up Routemaster shuttle dates model railway site:inhounslow.com",
+    "site:ngs.org.uk/gardens Surbiton Kingston \"2027\" open gardens children KT6",
+    "site:ngs.org.uk/gardens \"East Molesey\" \"2027\" garden openings Hampton Court",
+    "site:surrey.events.mylibrary.digital \"Storytime at Dittons Library\" 2027 Saturday",
+    "site:surrey.events.mylibrary.digital \"Rhymetime at Dittons Library\" Wednesday Saturday 2027",
+    "site:thamesconcerts.com \"market\" \"Surbiton\" 2027 coffee concerts",
+    "site:rosetheatre.org \"Half-Diminished\" lunchtime jazz 2027",
+    "site:allsaintskingston.co.uk \"Little Singing Saints\" 2027 cancelled",
+    "site:thejazzguide.co.uk \"Spice of Life\" 12:30 London traditional jazz 2027",
+    "site:hrpfestivals.com/hampton-court-palace 2027 bandstand kitchen 28 29 30 festival times"
   ]
 }
