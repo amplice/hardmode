@@ -533,6 +533,22 @@
   ],
   "keyVenues": [
     {
+      "name": "Sharp’s Folk Club at Cecil Sharp House",
+      "area": "Camden, London",
+      "genres": [
+        "folk",
+        "English folk",
+        "Irish trad"
+      ],
+      "url": "https://www.sharpsfolkclub.co.uk/whatson",
+      "secondaryUrls": [
+        "https://www.folkengland.org/whats-on/73-folk-club/16436-sharps-folk-club-2027-jan-jul",
+        "https://www.folkengland.org/whats-on/73-folk-club/16437-sharps-folk-club-2027-jan-jul-2",
+        "https://www.folkengland.org/whats-on/73-folk-club/16438-sharps-folk-club-2027-jan-jul-3"
+      ],
+      "note": "Folk England lists the singers’ nights across three pages per season. Read all printed dates on each, then look up guest and theme nights separately. Doors open at 19:30 and singing starts at 19:45. Check the venue for August and the different prices on guest nights."
+    },
+    {
       "name": "Southbank Centre – live dances and family folk",
       "area": "South Bank, London",
       "genres": [
@@ -685,10 +701,16 @@
       "area": "Kennington, London",
       "genres": [
         "gypsy jazz",
-        "hot jazz"
+        "hot jazz",
+        "New Orleans / trad jazz",
+        "swing"
       ],
       "url": "https://toulouselautrec.co.uk/",
-      "note": "CURRENT premier London gypsy-jazz venue (La Bouche Manouche, London Django Collective). Regular manouche nights + annual London Gypsy Jazz Festival (Apr, out of the summer window). Ticketing subdomain sometimes 403s — read the main site."
+      "secondaryUrls": [
+        "https://toulouselautrec.co.uk/whats-on/",
+        "https://tickets.toulouselautrec.co.uk/"
+      ],
+      "note": "Follow ?query-e166816d-page=N through the last page. Open each event and follow its Ticket Tailor link for the year, individual dates, prices and availability. The New Orleans jam has a live house band led by Dom Pipkin. Keep checking for manouche and London Gypsy Jazz Festival dates."
     },
     {
       "name": "Vortex Jazz Club — 'Gypsy Jazz Monthly'",
@@ -756,7 +778,7 @@
         "New Orleans / trad jazz"
       ],
       "url": "https://plaqlock.com/live-music-islington",
-      "note": "Official weekly roster refreshed 25 Sep 2026; now covers 21 Sep-18 Oct with named Ewan Bleach brunches and Jack Jules/Dai Price dinner dates. Follow redirects and read live HTML: search-engine cache can show an older roster. Check dateModified and exact weekday/date pairs; never extrapolate recurring dates. Times are approximate: brunch 12:30, dinner 20:30."
+      "note": "Read the named weekly roster for Ewan Bleach brunches and New Orleans dinner bands. Check dateModified and each weekday/date pair, especially at Christmas. The venue gives approximate starts of 12:30 for brunch and 20:30 for dinner. Do not extrapolate from the residency descriptions."
     },
     {
       "name": "Fidelio Cafe",
@@ -1041,7 +1063,10 @@
         "cajun"
       ],
       "url": "https://whatscookin.co.uk/",
-      "note": "Long-running roots/americana club — strong trad-country/western-swing source. Own website carries listings through 2 Dec (2026-07-25): August is a FULL summer break (nothing 29 Jul–2 Sep) and most Saturdays simply unprogrammed. Strong autumn country strand (John Miller 14 Oct, Bard Edrington 21 Oct)."
+      "secondaryUrls": [
+        "https://wegottickets.com/WhatsCookin/"
+      ],
+      "note": "Check the organiser’s full ticket list beyond the featured shows for honky tonk, country blues and western swing. Individual tickets distinguish doors from stage times. The February 2027 list includes Dom Glynn and The Embers."
     },
     {
       "name": "The Fighting Cocks",
@@ -1259,7 +1284,10 @@
         "folk dance / ceilidh"
       ],
       "url": "https://www.kneesupcecilsharp.co.uk/programme.html",
-      "note": "Named English ceilidh bands and callers for individual dates; cross-check EFDSS event 15766 and Spektrix instances for times, prices and on-sale status. Retrieved 29 Sep 2026: Folk Camps Party Band 16 Oct, Diatonics 20 Nov and Threepenny Bit 18 Dec. Never infer dates from the monthly rule."
+      "secondaryUrls": [
+        "https://www.folkengland.org/whats-on/27-dances/16496-knees-up-cecil-sharp-ceilidh-2027"
+      ],
+      "note": "Compare all dates on the Folk England series page with the individual Spektrix performances. The organiser names bands and callers later. Update existing dates in place once the line-up is known."
     },
     {
       "name": "Islington Folk Club",
@@ -1384,6 +1412,11 @@
     }
   ],
   "aggregators": [
+    {
+      "name": "RAM-BAM Records – Jo’ Buddy tour diary",
+      "url": "https://ram-bam.com/tour-dates/",
+      "note": "Read the month and year above each booking and stop at Past Gigs. Check London solo and quartet appearances against venue and ticket listings. This diary confirmed consecutive Fulham and Kingston sets in March 2027."
+    },
     {
       "name": "Folk and Roots at WeGotTickets",
       "url": "https://wegottickets.com/Folkandroots",
@@ -1816,6 +1849,11 @@
     "site.kingsplace.co.uk ragtime stride 2027",
     "Kathryn Tickell Mick McAuley 2027 Twyford concert",
     "site:events.liveit.io/folk-and-roots traditional fiddle London",
-    "site:wegottickets.com Folkandroots Heath Street Church traditional ballads"
+    "site:wegottickets.com Folkandroots Heath Street Church traditional ballads",
+    "site:folkengland.org/whats-on/73-folk-club/ \"Sharp's Folk Club\" 2027 guest singers",
+    "site:wegottickets.com/WhatsCookin/ Leytonstone honky tonk country blues",
+    "site:tickets.toulouselautrec.co.uk \"New Orleans Jam Session\" OR \"Fidelio Hot Club\"",
+    "site:ram-bam.com/tour-dates/ Kingston OR Fulham blues",
+    "London charity fundraiser ceilidh \"live band\" caller Hammersmith Pimlico Kingston"
   ]
 }
