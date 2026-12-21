@@ -38,13 +38,13 @@ window.GIG_DATA = {
       "balfolk",
       "roots jazz"
     ],
-    "dateBasis": "2026-12-19",
+    "dateBasis": "2026-12-21",
     "counts": {
       "total": 487,
-      "upcoming": 487,
+      "upcoming": 463,
       "watchlist": 87
     },
-    "generated": "2026-12-19T07:00:37.675Z",
+    "generated": "2026-12-21T08:43:52.982Z",
     "genres": [
       "Afro-roots",
       "Americana",
@@ -107,7 +107,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-19 12:30",
       "travel": "Central London",
       "genresLabel": "swing",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -136,7 +136,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-19 12:30",
       "travel": "Central London",
       "genresLabel": "New Orleans / trad jazz · hot jazz · swing",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -163,7 +163,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-19 13:30",
       "travel": "Central London",
       "genresLabel": "folk",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -190,7 +190,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-19 14:30",
       "travel": "Central London",
       "genresLabel": "Balkan / klezmer",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -217,7 +217,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-19 15:00",
       "travel": "Central London",
       "genresLabel": "blues",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -244,7 +244,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-19 19:00",
       "travel": "Central London",
       "genresLabel": "swing",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -272,7 +272,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-19 19:00",
       "travel": "Central London",
       "genresLabel": "Scottish folk · folk dance / ceilidh",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -299,7 +299,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-19 19:30",
       "travel": "Day-trip",
       "genresLabel": "English folk",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -326,7 +326,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-19 19:45",
       "travel": "Central London",
       "genresLabel": "swing",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -355,7 +355,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-19 20:00",
       "travel": "Central London",
       "genresLabel": "New Orleans / trad jazz · hot jazz · blues",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -383,7 +383,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-19 20:00",
       "travel": "Central London",
       "genresLabel": "swing · blues",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -411,7 +411,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-19 20:30",
       "travel": "Central London",
       "genresLabel": "New Orleans / trad jazz · hot jazz",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -438,7 +438,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-19 21:00",
       "travel": "Central London",
       "genresLabel": "swing",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -493,7 +493,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-20 12:00",
       "travel": "Central London",
       "genresLabel": "swing · rhythm and blues",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -522,7 +522,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-20 12:30",
       "travel": "Central London",
       "genresLabel": "hot jazz · New Orleans / trad jazz · swing",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -550,7 +550,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-20 12:30",
       "travel": "Central London",
       "genresLabel": "rhythm and blues · roots jazz",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -577,7 +577,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-20 13:00",
       "travel": "Local (SW London)",
       "genresLabel": "New Orleans / trad jazz",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -604,7 +604,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-20 14:00",
       "travel": "Central London",
       "genresLabel": "swing",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -631,7 +631,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-20 15:00",
       "travel": "Central London",
       "genresLabel": "swing",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -660,7 +660,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-20 16:00",
       "travel": "Central London",
       "genresLabel": "New Orleans / trad jazz · hot jazz · swing",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -688,7 +688,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-20 16:00",
       "travel": "Central London",
       "genresLabel": "English folk · British folk",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -715,7 +715,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-20 19:30",
       "travel": "Central London",
       "genresLabel": "English folk",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -742,7 +742,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-20 20:30",
       "travel": "Central London",
       "genresLabel": "folk",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -769,7 +769,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-20 99:99",
       "travel": "Central London",
       "genresLabel": "English folk",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {

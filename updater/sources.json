@@ -1463,6 +1463,153 @@
       "checkFor": [
         "Cross-check Base Court set times with each artist, garden opening times with the festival guide and separate extras with ticketing."
       ]
+    },
+    {
+      "name": "the cornerHOUSE dated event pages",
+      "url": "https://www.thecornerhouse.org/event-pages-sitemap.xml",
+      "checkFor": [
+        "Open individual listings and read the event status. Cancelled holiday dates can still appear in the sitemap. Check the selected performance time against the description."
+      ]
+    },
+    {
+      "name": "Rose Theatre Café – Melbury Music Quintet",
+      "url": "https://www.rosetheatre.org/whats-on/melbury-music-quintet-l5xg",
+      "checkFor": [
+        "Check for newly announced free lunchtime jazz performances. Confirm each start in the booking calendar before listing another date."
+      ]
+    },
+    {
+      "name": "Historic Royal Palaces – Fanfare visitor calendar",
+      "url": "https://www.hrp.org.uk/travel-trade/fanfare-newsletter/",
+      "checkFor": [
+        "Read the Hampton Court Palace entries and compare dates with the public event pages. Confirm each day’s acts, member access and holiday closures separately."
+      ]
+    },
+    {
+      "name": "Polka Theatre holiday workshops",
+      "url": "https://polkatheatre.com/take-part/holiday-workshops-summer-schools/",
+      "checkFor": [
+        "Check age bands and individual start times for the 2–4 and 3–5 sessions in Wimbledon. Skip school-age classes."
+      ]
+    },
+    {
+      "name": "The Exchange Twickenham children’s theatre",
+      "url": "https://www.exchangetwickenham.co.uk/whats-on/children/",
+      "checkFor": [
+        "Open each show and check the age recommendation, performance times, duration and any sensory guidance."
+      ]
+    },
+    {
+      "name": "VisitRichmond free events",
+      "url": "https://www.visitrichmond.co.uk/events/free-events",
+      "checkFor": [
+        "Page through daytime music, family days and parades around Richmond, Twickenham, Hampton and Teddington. Check each attraction with its organiser."
+      ]
+    },
+    {
+      "name": "VisitRichmond fairs and festivals",
+      "url": "https://www.visitrichmond.co.uk/events/fairs-and-festivals",
+      "checkFor": [
+        "Look for dates at each venue and compare the town programme with separately ticketed attractions and stage times."
+      ]
+    },
+    {
+      "name": "Richmond May Fair",
+      "url": "https://www.richmondmayfair.co.uk/",
+      "checkFor": [
+        "Confirm the annual date on Richmond Green, then look up the craft marquee, arena, dog show, funfair and stage times separately."
+      ]
+    },
+    {
+      "name": "High Tide Festival in Twickenham",
+      "url": "https://www.hightidetwick.com/",
+      "checkFor": [
+        "Check the programme year before using the stage guide. Prioritise free daytime jazz, folk and family performances and identify the stage in each title."
+      ]
+    },
+    {
+      "name": "Landmark Arts Centre events diary",
+      "url": "https://www.landmarkartscentre.org/events-diary/",
+      "checkFor": [
+        "Use the dated Teddington diary to find folk, open singing, family shows and fairs. Compare each session with Ticketsolve and skip midnight pass placeholders."
+      ]
+    },
+    {
+      "name": "St John’s Waterloo concerts and live music",
+      "url": "https://stjohnswaterloo.org/events/category/music/",
+      "checkFor": [
+        "Page through the music calendar. Look for free or daytime concerts, chamber music and festival programmes by date. Check each promoter’s timings."
+      ]
+    },
+    {
+      "name": "London Chamber Music Society programme",
+      "url": "https://www.londonchambermusic.org.uk/what-s-on",
+      "checkFor": [
+        "Check Sunday concerts at St John’s Waterloo. Open each date for its venue, repertoire and ticket prices."
+      ]
+    },
+    {
+      "name": "Wigmore Hall family concerts and workshops",
+      "url": "https://www.wigmore-hall.org.uk/learning-and-participation/families",
+      "checkFor": [
+        "Check Chamber Tots and family concerts. Only list sessions that fit the child’s age, with the specific time and ticket link."
+      ]
+    },
+    {
+      "name": "London Symphony Orchestra under-fives concerts",
+      "url": "https://www.lso.co.uk/concerts-for-under-5s/",
+      "checkFor": [
+        "Check for new Musical Storytelling sessions and returned tickets at LSO St Luke’s. Review each time and age group individually."
+      ]
+    },
+    {
+      "name": "Oxshott & Cobham Music Society in Claygate",
+      "url": "https://www.ocms-music.org.uk/",
+      "checkFor": [
+        "Read the current season and ticket page for chamber concerts at Holy Trinity. Note early starts, family tickets and child concessions."
+      ]
+    },
+    {
+      "name": "Riverhouse Barn music programme",
+      "url": "https://www.riverhousebarn.co.uk/music",
+      "checkFor": [
+        "Compare the Music page with the Walton town calendar and each event’s startDate, endDate and ticket data. Check jazz lunches, Sunday folk and chamber recitals."
+      ]
+    },
+    {
+      "name": "Riverhouse Barn children’s programme",
+      "url": "https://www.riverhousebarn.co.uk/kids",
+      "checkFor": [
+        "Check ages, show length and dates in individual listings. Include preschool puppetry and family exhibitions at the Robert Phillips Gallery."
+      ]
+    },
+    {
+      "name": "Knees Up Cecil Sharp programme",
+      "url": "https://www.kneesupcecilsharp.co.uk/programme.html",
+      "checkFor": [
+        "Check the band and caller for each dance, then verify doors, ticket prices and child admission at Folk England."
+      ]
+    },
+    {
+      "name": "The Lions part – Twelfth Night on Bankside",
+      "url": "https://thelionspart.co.uk/twelfthnight/index.html",
+      "checkFor": [
+        "Check the annual procession route, start and final gathering. Distinguish the programme start from performances at each stop."
+      ]
+    },
+    {
+      "name": "London Parade running order",
+      "url": "https://londonparade.com/running-order/",
+      "checkFor": [
+        "Match the current year’s bands and dancers to the official route. Check start and finish times and free viewing areas."
+      ]
+    },
+    {
+      "name": "Hampton Court Palace garden open days and closures",
+      "url": "https://www.hrp.org.uk/hampton-court-palace/visit/opening-and-closing-times/",
+      "checkFor": [
+        "Check the Garden Open Days section for free public dates, path closures and the Boxing Day exception. Verify each day separately and hold any provisional dates."
+      ]
     }
   ],
   "searchQueries": [
@@ -1665,6 +1812,23 @@
     "site:rosetheatre.org \"Half-Diminished\" lunchtime jazz 2027",
     "site:allsaintskingston.co.uk \"Little Singing Saints\" 2027 cancelled",
     "site:thejazzguide.co.uk \"Spice of Life\" 12:30 London traditional jazz 2027",
-    "site:hrpfestivals.com/hampton-court-palace 2027 bandstand kitchen 28 29 30 festival times"
+    "site:hrpfestivals.com/hampton-court-palace 2027 bandstand kitchen 28 29 30 festival times",
+    "site:thecornerhouse.org/event-details exhibition \"2027\" Surbiton meet the artist Wednesday",
+    "site:rosetheatre.org/whats-on \"2027\" free jazz Rose Café Kingston lunchtime",
+    "site:hrp.org.uk/travel-trade/fanfare-newsletter \"Hampton Court Palace\" 2027 family jousting Easter",
+    "site:polkatheatre.com/event Wimbledon \"2 – 4 years\" 2027 holiday workshops",
+    "site:visitrichmond.co.uk/events Twickenham 2027 free family parade crafts puppet music times",
+    "site:visitrichmond.co.uk/events 2027 Richmond Green Hampton Teddington festivals music fair",
+    "site:landmarkartscentre.org/shows \"2027\" folk festival afternoon family Teddington",
+    "site:stjohnswaterloo.org 2027 music Sunday lunchtime free concerts chamber",
+    "site:londonchambermusic.org.uk 2027 \"Waterloo\" Sunday concert",
+    "site:wigmore-hall.org.uk/whats-on \"Chamber Tots\" \"2027\" \"3 – 5\"",
+    "site:lso.co.uk \"Musical Storytelling\" \"Under-5s\" 2027 LSO St Luke’s",
+    "site:ocms-music.org.uk 2027 Claygate Holy Trinity early concert family tickets",
+    "site:walton-on-thames.org/whats-on/ 2027 Riverhouse Barn \"Jazz & Beer\" Walton Folk lunchtime chamber",
+    "site:riverhousebarn.co.uk/events 2027 \"age 3\" puppets children Walton",
+    "site:folkengland.org/whats-on 2027 \"Family Barn Dance\" ceilidh under 7s",
+    "site:hightidetwick.com 2027 stages Twickenham jazz folk set times",
+    "site:hrp.org.uk/hampton-court-palace/visit/ \"Gardens open days\" 2027 free entry Wilderness closures"
   ]
 }
