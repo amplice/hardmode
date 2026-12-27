@@ -1610,6 +1610,188 @@
       "checkFor": [
         "Check the Garden Open Days section for free public dates, path closures and the Boxing Day exception. Verify each day separately and hold any provisional dates."
       ]
+    },
+    {
+      "name": "Little Folk with Albo at Wimbledon Library",
+      "url": "https://merton.events.mylibrary.digital/series?si=388188",
+      "checkFor": [
+        "Check the Friday series table for gaps, then check the individual 0–5 singing cards and booking dates."
+      ]
+    },
+    {
+      "name": "Wimbledon Guild events",
+      "url": "https://www.wimbledonguild.co.uk/events",
+      "checkFor": [
+        "Look for Merton Live! at New Wimbledon Theatre. Check the performance times separately from the whole programme and confirm under-three tickets."
+      ]
+    },
+    {
+      "name": "Vera Fletcher Hall theatre programme",
+      "url": "https://www.verafletcherhall.co.uk/shows/",
+      "checkFor": [
+        "Check the current shows above Previous Shows. Match each detail page to TicketSource for the year and distinguish doors from the performance."
+      ]
+    },
+    {
+      "name": "Wimbledon Society local diary",
+      "url": "https://wimbledonsociety.org.uk/",
+      "checkFor": [
+        "Check the next Wimbledon Diary on the society homepage for concerts at St John’s, then check the church and artists. March can differ from the usual fourth Friday."
+      ]
+    },
+    {
+      "name": "National Opera Studio recitals in Wandsworth",
+      "url": "https://www.nationaloperastudio.org.uk/whats-on/",
+      "checkFor": [
+        "Check Wandsworth Wednesday lunchtime recitals and the Latest Events links on the individual pages for dates beyond the first page. Free tickets need advance booking."
+      ]
+    },
+    {
+      "name": "London Museum of Water & Steam diary",
+      "url": "https://waterandsteam.org.uk/whats-on-new",
+      "checkFor": [
+        "Compare the museum’s day-by-day railway and engine notices with dated ticket pages. Diesel rides, the model steam railway, trams and shuttle buses have different timetables."
+      ]
+    },
+    {
+      "name": "London Wildlife Trust family activities",
+      "url": "https://www.wildlondon.org.uk/events",
+      "checkFor": [
+        "Look for free family days with live folk music, seasonal crafts and nature walks. Check the exact venue, band time and age limits."
+      ]
+    },
+    {
+      "name": "Sharp’s Folk Club at Cecil Sharp House",
+      "url": "https://www.folkengland.org/whats-on/73-folk-club",
+      "checkFor": [
+        "The three similarly titled singers’ nights have different date selectors. Check each list separately and keep guest concerts and themed nights distinct."
+      ]
+    },
+    {
+      "name": "Kings Place family concerts and dances",
+      "url": "https://www.kingsplace.co.uk/whats-on/family/",
+      "checkFor": [
+        "Check listed ages and individual performances, especially Megson, Aurora Orchestra and Cut A Shine. The family programme can overlap a different concert in the other hall."
+      ]
+    },
+    {
+      "name": "Organ Recitals UK at All Saints Kingston",
+      "url": "https://www.organrecitals.uk/venue/all-saints-kingston-upon-thames",
+      "checkFor": [
+        "Check organists and cancellations for Friday recitals that may be missing from the church calendar. Follow the venue link and confirm the address with the church."
+      ]
+    },
+    {
+      "name": "All Saints Kingston public tickets",
+      "url": "https://www.ticketsource.com/all-saints-church-kingston",
+      "checkFor": [
+        "Cross-check the church events feed with ticketed Kingston heritage talks, live bands and ceilidhs. Open the dated ticket before trusting repeated descriptions or expired offers."
+      ]
+    },
+    {
+      "name": "Saturday recitals at Most Precious Blood in Southwark",
+      "url": "https://www.organrecitals.uk/venue/church-of-the-most-precious-blood-southwark",
+      "checkFor": [
+        "Look for free Saturday lunchtime organ concerts near Borough Market. Check each date against the Southwark and South London Society of Organists newsletter."
+      ]
+    },
+    {
+      "name": "Southwark Cathedral music by date",
+      "url": "https://cathedral.southwark.anglican.org/whats-on/",
+      "checkFor": [
+        "Follow every dated Monday and Tuesday link, checking the performer list and actual time. Compare cancellations with Organ Recitals UK and look for one-off afternoon choir concerts."
+      ]
+    },
+    {
+      "name": "Ham House and Garden family diary",
+      "url": "https://www.nationaltrust.org.uk/visit/london/ham-house-and-garden/events",
+      "checkFor": [
+        "Check the dated tables for half-term trails, house last entry and the separate garden hours. Watch for Easter, summer play and seasonal music."
+      ]
+    },
+    {
+      "name": "Claremont Belvedere Tower open days",
+      "url": "https://www.nationaltrust.org.uk/visit/surrey/claremont-landscape-garden/events/d6a4246c-9c75-454d-916e-6ece4cc32dcb",
+      "checkFor": [
+        "Read each date in the National Trust times table and check both entry windows, capacity and stairs. These selected days do not form a continuous opening."
+      ]
+    },
+    {
+      "name": "Love Wimbledon Market on the Piazza",
+      "url": "https://lovewimbledon.org/the-bid/trade-at-our-markets/monthly-market/",
+      "checkFor": [
+        "Check the dated weekend list against individual Saturday and Sunday options on the stall form and the public events calendar. Trader fees are not admission prices."
+      ]
+    },
+    {
+      "name": "Kew Village Market music and stalls",
+      "url": "https://kewvillagemarket.org/",
+      "checkFor": [
+        "Only add a market when the next date has been posted. Check the music page and news for the two acts, exact times and weather changes. No January market."
+      ]
+    },
+    {
+      "name": "Wimbledon Art Fair open studios",
+      "url": "https://www.wimbledonartfair.com/",
+      "checkFor": [
+        "Check the current May and November open days, live launch, children’s trail and free booking rules. Use the date list on the homepage over old launch details in the FAQ."
+      ]
+    },
+    {
+      "name": "Kingston Artists Open Studios",
+      "url": "https://www.kingstonartistsopenstudios.co.uk/open-studios/",
+      "checkFor": [
+        "Check both May weekends and use the new catalogue for actual studio addresses and opening hours. Do not reuse a previous year’s trail."
+      ]
+    },
+    {
+      "name": "Find London’s Kew Bridge steam calendar",
+      "url": "https://find.london/museums/london-museum-of-water-steam/",
+      "checkFor": [
+        "Use the dated museum cards to check the year on DigiTickets weekends. Confirm every date, engine time and parking notice on the museum pages before listing."
+      ]
+    },
+    {
+      "name": "Ham Fair on Ham Common",
+      "url": "https://hamandpetersham.com/ham-fair-homepage/",
+      "checkFor": [
+        "Check the association’s current fair and overview pages for the date and hours. Only use the stage and dog show programmes bearing the same year."
+      ]
+    },
+    {
+      "name": "Thames Ditton Regatta",
+      "url": "https://thamesdittonregatta.co.uk/",
+      "checkFor": [
+        "Use the dated announcement, the spectator advice and the final draw for Albany Reach. Check the year on all race-day documents."
+      ]
+    },
+    {
+      "name": "The Barn Theatre Club in West Molesey",
+      "url": "https://www.thebarntheatremolesey.co.uk/",
+      "checkFor": [
+        "Check the public shows against the individual TicketSource dates, especially the earlier Saturday performance. Skip auditions, quizzes and member events."
+      ]
+    },
+    {
+      "name": "Carshalton Village Ceilidhs",
+      "url": "https://www.ticketsource.com/carshalton-village-ceilidhs",
+      "checkFor": [
+        "Follow the family Sunday tickets to the price breakdown for free under-5 places. Distinguish the Saturday adult dances and check each venue."
+      ]
+    },
+    {
+      "name": "London Ceilidh Club tickets in Westminster",
+      "url": "https://ceilidhclub.com/tickets/",
+      "checkFor": [
+        "Check all pages for bookable dates at London Scottish House and named bands. Check each hall, availability and supper arrangements separately. Late dances are evening outings."
+      ]
+    },
+    {
+      "name": "The Big Bahooey programme and member access",
+      "url": "https://www.hrp.org.uk/hampton-court-palace/whats-on/the-big-bahooey/the-big-bahooey-faqs/",
+      "checkFor": [
+        "Compare the year, dates and hours against the main event. Check the activity timetable for the barn dance, street theatre and circus before publishing their times."
+      ]
     }
   ],
   "searchQueries": [
@@ -1829,6 +2011,34 @@
     "site:riverhousebarn.co.uk/events 2027 \"age 3\" puppets children Walton",
     "site:folkengland.org/whats-on 2027 \"Family Barn Dance\" ceilidh under 7s",
     "site:hightidetwick.com 2027 stages Twickenham jazz folk set times",
-    "site:hrp.org.uk/hampton-court-palace/visit/ \"Gardens open days\" 2027 free entry Wilderness closures"
+    "site:hrp.org.uk/hampton-court-palace/visit/ \"Gardens open days\" 2027 free entry Wilderness closures",
+    "site:merton.events.mylibrary.digital \"Little Folk with Albo\" \"Wimbledon Library\" 2027 Friday 0-5",
+    "site:wimbledonguild.co.uk \"Merton Live\" New Wimbledon Theatre programme doors performers children",
+    "site:verafletcherhall.co.uk/portfolio/ Thames Ditton live music theatre performances doors tickets 2027",
+    "site:wimbledonsociety.org.uk Wimbledon Diary lunchtime concert St John’s Tertis Foundation Friday 2027",
+    "\"Wandsworth Wednesday\" \"2027\" free lunchtime recital National Opera Studio London -filetype:pdf",
+    "site:waterandsteam.org.uk \"Diesel Train Day\" model steam railway Kew Bridge dates times",
+    "site:wildlondon.org.uk/events \"2027\" free family music Wassail Day Dulwich orchard crafts",
+    "site:folkengland.org/whats-on/73-folk-club \"Sharp’s Folk Club\" \"singing starts\" Tuesday 2027",
+    "site:kingsplace.co.uk/whats-on/family/ 2027 folk barn dance young children concert",
+    "site:organrecitals.uk \"All Saints, Kingston upon Thames\" Friday 2027 free organ recital",
+    "site:ticketsource.com/all-saints-church-kingston Kingston 2027 ceilidh Saxon Kings music charity concert tickets",
+    "site:sslso.org.uk \"Most Precious Blood\" \"12.30pm\" 2027 O’Meara Street Saturday",
+    "site:cathedral.southwark.anglican.org/whats-on/ 2027 free organ afternoon music recital cathedral programme Retrochoir",
+    "site:nationaltrust.org.uk/visit/london/ham-house-and-garden/events/ \"2027\" children half term Little Heritage Explorers trail",
+    "site:nationaltrust.org.uk/visit/surrey/claremont-landscape-garden/events \"Belvedere\" opening dates times 2027",
+    "site:lovewimbledon.org \"2027\" \"Market\" The Piazza Wimbledon weekend market dates opening times",
+    "site:kewvillagemarket.org \"2027\" \"Next market\" Sunday live music bands",
+    "site:elsiefranklin.com \"2027\" \"The Lamb\" Surbiton duo free entry live music dates",
+    "site:wimbledonartfair.com 2027 opening times open studios live music children’s art trail",
+    "site:kingstonartistsopenstudios.co.uk 2027 Kingston Surbiton open studios trail venues guide",
+    "site:find.london \"Steam Up\" 2027 Brentford Water and Steam dates",
+    "\"Ham Common\" \"Ham Fair\" site:hamandpetersham.com 2027 stages family music June programme",
+    "site:thamesdittonregatta.co.uk \"Thames Ditton Regatta\" 2027 racing spectators Albany Reach",
+    "site:thebarntheatremolesey.co.uk 2027 West Molesey theatre productions plays live music tickets",
+    "\"Carshalton Village Ceilidh\" 2027 Sunday children Beddington Village Hall Wandle band",
+    "site:ceilidhclub.com/event \"London Scottish House\" 2027 Westminster ceilidh tickets live band",
+    "site:hrp.org.uk \"The Big Bahooey\" 2027 Great Fountain Garden programme times barn dance FAQ",
+    "site:hrp.org.uk/hampton-court-palace/whats-on/ \"Home Park\" 2027 theatre concerts performance dates"
   ]
 }

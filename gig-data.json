@@ -3,7 +3,7 @@
     "title": "Gig Radar",
     "description": "Curated radar of traditional jazz, folk, Americana and related roots music around London and reachable from Surbiton.",
     "timezone": "Europe/London",
-    "updated": "2026-12-19",
+    "updated": "2026-12-22",
     "scope": "Greater London plus places easily reached by train from Surbiton (SW London hub + central London via Waterloo); occasional day-trips flagged with travel notes.",
     "genresTracked": [
       "hot jazz",
@@ -37,9 +37,9 @@
       "balfolk",
       "roots jazz"
     ],
-    "dateBasis": "2026-12-19",
+    "dateBasis": "2026-12-22",
     "counts": {
-      "upcoming": 487
+      "upcoming": 620
     }
   },
   "gigs": [
@@ -60,80 +60,6 @@
       "source": "Ronnie Scott's",
       "confidence": "confirmed",
       "note": "Evening shows from 19 to 23 December with Ray Gelato on vocals and tenor sax. Check the individual sittings. The Sunday lunch show has a separate ticket."
-    },
-    {
-      "id": "g20261219-bishopsgate",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": "19:00",
-      "title": "Bishopsgate Swing Live! Christmas Party with Mississippi Swing",
-      "artist": "Mississippi Swing",
-      "venue": "Bishopsgate Institute (Great Hall)",
-      "area": "Liverpool St, London",
-      "genres": [
-        "swing"
-      ],
-      "cost": "£25 adv (£22 conc), £30 door",
-      "url": "https://www.swingpatrol.co.uk/events/bishopsgate-swing-live-christmas-party-2026/",
-      "source": "swingpatrol.co.uk",
-      "confidence": "confirmed",
-      "note": "Swing Patrol’s Christmas dance with live music from Mississippi Swing. Taster class 19:15–20:00, social dancing from 20:00 until 01:00."
-    },
-    {
-      "id": "g20261219-jazznoel",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": "19:45",
-      "title": "Jazz Noël — A Swinging Christmas Show",
-      "artist": "TBC ensemble",
-      "venue": "artsdepot Studio Theatre",
-      "area": "North Finchley, London",
-      "genres": [
-        "swing"
-      ],
-      "cost": "",
-      "url": "https://halibuts.com/events/eventdetail/152506-340017-jazz_nol__a_swinging_christmas_show-arts_depot-19-Dec-2026-7.45pm",
-      "source": "Halibuts swing listings",
-      "confidence": "verify",
-      "note": "Swing Christmas show — line-up TBC."
-    },
-    {
-      "id": "g20261220-doolally",
-      "date": "2026-12-20",
-      "endDate": null,
-      "time": "16:00",
-      "title": "Doolally Tap Christmas Special at The Ivy House",
-      "artist": "Doolally Tap",
-      "venue": "The Ivy House",
-      "area": "Nunhead, London",
-      "genres": [
-        "New Orleans / trad jazz",
-        "hot jazz",
-        "swing"
-      ],
-      "cost": "Free",
-      "url": "https://www.doolallytap.net/go/events/6667879?feature_id=99258&occurrence_id=772710970&popup=1",
-      "source": "Doolally Tap official gig diary",
-      "confidence": "confirmed",
-      "note": "Free New Orleans jazz from 16:00 to 18:00, with a possible visit from Santa. Children are welcome with adults until 20:00."
-    },
-    {
-      "id": "g20261221-dftccambridge",
-      "date": "2026-12-21",
-      "endDate": null,
-      "time": "19:30",
-      "title": "Swing Into Christmas — Down for the Count Swing Orchestra",
-      "artist": "Down for the Count Swing Orchestra",
-      "venue": "Cambridge Corn Exchange",
-      "area": "Cambridge",
-      "genres": [
-        "swing"
-      ],
-      "cost": "",
-      "url": "https://www.downforthecount.co.uk/live-dates/",
-      "source": "downforthecount.co.uk",
-      "confidence": "confirmed",
-      "note": "Day-trip: ~50 min from King's Cross."
     },
     {
       "id": "g20261224-southbank",
@@ -294,13 +220,14 @@
       "venue": "Irish Cultural Centre",
       "area": "Hammersmith, London",
       "genres": [
-        "Irish trad"
+        "Irish trad",
+        "Scottish folk"
       ],
-      "cost": "",
-      "url": "https://irishculturalcentre.co.uk/whats-on/",
+      "cost": "£22 / £20 concessions",
+      "url": "https://irishculturalcentre.co.uk/event/mcgoldrick-mccusker-doyle-tour-2027-2/",
       "source": "Irish Cultural Centre",
       "confidence": "confirmed",
-      "note": "Far-ahead flagship folk trio with strong traditional tune and song credentials."
+      "note": "Second Hammersmith date for the Irish and Scottish folk trio, separately ticketed from 5 March. Doors at 19:30."
     },
     {
       "id": "g20270115-swinglive",
@@ -337,26 +264,6 @@
       "source": "Bishopsgate Institute",
       "confidence": "verify",
       "note": "Confirmed live-band Lindy night, 19:00–23:00, with beginner taster and vintage DJs; band name not yet announced."
-    },
-    {
-      "id": "g20261220-fleetingparadise",
-      "date": "2026-12-20",
-      "endDate": null,
-      "time": "12:30",
-      "title": "A Lunch Gig with Ewan Bleach & The Fleeting Paradise Orchestra",
-      "artist": "Ewan Bleach & The Fleeting Paradise Orchestra",
-      "venue": "Jamboree",
-      "area": "King's Cross, London",
-      "genres": [
-        "hot jazz",
-        "New Orleans / trad jazz",
-        "swing"
-      ],
-      "cost": "£13.50 + £1.40 fee; students £9 + £0.90 fee",
-      "url": "https://wegottickets.com/f/27265",
-      "source": "Ewan Bleach Music / WeGotTickets",
-      "confidence": "confirmed",
-      "note": "All-ages lunch show with 1920s and 1930s territory-band arrangements. Doors at 11:00. WeGotTickets lists music at 12:30 and Jamboree says 12:15, so arrive for the earlier time."
     },
     {
       "id": "g20270103-twickfolksing",
@@ -429,24 +336,6 @@
       "source": "TwickFolk",
       "confidence": "confirmed",
       "note": "Participatory traditional-song circle at an easy local venue; closely matches positive include feedback."
-    },
-    {
-      "id": "g20261220-prospective",
-      "date": "2026-12-20",
-      "endDate": null,
-      "time": "15:00",
-      "title": "Afternoon Show: Prospective Collective",
-      "artist": "Prospective Collective",
-      "venue": "Jamboree",
-      "area": "King's Cross, London",
-      "genres": [
-        "swing"
-      ],
-      "cost": "Free / donations",
-      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-and-swing-in-london-13/",
-      "source": "Jamboree",
-      "confidence": "confirmed",
-      "note": "Sunday-afternoon small-band swing, 15:00–17:00. Same day as the Fleeting Paradise lunch set."
     },
     {
       "id": "g20270103-prospective",
@@ -570,26 +459,6 @@
       "note": "Wednesday afternoon roots-jazz session mixing swing-era jazz with blues, gospel and classic country."
     },
     {
-      "id": "g20261219-whippoorwills",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": "20:00",
-      "title": "The Whippoorwills",
-      "artist": "The Whippoorwills",
-      "venue": "Green Note (Basement Bar)",
-      "area": "Camden, London",
-      "genres": [
-        "New Orleans / trad jazz",
-        "hot jazz",
-        "blues"
-      ],
-      "cost": "£12.50",
-      "url": "https://www.greennote.co.uk/production/the-whippoorwills/",
-      "source": "Green Note",
-      "confidence": "confirmed",
-      "note": "Old-school New Orleans jazz and blues trio with cornet, guitar/banjo and tuba; doors 19:30, music 20:00."
-    },
-    {
       "id": "g20270305-mcgoldrick-icc",
       "date": "2027-03-05",
       "endDate": null,
@@ -599,7 +468,8 @@
       "venue": "Irish Cultural Centre",
       "area": "Hammersmith, London",
       "genres": [
-        "Irish trad"
+        "Irish trad",
+        "Scottish folk"
       ],
       "cost": "£22 / £20 concessions",
       "url": "https://irishculturalcentre.co.uk/event/mcgoldrick-mccusker-doyle-tour-2027/",
@@ -680,25 +550,6 @@
       "note": "English-trad instrumental trio on cittern, concertina, fiddle and accordion; includes newly composed material. Doors 19:45; music start 20:00 explicitly confirmed by the current organiser ticket inventory."
     },
     {
-      "id": "g20261221-fleetingparadise-spice",
-      "date": "2026-12-21",
-      "endDate": null,
-      "time": "12:30",
-      "title": "Ewan Bleach's Fleeting Paradise Orchestra at The Spice of Life",
-      "artist": "Ewan Bleach's Fleeting Paradise Orchestra",
-      "venue": "The Spice of Life",
-      "area": "Soho, London",
-      "genres": [
-        "New Orleans / trad jazz",
-        "swing"
-      ],
-      "cost": "£15",
-      "url": "https://www.thejazzguide.co.uk/gigs-and-events/gigs-concerts/listing/ewan-bleachs-fleeting-paradise-orchestra/",
-      "source": "The Jazz Guide / The Spice of Life",
-      "confidence": "confirmed",
-      "note": "Ewan Bleach’s big band plays 1920s and 1930s jazz with Enrico Tomasso and Lewis Taylor on trumpets and Colin Good on piano."
-    },
-    {
       "id": "g20261228-hughcrozier-spice",
       "date": "2026-12-28",
       "endDate": null,
@@ -760,43 +611,6 @@
       "note": "English traditional song, American folk and acoustic blues from a leading fingerstyle guitarist and banjo player. Strong nearby folk booking supported by positive TwickFolk feedback; doors 19:45, music 20:00. All ages."
     },
     {
-      "id": "g20261219-aishakhan-oriole",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": "20:00",
-      "title": "Aisha Khan & Her Rajas - Live Swing and Blues",
-      "artist": "Aisha Khan & Her Rajas",
-      "venue": "Oriole Bar",
-      "area": "Covent Garden, London",
-      "genres": [
-        "swing",
-        "blues"
-      ],
-      "cost": "£12 cover; late set from 22:30 £6",
-      "url": "https://www.oriolebar.com/oriole-music/aisha-khan-trio-oriole",
-      "source": "Oriole official event and live-music feed",
-      "confidence": "confirmed",
-      "note": "Venue explicitly bills live swing and blues with 1940s/50s American roots repertoire, vintage jazz vocals and rhythm-and-blues. Convenient central date-night option via Waterloo. Main performance 20:00-22:00; separate late-set charge published."
-    },
-    {
-      "id": "g20261219-bowbellows-greennote",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": "14:30",
-      "title": "Bow & Bellows - matinee",
-      "artist": "Bow & Bellows",
-      "venue": "Green Note",
-      "area": "Camden, London",
-      "genres": [
-        "Balkan / klezmer"
-      ],
-      "cost": "?12 advance; check booking fees",
-      "url": "https://events.liveit.io/folk-and-roots/bow-bellows-2/",
-      "source": "Folk and Roots / Green Note / LiveIt",
-      "confidence": "confirmed",
-      "note": "Sally Davies and Martina Schwarz play violin, horn and accordion, with klezmer, Balkan and Romani repertoire. Doors 13:30; afternoon concert."
-    },
-    {
       "id": "g20261231-fiddleparadiddle-hogmanay",
       "date": "2026-12-31",
       "endDate": "2027-01-01",
@@ -809,11 +623,11 @@
         "folk dance / ceilidh",
         "Scottish folk"
       ],
-      "cost": "?50 early / ?60 standard + booking fee",
+      "cost": "£54 early / £64.80 standard including fees",
       "url": "https://popupceilidh.co.uk/dates/hogmannay-hootenanny-2026/",
       "source": "Fiddle Paradiddle official event",
       "confidence": "confirmed",
-      "note": "Live band and callers lead traditional dances, with Auld Lang Syne at midnight. Doors 21:00, first dance 21:30, finish 00:30 on 1 January; includes arrival bubbles. Telford Avenue SW2 4XW; check New Year?s Eve trains back to Surbiton."
+      "note": "Doors at 21:00 with a welcome drink. Live band and callers from 21:30, Auld Lang Syne at midnight and finish at 00:30. Check New Year’s Eve trains back to Surbiton."
     },
     {
       "id": "g20270114-londonklezmer-islington",
@@ -827,11 +641,11 @@
       "genres": [
         "Balkan / klezmer"
       ],
-      "cost": "?10; ?8 concessions (member discounts)",
+      "cost": "£12 / £10 concessions, members £9 / £7",
       "url": "https://www.islingtonfolkclub.co.uk/programme.html",
       "source": "Islington Folk Club official programme",
       "confidence": "confirmed",
-      "note": "Traditional acoustic klezmer with Susi Evans, Szilvia Csaranko, Flora Curzon and Indra Buraczewska. Doors 19:30, finish around 22:30; upstairs near Highbury & Islington. Strong genre match justifies the cross-London trip."
+      "note": "Traditional acoustic klezmer with Susi Evans, Szilvia Csaranko, Flora Curzon and Indra Buraczewska. Doors 19:30, finish around 22:30. Upstairs near Highbury & Islington. Strong genre match justifies the cross-London trip."
     },
     {
       "id": "g20270122-fiddleparadiddle-burns",
@@ -846,11 +660,11 @@
         "folk dance / ceilidh",
         "Scottish folk"
       ],
-      "cost": "?54 including supper and whisky toast",
+      "cost": "£54 including supper and whisky toast",
       "url": "https://popupceilidh.co.uk/dates/burns-night-ceilidh-and-supper-22-jan-2027/",
       "source": "Fiddle Paradiddle / DesignMyNight",
       "confidence": "confirmed",
-      "note": "Live ceilidh band and caller; doors 19:00, dancing 19:15, haggis supper about 20:15, finish 22:30. Two courses and whisky toast included; dietary alternatives available; 18+. Reach Balham via Clapham Junction, then walk to Telford Avenue."
+      "note": "Sold out at the 22 December check. Live ceilidh band and caller from 19:15. Doors at 19:00, supper around 20:15 and finish at 22:30. Ages 18+. Change at Clapham Junction for Balham."
     },
     {
       "id": "g20270128-scottishnight-islington",
@@ -864,11 +678,11 @@
       "genres": [
         "Scottish folk"
       ],
-      "cost": "?10; ?8 concessions (member discounts)",
+      "cost": "£12 / £10 concessions, members £9 / £7",
       "url": "https://www.islingtonfolkclub.co.uk/programme.html",
       "source": "Islington Folk Club official programme",
       "confidence": "confirmed",
-      "note": "Scottish songs and tunes for the club?s Burns-season evening. Doors 19:30, finish around 22:30; upstairs, 2a Corsica Street near Highbury & Islington."
+      "note": "Scottish songs and tunes for the club’s Burns-season evening. Doors 19:30, finish around 22:30. Upstairs, 2a Corsica Street near Highbury & Islington."
     },
     {
       "id": "g20270203-fiddleparadiddle-bedford",
@@ -882,7 +696,7 @@
       "genres": [
         "folk dance / ceilidh"
       ],
-      "cost": "From ?20.35; check selected date",
+      "cost": "£20.35",
       "url": "https://popupceilidh.co.uk/dates/pop-up-ceilidh-the-bedford-3-2027-02-03/",
       "source": "Fiddle Paradiddle / DesignMyNight",
       "confidence": "confirmed",
@@ -900,7 +714,7 @@
       "genres": [
         "folk dance / ceilidh"
       ],
-      "cost": "From ?20.35; check selected date",
+      "cost": "£20.35",
       "url": "https://popupceilidh.co.uk/dates/pop-up-ceilidh-the-bedford-3-2027-02-03-2027-03-03/",
       "source": "Fiddle Paradiddle / DesignMyNight",
       "confidence": "confirmed",
@@ -918,7 +732,7 @@
       "genres": [
         "folk dance / ceilidh"
       ],
-      "cost": "From ?20.35; check selected date",
+      "cost": "£20.35",
       "url": "https://popupceilidh.co.uk/dates/pop-up-ceilidh-the-bedford-3-2027-02-03-2027-03-03-2027-04-07/",
       "source": "Fiddle Paradiddle / DesignMyNight",
       "confidence": "confirmed",
@@ -936,7 +750,7 @@
       "genres": [
         "folk dance / ceilidh"
       ],
-      "cost": "From ?20.35; check selected date",
+      "cost": "£20.35",
       "url": "https://popupceilidh.co.uk/dates/pop-up-ceilidh-the-bedford-3-2027-02-03-2027-03-03-2027-04-07-2027-05-05/",
       "source": "Fiddle Paradiddle / DesignMyNight",
       "confidence": "confirmed",
@@ -955,30 +769,31 @@
         "old-time",
         "folk"
       ],
-      "cost": "?15 + ?1.50 booking fee",
+      "cost": "£16.50 including booking fee",
       "url": "https://wegottickets.com/f/29773",
       "source": "Green Note / WeGotTickets",
       "confidence": "confirmed",
-      "note": "Appalachian family ballads and clawhammer banjo rooted in North Carolina?s Toe River Valley. Doors 19:00; main room. Green Note?s 7 October Instagram announcement independently confirmed by its ticket page."
+      "note": "Waiting list as of 22 December. Appalachian family ballads and clawhammer banjo rooted in North Carolina’s Toe River Valley. Doors at 19:00 in the main room."
     },
     {
       "id": "g20270507-fobojugband-marigolds",
       "date": "2027-05-07",
       "endDate": null,
-      "time": "",
+      "time": "20:00",
       "title": "The FoBo Jug Band at Music at Marigolds",
       "artist": "The FoBo Jug Band",
       "venue": "Burnt Mill Snooker and Social Club",
       "area": "Harlow, Essex",
       "genres": [
         "jug band",
-        "country blues"
+        "country blues",
+        "ragtime"
       ],
-      "cost": "Check venue; price not yet published",
-      "url": "https://musicatmarigolds.co.uk/pages/gigs.htm",
-      "source": "Music at Marigolds official 2027 programme",
+      "cost": "£13 on the door",
+      "url": "https://www.ents24.com/harlow-events/marigolds-blues-club/marigolds-blues-club-presents-the-fantastic-fobo-jug-band/7579184",
+      "source": "Music at Marigolds / organiser listing on Ents24",
       "confidence": "confirmed",
-      "note": "Priority jug band: official programme explicitly lists 7 May 2027. Time and admission remain unpublished. Current venue confirmed by the organiser contact page: Edinburgh Gate, Edinburgh Way, CM20 2DQ, not its former cricket-club address. Longer trip from Surbiton via central London and Harlow Town; check the evening return before booking."
+      "note": "Ragtime, early blues and country with washboard, harmonica, piano and guitar. The trio play without a jug. Doors at 19:00, music 20:00–22:30. Take the train from Liverpool Street to Harlow Town and check the last connection home."
     },
     {
       "id": "g20270108-sassenachs-cecilsharp",
@@ -1165,25 +980,6 @@
       "note": "Scottish singer drawing on Gaelic and Scots songs, folklore and original compositions. Exact date and 20:00 start are published; price not displayed on the organiser landing page."
     },
     {
-      "id": "g20261219-rscds-christmas",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": "19:00",
-      "title": "RSCDS London Christmas Dance",
-      "artist": "Ian Robertson and His Band",
-      "venue": "St Columba's Church Hall",
-      "area": "Pont Street, London",
-      "genres": [
-        "Scottish folk",
-        "folk dance / ceilidh"
-      ],
-      "cost": "£27 non-members / £24 members / £14 students and spectators; under-16s free",
-      "url": "https://www.rscdslondon.org.uk/christmas-dance",
-      "source": "RSCDS London official event page",
-      "confidence": "confirmed",
-      "note": "Live Scottish country-dance band, 19:00–22:30. Dances recapped; evening/Highland dress encouraged. Doors 18:30; seasonal refreshments included."
-    },
-    {
       "id": "g20270116-rscds-burns",
       "date": "2027-01-16",
       "endDate": null,
@@ -1201,24 +997,6 @@
       "source": "RSCDS London official event page",
       "confidence": "confirmed",
       "note": "Live Scottish ceilidh, 19:00–22:30, with supper including a vegetarian option. Beginners welcome; dances walked through and called. Future date is explicit despite old introductory copy; tickets due on sale late 2026, so recheck prices when booking opens."
-    },
-    {
-      "id": "g20261220-kimberleys-walthamstow",
-      "date": "2026-12-20",
-      "endDate": null,
-      "time": "",
-      "title": "A Christmas Party with The Kimberleys",
-      "artist": "The Kimberleys",
-      "venue": "Walthamstow Folk Club (Ye Olde Rose & Crown)",
-      "area": "Walthamstow, London",
-      "genres": [
-        "English folk"
-      ],
-      "cost": "£13.20 / £11 concession incl. fees",
-      "url": "https://wegottickets.com/f/22744",
-      "source": "Walthamstow Folk Club / WeGotTickets",
-      "confidence": "confirmed",
-      "note": "Seasonal traditional songs from Isobel and Jim Kimberley. Doors 19:30; performance start not specified. Ages 14+, under-18s accompanied. Longer cross-London trip via Waterloo and the Tube; strong traditional-song match."
     },
     {
       "id": "g20270502-twickfolk-singaround",
@@ -1255,24 +1033,6 @@
       "source": "TwickFolk official event",
       "confidence": "confirmed",
       "note": "Solo bouzouki/guitar and songs from the Bellowhead/Faustus musician, including original material. Nearby established folk-club setting; under-25 door price advertised as £5."
-    },
-    {
-      "id": "g20261220-younguns-cecil-sharp",
-      "date": "2026-12-20",
-      "endDate": null,
-      "time": "19:30",
-      "title": "The Young'uns - festive concert",
-      "artist": "The Young'uns",
-      "venue": "Cecil Sharp House",
-      "area": "Camden, London",
-      "genres": [
-        "English folk"
-      ],
-      "cost": "£25.50; under 30 £12.50",
-      "url": "https://www.efdss.org/whats-on/26-gigs/16005-the-younguns-2026",
-      "source": "EFDSS / Cecil Sharp House",
-      "confidence": "confirmed",
-      "note": "Three-part vocal harmony rooted in the north-east English pub-song tradition, with a festive programme of old and new Christmas songs. Doors 19:00; concert 19:30-21:30."
     },
     {
       "id": "g20270109-tim-penn-green-note",
@@ -1501,24 +1261,6 @@
       "note": "Sister Suzie and Andy Twyman play early Delta blues, joined by Kaspar Berry Rapkin and Lucy Piper with Mississippi Hill Country blues. Doors 18:30. Longer cross-London trip via Waterloo East and onward rail to Bromley; strong acoustic-blues double bill justifies the journey. Check connections and ticket price before booking."
     },
     {
-      "id": "g20261220-goldeneagle-oldbarn",
-      "date": "2026-12-20",
-      "endDate": null,
-      "time": "13:00",
-      "title": "Golden Eagle Jazz Band",
-      "artist": "Golden Eagle Jazz Band",
-      "venue": "Old Barn Hall",
-      "area": "Great Bookham, Surrey",
-      "genres": [
-        "New Orleans / trad jazz"
-      ],
-      "cost": "£10 December offer on the club page, £15 on the event page",
-      "url": "https://www.thejazzguide.co.uk/venues/listing/old-barn-hall",
-      "source": "The Jazz Guide current Old Barn Hall forward programme",
-      "confidence": "confirmed",
-      "note": "Sunday lunchtime New Orleans jazz and dancing until 15:30. Bring £15 cash in case the discount doesn’t apply. Travel via Bookham station, then walk or take a taxi. Check Sunday trains."
-    },
-    {
       "id": "g20270430-artfuldodgers-runnymede",
       "date": "2027-04-30",
       "endDate": null,
@@ -1613,42 +1355,6 @@
       "note": "Selected for the new album’s traditional love-song repertoire, alongside her own songwriting. Doors 19:30; promoter specifies music 20:15."
     },
     {
-      "id": "g20261219-flotsam-jamboree",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": "13:30",
-      "title": "Afternoon Flotsam Folk Sessions",
-      "artist": "Flotsam Sessions",
-      "venue": "Jamboree",
-      "area": "King’s Cross, London",
-      "genres": [
-        "folk"
-      ],
-      "cost": "Free",
-      "url": "https://www.jamboreevenue.co.uk/events/afternoon-show-flotsam-folk-sessions-5/",
-      "source": "Official venue programme",
-      "confidence": "confirmed",
-      "note": "Song workshop followed by an acoustic traditional-music jam drawing on several folk traditions. Listeners welcome. Dated calendar and event header agree; recycled seasonal copy is not used as programme evidence."
-    },
-    {
-      "id": "g20261220-antama-jamboree",
-      "date": "2026-12-20",
-      "endDate": null,
-      "time": "20:30",
-      "title": "ANTAMA with Hara Ioannidou",
-      "artist": "ANTAMA with Hara Ioannidou",
-      "venue": "Jamboree",
-      "area": "King's Cross, London",
-      "genres": [
-        "folk"
-      ],
-      "cost": "GBP12 / GBP8 / GBP15; check ticket tier",
-      "url": "https://www.jamboreevenue.co.uk/events/live-greek-music-in-london-10/",
-      "source": "Jamboree official dated programme",
-      "confidence": "confirmed",
-      "note": "Greek rebetiko, laiko, island tunes and folk melodies with seasonal songs; Hara Ioannidou, guitarist Marios Christofi and violinist Fanis Liddel. Participatory Greek dancing is part of the show."
-    },
-    {
       "id": "g20270519-jackieoates-tradnight",
       "date": "2027-05-19",
       "endDate": null,
@@ -1715,11 +1421,11 @@
         "honky tonk",
         "old-school country"
       ],
-      "cost": "?15 + ?1.50 booking fee",
+      "cost": "£16.50 including booking fee",
       "url": "https://wegottickets.com/f/32294",
       "source": "Green Note / WeGotTickets",
       "confidence": "confirmed",
-      "note": "Priority act: classic-country songwriting and honky-tonk band with Telecaster guitars. Doors 19:00; music 20:30."
+      "note": "Classic country and honky tonk with Telecaster guitars. Doors at 19:00, music at 20:30. All ages."
     },
     {
       "id": "g20270206-squarepeg",
@@ -1733,7 +1439,7 @@
       "genres": [
         "old-time"
       ],
-      "cost": "?12.50 + ?1.30 booking fee",
+      "cost": "£13.80 including booking fee",
       "url": "https://wegottickets.com/f/32234",
       "source": "Green Note / WeGotTickets",
       "confidence": "confirmed",
@@ -1751,7 +1457,7 @@
       "genres": [
         "Balkan / klezmer"
       ],
-      "cost": "?15 + ?1.50 booking fee",
+      "cost": "£16.50 including booking fee",
       "url": "https://wegottickets.com/f/32296",
       "source": "Green Note / WeGotTickets",
       "confidence": "confirmed",
@@ -1769,7 +1475,7 @@
       "genres": [
         "swing"
       ],
-      "cost": "?12 + ?1.20 booking fee",
+      "cost": "£13.20 including booking fee",
       "url": "https://wegottickets.com/f/32232",
       "source": "Green Note / WeGotTickets",
       "confidence": "confirmed",
@@ -1788,7 +1494,7 @@
         "roots jazz",
         "blues"
       ],
-      "cost": "?13.50 + ?1.40 booking fee",
+      "cost": "£14.90 including booking fee",
       "url": "https://wegottickets.com/f/32230",
       "source": "Green Note / WeGotTickets",
       "confidence": "confirmed",
@@ -1901,7 +1607,7 @@
       "genres": [
         "English folk"
       ],
-      "cost": "?16.75; ?10.75 under 30",
+      "cost": "£16.75 / £10.75 under 30",
       "url": "https://www.folkengland.org/whats-on/26-gigs/16382-wassail-2027",
       "source": "Folk England / Cecil Sharp House",
       "confidence": "confirmed",
@@ -1919,7 +1625,7 @@
       "genres": [
         "English folk"
       ],
-      "cost": "?18.75; ?10.75 under 30",
+      "cost": "£18.75 / £10.75 under 30",
       "url": "https://www.folkengland.org/whats-on/26-gigs/16388-alistair-anderson-2027",
       "source": "Folk England / Cecil Sharp House",
       "confidence": "confirmed",
@@ -1938,7 +1644,7 @@
         "British folk",
         "Irish trad"
       ],
-      "cost": "?16.75; ?10.75 under 30",
+      "cost": "£16.75 / £10.75 under 30",
       "url": "https://www.folkengland.org/whats-on/26-gigs/16404-toby-shaer-archie-moss-jack-warnock-2027",
       "source": "Folk England / Cecil Sharp House",
       "confidence": "confirmed",
@@ -1966,7 +1672,7 @@
       "id": "g20270109-amaraterra-jamboree",
       "date": "2027-01-09",
       "endDate": null,
-      "time": "",
+      "time": "21:00",
       "title": "Tarantella Beats Party with Amaraterra",
       "artist": "Amaraterra",
       "venue": "Jamboree",
@@ -1975,10 +1681,10 @@
         "folk"
       ],
       "cost": "£13.20 advance; £8.80 low income/student, including fees",
-      "url": "https://wegottickets.com/f/32433",
-      "source": "Jamboree promoter ticket listing",
+      "url": "https://www.jamboreevenue.co.uk/events/live-italian-music-in-london-2/",
+      "source": "Jamboree / WeGotTickets",
       "confidence": "confirmed",
-      "note": "Traditional southern Italian pizzica dance music with tambourines and a live ensemble. Doors 20:00; performance start not stated on tickets. All ages, with under-18s accompanied by an adult."
+      "note": "Southern Italian pizzica with tambourines and dancing. Doors at 20:00, music from 21:00. All ages, with under-18s accompanied by an adult."
     },
     {
       "id": "g20270129-joewebb-kingsplace",
@@ -3033,7 +2739,7 @@
         "gospel"
       ],
       "cost": "Free / donations",
-      "url": "https://www.jamboreevenue.co.uk/events/page/2/",
+      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-96/",
       "source": "Jamboree",
       "confidence": "confirmed",
       "note": "Wednesday afternoon roots-jazz session mixing swing-era jazz with blues, gospel and classic country."
@@ -3541,24 +3247,6 @@
       "note": "Andrew Swaine calls the contra dances to live music from Box of Frogs, 20:00–23:00."
     },
     {
-      "id": "g20261221-ansususo",
-      "date": "2026-12-21",
-      "endDate": null,
-      "time": "19:30",
-      "title": "Ansu Suso",
-      "artist": "Ansu Suso",
-      "venue": "The Magic Garden",
-      "area": "Battersea, London",
-      "genres": [
-        "Afro-roots"
-      ],
-      "cost": "Free",
-      "url": "https://magicgardenpub.com/event/world-music-method-presents-ansu-suso-gambia-the-magic-garden/",
-      "source": "The Magic Garden / World Music Method",
-      "confidence": "confirmed",
-      "note": "Gambian kora player from a Mandinka griot family, performing on the 21-string harp-lute. Venue event starts at 19:30."
-    },
-    {
       "id": "g20261228-mosiconde",
       "date": "2026-12-28",
       "endDate": null,
@@ -3575,24 +3263,6 @@
       "source": "The Magic Garden / World Music Method",
       "confidence": "confirmed",
       "note": "Guinean singer and guitarist playing West African roots music. Venue event starts at 19:30."
-    },
-    {
-      "id": "g20261219-hollington-lewes",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": "19:30",
-      "title": "Hollington Tipteerers and club singers at Lewes Saturday Folk Club",
-      "artist": "Hollington Tipteerers and club singers",
-      "venue": "Cliffe Hall",
-      "area": "Lewes, East Sussex",
-      "genres": [
-        "English folk"
-      ],
-      "cost": "£6 cash",
-      "url": "http://www.lewessaturdayfolkclub.org/LAFC/prog2025.html",
-      "source": "Lewes Saturday Folk Club programme",
-      "confidence": "confirmed",
-      "note": "The club’s winter song and carol party features the Hollington Tipteerers and closes with Shepherds Arise. From Surbiton, change at Clapham Junction for Lewes and walk from the station. Check the return train before the 22:30 finish."
     },
     {
       "id": "g20270109-copperfamily-lewes",
@@ -3901,43 +3571,6 @@
       "source": "Irish Cultural Centre",
       "confidence": "confirmed",
       "note": "Ulster songs and tunes arranged for voice, fiddle, harmonium and cello. Doors 19:30."
-    },
-    {
-      "id": "g20261219-twobadpennies-boheme",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": "15:00",
-      "title": "Two Bad Pennies",
-      "artist": "Two Bad Pennies",
-      "venue": "Café Bohème",
-      "area": "Soho, London",
-      "genres": [
-        "blues"
-      ],
-      "cost": "",
-      "url": "https://www.cafeboheme.co.uk/live-music",
-      "source": "Café Bohème December 2026 programme",
-      "confidence": "confirmed",
-      "note": "Bandini and Roni play washboard blues and boogie."
-    },
-    {
-      "id": "g20261221-tjjohnson-boheme",
-      "date": "2026-12-21",
-      "endDate": null,
-      "time": "16:00",
-      "title": "TJ Johnson",
-      "artist": "TJ Johnson",
-      "venue": "Café Bohème",
-      "area": "Soho, London",
-      "genres": [
-        "swing",
-        "rhythm and blues"
-      ],
-      "cost": "",
-      "url": "https://www.cafeboheme.co.uk/live-music",
-      "source": "Café Bohème December 2026 programme",
-      "confidence": "confirmed",
-      "note": "Backroom swing and rhythm and blues."
     },
     {
       "id": "g20261222-louisebalkwill-boheme",
@@ -4823,18 +4456,18 @@
       "time": "19:30",
       "title": "Doolally Tap at Sidcup Jazz Club",
       "artist": "Doolally Tap",
-      "venue": "Footscray Social Club",
+      "venue": "Sidcup Social Club",
       "area": "Sidcup, Kent",
       "genres": [
         "New Orleans / trad jazz",
         "hot jazz",
         "swing"
       ],
-      "cost": "",
+      "cost": "£18 / £15 members",
       "url": "https://www.doolallytap.net/go/events/6840046?feature_id=99258&occurrence_id=791502220&popup=1",
-      "source": "Doolally Tap official gig diary",
+      "source": "Doolally Tap diary / Sidcup Jazz Club via The Jazz Guide",
       "confidence": "confirmed",
-      "note": "Take Southeastern from Waterloo East to Sidcup, then allow time for the bus to Foots Cray. Tickets on the door."
+      "note": "The club moves to 169 Main Road, DA14 6PD on 14 January. The band diary still lists Footscray, so confirm the room before taking the train from Waterloo East to Sidcup. Tickets on the door."
     },
     {
       "id": "g20270320-flotsam",
@@ -5046,18 +4679,18 @@
       "time": "19:30",
       "title": "Doolally Tap at Sidcup Jazz Club",
       "artist": "Doolally Tap",
-      "venue": "Footscray Social Club",
+      "venue": "Sidcup Social Club",
       "area": "Sidcup, Kent",
       "genres": [
         "New Orleans / trad jazz",
         "hot jazz",
         "swing"
       ],
-      "cost": "",
+      "cost": "£18 / £15 members",
       "url": "https://www.doolallytap.net/go/events/6840047?feature_id=99258&occurrence_id=791502222&popup=1",
-      "source": "Doolally Tap official gig diary",
+      "source": "Doolally Tap diary / Sidcup Jazz Club via The Jazz Guide",
       "confidence": "confirmed",
-      "note": "Take Southeastern from Waterloo East to Sidcup, then allow time for the bus to Foots Cray. Tickets on the door."
+      "note": "The club moves to 169 Main Road, DA14 6PD on 14 January. The band diary still lists Footscray, so confirm the room before taking the train from Waterloo East to Sidcup. Tickets on the door."
     },
     {
       "id": "g20270604-seasongsessions",
@@ -5208,7 +4841,7 @@
       "date": "2027-08-15",
       "endDate": null,
       "time": "15:00",
-      "title": "Doolally Tap at Riverside Jazz Club",
+      "title": "Doolally Tap at Riverhead Jazz Club",
       "artist": "Doolally Tap",
       "venue": "Dunton Green Social Club",
       "area": "Dunton Green, Kent",
@@ -5217,11 +4850,11 @@
         "hot jazz",
         "swing"
       ],
-      "cost": "",
-      "url": "https://www.doolallytap.net/go/events/6840053?feature_id=99258&occurrence_id=791502233&popup=1",
-      "source": "Doolally Tap official gig diary",
+      "cost": "£15 / £12 members",
+      "url": "https://www.riverheadjazz.org.uk/event-doolally_tap3",
+      "source": "Riverhead Jazz Club / Doolally Tap diary",
       "confidence": "confirmed",
-      "note": "Afternoon day trip via London Bridge and Sevenoaks. Check Sunday connections to Dunton Green. Tickets on the door."
+      "note": "The organiser confirms Riverhead Jazz Club at 159 London Road, Dunton Green. The band diary calls it Riverside. Pay on entry. Travel via London Bridge and check Sunday trains to Dunton Green."
     },
     {
       "id": "g20270821-flotsam",
@@ -5284,18 +4917,18 @@
       "time": "19:30",
       "title": "Doolally Tap at Sidcup Jazz Club",
       "artist": "Doolally Tap",
-      "venue": "Footscray Social Club",
+      "venue": "Sidcup Social Club",
       "area": "Sidcup, Kent",
       "genres": [
         "New Orleans / trad jazz",
         "hot jazz",
         "swing"
       ],
-      "cost": "",
+      "cost": "£18 / £15 members",
       "url": "https://www.doolallytap.net/go/events/6840048?feature_id=99258&occurrence_id=791502224&popup=1",
-      "source": "Doolally Tap official gig diary",
+      "source": "Doolally Tap diary / Sidcup Jazz Club via The Jazz Guide",
       "confidence": "confirmed",
-      "note": "Take Southeastern from Waterloo East to Sidcup, then allow time for the bus to Foots Cray. Tickets on the door."
+      "note": "The club moves to 169 Main Road, DA14 6PD on 14 January. The band diary still lists Footscray, so confirm the room before taking the train from Waterloo East to Sidcup. Tickets on the door."
     },
     {
       "id": "g20270918-flotsam",
@@ -5546,18 +5179,18 @@
       "time": "19:30",
       "title": "Doolally Tap at Sidcup Jazz Club",
       "artist": "Doolally Tap",
-      "venue": "Footscray Social Club",
+      "venue": "Sidcup Social Club",
       "area": "Sidcup, Kent",
       "genres": [
         "New Orleans / trad jazz",
         "hot jazz",
         "swing"
       ],
-      "cost": "",
+      "cost": "£18 / £15 members",
       "url": "https://www.doolallytap.net/go/events/6840050?feature_id=99258&occurrence_id=791502227&popup=1",
-      "source": "Doolally Tap official gig diary",
+      "source": "Doolally Tap diary / Sidcup Jazz Club via The Jazz Guide",
       "confidence": "confirmed",
-      "note": "Take Southeastern from Waterloo East to Sidcup, then allow time for the bus to Foots Cray. Tickets on the door."
+      "note": "The club moves to 169 Main Road, DA14 6PD on 14 January. The band diary still lists Footscray, so confirm the room before taking the train from Waterloo East to Sidcup. Tickets on the door."
     },
     {
       "id": "g20271218-flotsam",
@@ -5596,119 +5229,6 @@
       "source": "Doolally Tap official gig diary",
       "confidence": "confirmed",
       "note": "Free afternoon New Orleans jazz. The pub welcomes accompanied children until 20:00."
-    },
-    {
-      "id": "g20261219-jamiesafir",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": "12:30",
-      "title": "Christmas in New York with Jamie Safir",
-      "artist": "Jamie Safir and guest vocalists",
-      "venue": "Ronnie Scott's",
-      "area": "Soho, London",
-      "genres": [
-        "swing"
-      ],
-      "cost": "£125 including lunch, service extra",
-      "url": "https://www.ronniescotts.co.uk/find-a-show/christmas-in-new-york-with-jamie-safir",
-      "source": "Ronnie Scott's",
-      "confidence": "confirmed",
-      "note": "Upstairs Christmas lunch with a 75-minute set of 1940s and 1950s swing and American songbook standards. Three courses and a welcome drink included."
-    },
-    {
-      "id": "g20261220-raygelatolunch",
-      "date": "2026-12-20",
-      "endDate": null,
-      "time": "12:00",
-      "title": "Ray Gelato & The Giants – Sunday lunch show",
-      "artist": "Ray Gelato & The Giants",
-      "venue": "Ronnie Scott's",
-      "area": "Soho, London",
-      "genres": [
-        "swing",
-        "rhythm and blues"
-      ],
-      "cost": "£50–£65",
-      "url": "https://www.ronniescotts.co.uk/find-a-show/ray-gelato-the-giants-2",
-      "source": "Ronnie Scott's",
-      "confidence": "confirmed",
-      "note": "Separate lunchtime show of swing and jump blues led by singer and tenor saxophonist Ray Gelato. The evening shows have their own booking page."
-    },
-    {
-      "id": "g20261220-awakearise",
-      "date": "2026-12-20",
-      "endDate": null,
-      "time": "16:00",
-      "title": "Awake Arise: A Winter Show for Our Times",
-      "artist": "Lady Maisery, Sid Goldsmith and Sam Carter",
-      "venue": "Kings Place (Hall One)",
-      "area": "King's Cross, London",
-      "genres": [
-        "English folk",
-        "British folk"
-      ],
-      "cost": "£22 plus booking fee",
-      "url": "https://www.kingsplace.co.uk/whats-on/folk/lady-maisery-and-jimmy-sid-present-awake-arise-a-midwinter-show-for-our-times/",
-      "source": "Kings Place",
-      "confidence": "confirmed",
-      "note": "Five voices and traditional winter songs from around Britain. Doors 15:30."
-    },
-    {
-      "id": "g20261221-jamiesafir",
-      "date": "2026-12-21",
-      "endDate": null,
-      "time": "12:30",
-      "title": "Christmas in New York with Jamie Safir",
-      "artist": "Jamie Safir and guest vocalists",
-      "venue": "Ronnie Scott's",
-      "area": "Soho, London",
-      "genres": [
-        "swing"
-      ],
-      "cost": "£125 including lunch, service extra",
-      "url": "https://www.ronniescotts.co.uk/find-a-show/christmas-in-new-york-with-jamie-safir",
-      "source": "Ronnie Scott's",
-      "confidence": "confirmed",
-      "note": "Upstairs Christmas lunch with a 75-minute set of 1940s and 1950s swing and American songbook standards. Three courses and a welcome drink included."
-    },
-    {
-      "id": "g20261221-longlostfrets",
-      "date": "2026-12-21",
-      "endDate": null,
-      "time": "12:30",
-      "title": "Christmas Jazz Lunch with Long Lost Frets and Hetty Loxston",
-      "artist": "Long Lost Frets with Hetty Loxston",
-      "venue": "Boisdale of Belgravia",
-      "area": "Belgravia, London",
-      "genres": [
-        "gypsy jazz",
-        "swing"
-      ],
-      "cost": "£69.50 / £89.50 VIP with lunch",
-      "url": "https://boisdaletickets.co.uk/p/12965",
-      "source": "Boisdale Tickets",
-      "confidence": "confirmed",
-      "note": "Acoustic swing with vocals by Hetty Loxston in the Macdonald Restaurant. Lunch bookings from noon, live music 12:30 to 15:30."
-    },
-    {
-      "id": "g20261221-dompipkin",
-      "date": "2026-12-21",
-      "endDate": null,
-      "time": "18:00",
-      "title": "Dom Pipkin in the Bamboo Bar",
-      "artist": "Dom Pipkin",
-      "venue": "Oriole Bar",
-      "area": "Covent Garden, London",
-      "genres": [
-        "blues",
-        "roots jazz",
-        "rhythm and blues"
-      ],
-      "cost": "Free",
-      "url": "https://www.oriolebar.com/oriole-music/dom-pipkin-solo-piano-bamboo",
-      "source": "Oriole Bar",
-      "confidence": "confirmed",
-      "note": "New Orleans piano in the ground-floor Bamboo Bar from 18:00 to 20:00. Walk-ins welcome."
     },
     {
       "id": "g20261222-jamiesafir",
@@ -7432,24 +6952,6 @@
       "note": "Three voices, fiddle, viola and guitars frame old ballads and new songs from the Highlands, Shetland and Northumberland. Doors 19:30."
     },
     {
-      "id": "g20261219-pinstripesuit-nightjar",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Pinstripe Suit at Nightjar",
-      "artist": "Pinstripe Suit",
-      "venue": "Nightjar",
-      "area": "Shoreditch, London",
-      "genres": [
-        "swing"
-      ],
-      "cost": "£10 music cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/pinstripe-suit-live",
-      "source": "Nightjar official live calendar and event feed",
-      "confidence": "confirmed",
-      "note": "Classic swing alongside swing revival numbers and originals by pianist Robin Phillips. The separate midnight set costs extra."
-    },
-    {
       "id": "g20270127-danimilano-nightjar",
       "date": "2027-01-27",
       "endDate": null,
@@ -7536,7 +7038,7 @@
         "roots jazz",
         "rhythm and blues"
       ],
-      "cost": "?6 cover",
+      "cost": "£6 cover",
       "url": "https://www.barnightjar.com/shoreditch-listings/dai-price-live",
       "source": "Nightjar official calendar / live JSON",
       "confidence": "confirmed",
@@ -7556,7 +7058,7 @@
         "blues",
         "rhythm and blues"
       ],
-      "cost": "?10 cover; additional late set ?6",
+      "cost": "£10 cover, additional late set £6",
       "url": "https://www.barnightjar.com/shoreditch-listings/tim-penn-the-second-line-bp9wz",
       "source": "Nightjar official calendar / live JSON",
       "confidence": "confirmed",
@@ -7576,7 +7078,7 @@
         "blues",
         "rhythm and blues"
       ],
-      "cost": "?6 cover",
+      "cost": "£6 cover",
       "url": "https://www.barnightjar.com/shoreditch-listings/tim-penn-duo-nightjar-rcjxn",
       "source": "Nightjar official calendar / live JSON",
       "confidence": "confirmed",
@@ -7598,26 +7100,7 @@
       "url": "https://www.barnightjar.com/shoreditch-listings/louise-messenger-session",
       "source": "Nightjar official calendar feed",
       "confidence": "confirmed",
-      "note": "Classic American songbook swing influenced by Ella Fitzgerald, Keely Smith and the Boswell Sisters. Billed as a duo; a separately timed free Caroline Loftus set follows at 23:30."
-    },
-    {
-      "id": "g20270107-carolineloftus-nightjar-late",
-      "date": "2027-01-07",
-      "endDate": null,
-      "time": "23:30",
-      "title": "Caroline Loftus & Her Bellbird Boys — late set",
-      "artist": "Caroline Loftus & Her Bellbird Boys",
-      "venue": "Nightjar Shoreditch",
-      "area": "Shoreditch, London",
-      "genres": [
-        "hot jazz",
-        "swing"
-      ],
-      "cost": "Free late set; drinks extra",
-      "url": "https://www.barnightjar.com/shoreditch-listings/louise-messenger-session",
-      "source": "Nightjar official calendar feed",
-      "confidence": "confirmed",
-      "note": "Explicit 1920s–1930s hot-jazz programme, separately billed after Louise Messenger. Thursday Throwdown music 23:30–01:15; plan the late return to Surbiton."
+      "note": "Swing standards and lesser-known American songbook pieces from Louise Messenger’s duo. The venue now lists Louise Balkwill for a separate vocal jazz set at 23:30 (£6)."
     },
     {
       "id": "g20261222-ericranzoni",
@@ -7843,82 +7326,6 @@
       "source": "Nightjar Shoreditch",
       "confidence": "confirmed",
       "note": "Burns Night trio with voice, guitar and trumpet. Scottish songs including Loch Lomond and Auld Lang Syne share the set with vintage swing."
-    },
-    {
-      "id": "g20261219-ewanplaq",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": "12:30",
-      "title": "Jazz brunch with Ewan Bleach",
-      "artist": "Ewan Bleach",
-      "venue": "Plaquemine Lock",
-      "area": "Angel, Islington, London",
-      "genres": [
-        "New Orleans / trad jazz",
-        "hot jazz",
-        "swing"
-      ],
-      "cost": "",
-      "url": "https://plaqlock.com/live-music-islington/",
-      "source": "Plaquemine Lock live music programme",
-      "confidence": "confirmed",
-      "note": "Ewan plays the Saturday jazz brunch in Angel. Music starts around 12:30. Check table availability with the pub."
-    },
-    {
-      "id": "g20261219-jackjules",
-      "date": "2026-12-19",
-      "endDate": null,
-      "time": "20:30",
-      "title": "Jack Jules and the Plaquemine Four",
-      "artist": "Jack Jules and the Plaquemine Four",
-      "venue": "Plaquemine Lock",
-      "area": "Angel, Islington, London",
-      "genres": [
-        "New Orleans / trad jazz",
-        "hot jazz"
-      ],
-      "cost": "",
-      "url": "https://plaqlock.com/live-music-islington/",
-      "source": "Plaquemine Lock live music programme",
-      "confidence": "confirmed",
-      "note": "New Orleans standards and hot jazz at the Saturday dinner set. The pub gives an approximate start of 20:30."
-    },
-    {
-      "id": "g20261220-aldunnplaq",
-      "date": "2026-12-20",
-      "endDate": null,
-      "time": "12:30",
-      "title": "Sunday jazz brunch with Al ‘Dente’ Dunn",
-      "artist": "Al ‘Dente’ Dunn",
-      "venue": "Plaquemine Lock",
-      "area": "Angel, Islington, London",
-      "genres": [
-        "rhythm and blues",
-        "roots jazz"
-      ],
-      "cost": "",
-      "url": "https://plaqlock.com/live-music-islington/",
-      "source": "Plaquemine Lock live music programme",
-      "confidence": "confirmed",
-      "note": "Sunday brunch with the pianist and arranger of the Cosimo Matassa Project. Music starts around 12:30."
-    },
-    {
-      "id": "g20261220-sljo",
-      "date": "2026-12-20",
-      "endDate": null,
-      "time": "14:00",
-      "title": "Christmas with South London Jazz Orchestra",
-      "artist": "South London Jazz Orchestra",
-      "venue": "Toulouse Lautrec Jazz Club",
-      "area": "Kennington, London",
-      "genres": [
-        "swing"
-      ],
-      "cost": "Sold out",
-      "url": "https://toulouselautrec.co.uk/event_calendar/christmas-with-south-london-jazz-orchestra/",
-      "source": "Toulouse Lautrec / Ticket Tailor",
-      "confidence": "confirmed",
-      "note": "Big-band matinee with Duke Ellington, Glenn Miller and Christmas tunes, 14:00–16:00. The venue’s box office shows this as sold out. Check for returns."
     },
     {
       "id": "g20261231-tenbells",
@@ -9108,6 +8515,3080 @@
       "source": "Folk England / Knees Up Cecil Sharp",
       "confidence": "confirmed",
       "note": "Live English ceilidh with dances taught by a caller. Band and caller names still to be announced. Doors 19:30, dancing until 23:00."
+    },
+    {
+      "id": "g20261224-ranzonipiano",
+      "date": "2026-12-24",
+      "endDate": null,
+      "time": "19:00",
+      "title": "Christmas Eve in the Piano Room",
+      "artist": "Eric Ranzoni",
+      "venue": "Toulouse Lautrec (Piano Room)",
+      "area": "Kennington, London",
+      "genres": [
+        "blues",
+        "swing"
+      ],
+      "cost": "£5 cover with dining",
+      "url": "https://toulouselautrec.co.uk/event_calendar/eric-ranzoni-5/",
+      "source": "Toulouse Lautrec",
+      "confidence": "confirmed",
+      "note": "Thursday dinner set of piano blues, swing and jazz from 19:00 to 21:00. Reserve a table. The restaurant lists a 105-minute sitting and an extra £5 to stay longer."
+    },
+    {
+      "id": "g20261226-greensleeves",
+      "date": "2026-12-26",
+      "endDate": null,
+      "time": "12:15",
+      "title": "Boxing Day Morris in Wimbledon Village",
+      "artist": "Greensleeves Morris Men",
+      "venue": "Opposite the Rose & Crown, then the Hand in Hand",
+      "area": "Wimbledon, London",
+      "genres": [
+        "English folk",
+        "folk dance / ceilidh"
+      ],
+      "cost": "Free",
+      "url": "https://www.greensleevesmorris.org.uk/where-to-see-us",
+      "source": "Greensleeves Morris Men – 2026 programme",
+      "confidence": "confirmed",
+      "note": "Cotswold Morris with live traditional tunes. First stop opposite 55 High Street at 12:15, then the Hand in Hand on Wimbledon Common at 13:15. Outdoor performances for spectators."
+    },
+    {
+      "id": "g20261231-ramjamblues",
+      "date": "2026-12-31",
+      "endDate": null,
+      "time": "19:00",
+      "title": "New Year’s Eve Burlesque Blues Dinner",
+      "artist": "Ross Harding & Megan Affonso",
+      "venue": "Ram Jam Records at The Grey Horse",
+      "area": "Kingston upon Thames",
+      "genres": [
+        "blues"
+      ],
+      "cost": "VIP dinner ticket required",
+      "url": "https://www.ramjamrecords.co.uk/events/31/12/26-nye-burlesque-blues-dinner",
+      "source": "Ram Jam Records / Humanitix",
+      "confidence": "confirmed",
+      "note": "Live blues with Harding on guitar and vocals and Affonso on cello, piano and vocals during a two-course burlesque dinner. Choose the 19:00 VIP option. The later general party ticket does not cover this show."
+    },
+    {
+      "id": "g20261231-gelatonye",
+      "date": "2026-12-31",
+      "endDate": null,
+      "time": "21:00",
+      "title": "Ray Gelato New Year’s Eve Party",
+      "artist": "Ray Gelato & The Giants",
+      "venue": "PizzaExpress Live Holborn",
+      "area": "Holborn, London",
+      "genres": [
+        "swing",
+        "rhythm and blues"
+      ],
+      "cost": "£150 with dinner",
+      "url": "https://www.pizzaexpresslive.com/whats-on/ray-gelato-and-the-giants-nye-party",
+      "source": "PizzaExpress Live / Halibuts",
+      "confidence": "confirmed",
+      "note": "Tenor sax and jump swing. Doors at 19:30 for a two-course dinner and prosecco. Check New Year’s Eve travel."
+    },
+    {
+      "id": "g20261231-ranzoninye",
+      "date": "2026-12-31",
+      "endDate": null,
+      "time": "22:00",
+      "title": "New Year’s Eve with Eric Ranzoni",
+      "artist": "Eric Ranzoni",
+      "venue": "Toulouse Lautrec (Piano Room)",
+      "area": "Kennington, London",
+      "genres": [
+        "blues",
+        "swing"
+      ],
+      "cost": "£29 music only",
+      "url": "https://toulouselautrec.co.uk/whats-on/new-year-2026-piano-room/",
+      "source": "Toulouse Lautrec / Halibuts",
+      "confidence": "confirmed",
+      "note": "Piano blues, jazz and swing through midnight to 01:00. Music tickets exclude dinner and drinks. Check late trains."
+    },
+    {
+      "id": "g20270102-fallenheroesbarnes",
+      "date": "2027-01-02",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Fallen Heroes at The Bull’s Head",
+      "artist": "The Fallen Heroes",
+      "venue": "The Bull’s Head",
+      "area": "Barnes, London",
+      "genres": [
+        "New Orleans / trad jazz",
+        "rhythm and blues"
+      ],
+      "cost": "£16.50 including fee / £17 door",
+      "url": "https://tickets.thebullsheadbarnes.com/events/2027-01-02-the-fallen-heroes-bulls-head-barnes",
+      "source": "The Bull’s Head box office",
+      "confidence": "confirmed",
+      "note": "Brothers Ben and Emile Martyn play New Orleans jazz and rhythm and blues with Kansas City pianist Dean Ross. Ages 16+, under-18s with an adult."
+    },
+    {
+      "id": "g20270105-tjbay",
+      "date": "2027-01-05",
+      "endDate": null,
+      "time": "12:30",
+      "title": "TJ Johnson’s Dixieland Five at Bay Jazz Club",
+      "artist": "TJ Johnson’s Dixieland Five",
+      "venue": "Botany Bay Cricket Club",
+      "area": "Enfield, London",
+      "genres": [
+        "New Orleans / trad jazz",
+        "swing"
+      ],
+      "cost": "£15 / £12 members",
+      "url": "https://bayjazzclub.co.uk/index.html",
+      "source": "Bay Jazz Club",
+      "confidence": "confirmed",
+      "note": "TJ on piano and vocals with Enrico Tomasso on trumpet, Al Nicholls on tenor sax, Simon Read on bass and Wesley Gibbens on drums. Pay on the door. Music until 15:00. Allow time for the trip via Finsbury Park to Enfield Chase and onward transport to East Lodge Lane."
+    },
+    {
+      "id": "g20270107-jazzcatswatford",
+      "date": "2027-01-07",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Dave Browning’s Jazz Cats at Pump House Jazz Club",
+      "artist": "Dave Browning’s Jazz Cats",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz",
+        "swing"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Harlem stride piano and the small-band sound of Chicago Dixieland. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270107-lukedaniels",
+      "date": "2027-01-07",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Luke Daniels at Islington Folk Club",
+      "artist": "Luke Daniels",
+      "venue": "Islington Folk Club at Brewhouse & Kitchen",
+      "area": "Highbury, London",
+      "genres": [
+        "British folk"
+      ],
+      "cost": "£12 / £10 concessions, members £9 / £7",
+      "url": "https://www.islingtonfolkclub.co.uk/programme.html",
+      "source": "Islington Folk Club",
+      "confidence": "confirmed",
+      "note": "Melodeon player whose repertoire includes tunes transcribed from early recordings. This concert also draws on his own songs. Doors at 19:30 near Highbury & Islington. Pay on the door."
+    },
+    {
+      "id": "g20270107-jazzbandits",
+      "date": "2027-01-07",
+      "endDate": null,
+      "time": "20:30",
+      "title": "New Orleans Jazz Bandits at the 46 Club",
+      "artist": "New Orleans Jazz Bandits",
+      "venue": "46 Club",
+      "area": "Uxbridge, London",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£10",
+      "url": "https://www.thejazzguide.co.uk/gigs-and-events/gigs-concerts/listing/new-orleans-jazz-bandits-4",
+      "source": "The Jazz Guide / 46 Club",
+      "confidence": "confirmed",
+      "note": "New Orleans ensemble jazz at 46 Harefield Road. Allow for the long trip on the Metropolitan or Piccadilly line to Uxbridge and check the late return."
+    },
+    {
+      "id": "g20270108-rosejazz",
+      "date": "2027-01-08",
+      "endDate": null,
+      "time": "10:30",
+      "title": "Jazz Fridays with the Café Jazz Band",
+      "artist": "Café Jazz Band",
+      "venue": "Rose Café at Rose Theatre",
+      "area": "Kingston",
+      "genres": [
+        "roots jazz"
+      ],
+      "cost": "Free",
+      "url": "https://www.rosetheatre.org/whats-on/jazz-fridays-hdbz",
+      "source": "Rose Theatre Kingston",
+      "confidence": "confirmed",
+      "note": "Free morning set of Great American Songbook standards in the theatre café, with woodwinds, keys, bass and percussion. Drop in from 10:30."
+    },
+    {
+      "id": "g20270109-larkindulwich",
+      "date": "2027-01-09",
+      "endDate": null,
+      "time": "13:30",
+      "title": "Wassail Day at the Village Orchard",
+      "artist": "Larkin’ the Woods",
+      "venue": "The Village Orchard",
+      "area": "Dulwich, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "Free, donations welcome",
+      "url": "https://www.wildlondon.org.uk/events/2027-01-09-wassail-day-village-orchard-dulwich",
+      "source": "London Wildlife Trust",
+      "confidence": "confirmed",
+      "note": "The folk band plays from 13:30 to 14:30 during the family wassail. The orchard opens at noon. Bring boots if the ground is wet."
+    },
+    {
+      "id": "g20270109-blacktieriot",
+      "date": "2027-01-09",
+      "endDate": null,
+      "time": "21:00",
+      "title": "Dom Durner’s Black Tie Riot at Nightjar",
+      "artist": "Dom Durner & the Black Tie Riot",
+      "venue": "Nightjar Shoreditch",
+      "area": "Shoreditch, London",
+      "genres": [
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "£10 music cover",
+      "url": "https://www.barnightjar.com/shoreditch-listings/dom-durners-black-tie-riot-brck2",
+      "source": "Nightjar Shoreditch",
+      "confidence": "confirmed",
+      "note": "Vintage swing and hot jazz with a rhythm and blues edge. Dom sings in four languages. The separate midnight set costs £6."
+    },
+    {
+      "id": "g20270110-walthamwassail",
+      "date": "2027-01-10",
+      "endDate": null,
+      "time": "",
+      "title": "Sing the New Year In",
+      "artist": "Walthamstow Wassailers and club singers",
+      "venue": "Walthamstow Folk Club (Ye Olde Rose & Crown)",
+      "area": "Walthamstow, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "Free",
+      "url": "https://walthamstowfolk.co.uk/guests/10-01-2027/",
+      "source": "Walthamstow Folk Club",
+      "confidence": "confirmed",
+      "note": "New Year singaround with a visit from the local wassailers. Join in or listen. Doors at 19:30. Allow for the Victoria line to Walthamstow Central."
+    },
+    {
+      "id": "g20270111-petecooper",
+      "date": "2027-01-11",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Pete Cooper",
+      "artist": "Pete Cooper",
+      "venue": "The Cellar Upstairs at The Alpaca",
+      "area": "Islington, London",
+      "genres": [
+        "British folk"
+      ],
+      "cost": "£10 / £8 members, cash",
+      "url": "https://cellarupstairs.org.uk/",
+      "source": "The Cellar Upstairs",
+      "confidence": "confirmed",
+      "note": "Fiddle tunes and songs from the London Fiddle School director and Rattle on the Stovepipe player. Upstairs at 84–86 Essex Road. Club runs to 22:45."
+    },
+    {
+      "id": "g20270112-philippsharty",
+      "date": "2027-01-12",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Nat Philipps & Phoebe Harty",
+      "artist": "Nat Philipps & Phoebe Harty",
+      "venue": "The Basement at Green Note",
+      "area": "Camden, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "£12 advance",
+      "url": "https://events.liveit.io/folk-and-roots/nat-philipps-and-phoebe-harty/",
+      "source": "Folk and Roots / LIVE IT",
+      "confidence": "confirmed",
+      "note": "Old English songs and dance tunes unearthed in manuscripts, arranged for tenor saxophone and cello. Doors at 19:30."
+    },
+    {
+      "id": "g20270112-clockwinders",
+      "date": "2027-01-12",
+      "endDate": null,
+      "time": "21:00",
+      "title": "The Clock Winders at Boisdale",
+      "artist": "The Clock Winders",
+      "venue": "Boisdale of Belgravia (Macdonald Restaurant)",
+      "area": "Belgravia, London",
+      "genres": [
+        "swing",
+        "Americana"
+      ],
+      "cost": "£59 / £79 VIP with dinner, plus £3 fee",
+      "url": "https://boisdaletickets.co.uk/p/13449",
+      "source": "Boisdale box office",
+      "confidence": "confirmed",
+      "note": "Close vocal harmonies, upright bass and acoustic guitar blend vintage swing with country. Dinner reservations from 17:00. Music until midnight with breaks, near Victoria."
+    },
+    {
+      "id": "g20270113-claybottomcroft",
+      "date": "2027-01-13",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Bristol Music Agency Showcase at Free For All Festival",
+      "artist": "Clay Bottom Jug Busters",
+      "venue": "The Croft",
+      "area": "Bristol",
+      "genres": [
+        "jug band",
+        "country blues"
+      ],
+      "cost": "Pay what you can",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/the-croft/wed-13-jan-bristol-music-agency-showcase-free-for-all-festival-168034",
+      "source": "Free For All Festival / Headfirst Bristol",
+      "confidence": "confirmed",
+      "note": "Memphis jug band blues with harp, jug, mandolin and upright bass. Doors at 19:00, show from 19:30. The band’s own slot is unannounced. Ages 14+, under-18s with an adult. Long trip via Paddington to Bristol Temple Meads, then on to Stokes Croft. Plan for an overnight stay unless the return works."
+    },
+    {
+      "id": "g20270113-collierswood",
+      "date": "2027-01-13",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Colliers Wood Shanty Singers aboard the Golden Hinde",
+      "artist": "Colliers Wood Shanty Singers",
+      "venue": "The Golden Hinde",
+      "area": "Bankside, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "£10",
+      "url": "https://www.goldenhinde.co.uk/whats-on/10-music/668-shanty-singers-of-colliers-wood-this-january",
+      "source": "The Golden Hinde",
+      "confidence": "confirmed",
+      "note": "Three sets of sea songs aboard the ship. Borrow a chorus sheet to join in. Doors at 19:00, a short walk from London Bridge."
+    },
+    {
+      "id": "g20270114-scrivensidcup",
+      "date": "2027-01-14",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Tony Scriven’s Sunshine Band at Sidcup Jazz Club",
+      "artist": "Tony Scriven’s Sunshine Band",
+      "venue": "Sidcup Social Club",
+      "area": "Sidcup, Greater London",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£18 / £15 members",
+      "url": "https://www.thejazzguide.co.uk/gigs-and-events/gigs-concerts/listing/tony-scriven-sunshine-band-1",
+      "source": "Sidcup Jazz Club / The Jazz Guide",
+      "confidence": "confirmed",
+      "note": "New Orleans revival band with Pete Leonard on trumpet, banjo, washboard and sousaphone. First night at 169 Main Road, DA14 6PD. Travel via Waterloo East to Sidcup and allow time to reach the new hall."
+    },
+    {
+      "id": "g20270114-rudeforthwatford",
+      "date": "2027-01-14",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Pete Rudeforth Jazz Band at Pump House Jazz Club",
+      "artist": "Pete Rudeforth Jazz Band",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz",
+        "swing"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Hot trumpet-led Dixieland and swing from Rudeforth’s London band. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270114-jazzbandits",
+      "date": "2027-01-14",
+      "endDate": null,
+      "time": "20:30",
+      "title": "New Orleans Jazz Bandits at the 46 Club",
+      "artist": "New Orleans Jazz Bandits",
+      "venue": "46 Club",
+      "area": "Uxbridge, London",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£10",
+      "url": "https://www.thejazzguide.co.uk/gigs-and-events/gigs-concerts/listing/new-orleans-jazz-bandits-5",
+      "source": "The Jazz Guide / 46 Club",
+      "confidence": "confirmed",
+      "note": "New Orleans ensemble jazz at 46 Harefield Road. Allow for the long trip on the Metropolitan or Piccadilly line to Uxbridge and check the late return."
+    },
+    {
+      "id": "g20270115-jakelegongar",
+      "date": "2027-01-15",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Jake Leg Jug Band at Ongar Jazz Club",
+      "artist": "The Jake Leg Jug Band",
+      "venue": "Budworth Hall Ballroom",
+      "area": "Chipping Ongar, Essex",
+      "genres": [
+        "jug band",
+        "ragtime",
+        "country blues",
+        "gospel"
+      ],
+      "cost": "£15",
+      "url": "https://ongarjazzclub.co.uk/#programme",
+      "source": "Ongar Jazz Club / The Jake Leg Jug Band",
+      "confidence": "confirmed",
+      "note": "Prohibition-era jug band blues, rags and gospel. Advance booking advised. Long trip via Epping on the Central line. Arrange onward transport to Ongar and a return after the 22:30 finish."
+    },
+    {
+      "id": "g20270115-smallbeerceilidh",
+      "date": "2027-01-15",
+      "endDate": null,
+      "time": "20:00",
+      "title": "A Wee Ceilidh at Small Beer",
+      "artist": "Fiddle Paradiddle",
+      "venue": "Small Beer Brewery",
+      "area": "South Bermondsey, London",
+      "genres": [
+        "folk dance / ceilidh",
+        "Scottish folk"
+      ],
+      "cost": "£20.35",
+      "url": "https://popupceilidh.co.uk/dates/a-wee-ceilidh-at-small-beer-2027-01-15/",
+      "source": "Fiddle Paradiddle / DesignMyNight",
+      "confidence": "confirmed",
+      "note": "A live ceilidh band and caller take over the taproom. Dancing runs from about 20:00 until 22:30. Check-in from 19:30. Ages 18+. Take the train from London Bridge to South Bermondsey."
+    },
+    {
+      "id": "g20270116-minniemoochers",
+      "date": "2027-01-16",
+      "endDate": null,
+      "time": "21:00",
+      "title": "Minnie & The Moochers",
+      "artist": "Minnie & The Moochers",
+      "venue": "Walthamstow Trades Hall",
+      "area": "Walthamstow, London",
+      "genres": [
+        "swing",
+        "rhythm and blues"
+      ],
+      "cost": "£6 / free for members",
+      "url": "https://halibuts.com/events/eventdetail/164711-369452-minnie__the_moochers-walthamstow_trades_hall-16-Jan-2027-9.00pm",
+      "source": "Halibuts / Walthamstow.london",
+      "confidence": "confirmed",
+      "note": "Live swing and jump blues for dancers with Sallie Phillips on vocals and Al Nicholls on sax. Local listing gives 20:30 for the evening, Halibuts gives 21:00 for the band. Travel via Walthamstow Central."
+    },
+    {
+      "id": "g20270117-rebetasker",
+      "date": "2027-01-17",
+      "endDate": null,
+      "time": "14:15",
+      "title": "Rebet Asker – Greek Roots Series",
+      "artist": "George Tsolakis, Georgios Angelopoulos & Pavlos Carvalho",
+      "venue": "Green Note",
+      "area": "Camden, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "£11 / free for ages 6 and under",
+      "url": "https://wegottickets.com/f/33943",
+      "source": "Green Note / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "Afternoon of Greek rebetiko with bouzouki, guitar, double bass and three voices. Singing along encouraged. Doors at 13:30. Book the free child tickets in advance."
+    },
+    {
+      "id": "g20270117-dimenotesriverhead",
+      "date": "2027-01-17",
+      "endDate": null,
+      "time": "15:00",
+      "title": "The Dime Notes at Riverhead Jazz Club",
+      "artist": "The Dime Notes",
+      "venue": "Dunton Green Social Club",
+      "area": "Dunton Green, Kent",
+      "genres": [
+        "hot jazz",
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£15 / £12 members",
+      "url": "https://www.riverheadjazz.org.uk/event-the_dime_notes2",
+      "source": "Riverhead Jazz Club",
+      "confidence": "confirmed",
+      "note": "Clarinet-led stomps and blues from 1920s New Orleans, including the music of Johnny Dodds. Pay on entry. Check Sunday train connections via London Bridge to Dunton Green."
+    },
+    {
+      "id": "g20270119-spencerbay",
+      "date": "2027-01-19",
+      "endDate": null,
+      "time": "12:30",
+      "title": "Sarah Spencer’s Transatlantic Jazz Band at Bay Jazz Club",
+      "artist": "Sarah Spencer’s Transatlantic Jazz Band",
+      "venue": "Botany Bay Cricket Club",
+      "area": "Enfield, London",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£15 / £12 members",
+      "url": "https://bayjazzclub.co.uk/index.html",
+      "source": "Bay Jazz Club",
+      "confidence": "confirmed",
+      "note": "Reed-led New Orleans revival jazz from Sarah Spencer’s transatlantic band. Pay on the door. Music until 15:00. Allow time for the trip via Finsbury Park to Enfield Chase and onward transport to East Lodge Lane."
+    },
+    {
+      "id": "g20270121-lindaislington",
+      "date": "2027-01-21",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Linda Moylan at Islington Folk Club",
+      "artist": "Linda Moylan",
+      "venue": "Islington Folk Club at Brewhouse & Kitchen",
+      "area": "Highbury, London",
+      "genres": [
+        "Irish trad",
+        "folk"
+      ],
+      "cost": "£12 / £10 concessions, members £9 / £7",
+      "url": "https://www.islingtonfolkclub.co.uk/programme.html",
+      "source": "Islington Folk Club",
+      "confidence": "confirmed",
+      "note": "Waterford singer mixing traditional songs and her own material, accompanied by Ian Montague on guitar and Rebecca Mileham on violin. Doors at 19:30 near Highbury & Islington. Pay on the door."
+    },
+    {
+      "id": "g20270121-spencerwatford",
+      "date": "2027-01-21",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Sarah Spencer’s Transatlantic Jazz Band at Pump House Jazz Club",
+      "artist": "Sarah Spencer’s Transatlantic Jazz Band",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "New Orleans revival jazz with Spencer’s tenor sax and clarinet. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270121-jazzbandits",
+      "date": "2027-01-21",
+      "endDate": null,
+      "time": "20:30",
+      "title": "New Orleans Jazz Bandits at the 46 Club",
+      "artist": "New Orleans Jazz Bandits",
+      "venue": "46 Club",
+      "area": "Uxbridge, London",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£10",
+      "url": "https://www.thejazzguide.co.uk/gigs-and-events/gigs-concerts/listing/new-orleans-jazz-bandits-2",
+      "source": "The Jazz Guide / 46 Club",
+      "confidence": "confirmed",
+      "note": "New Orleans ensemble jazz at 46 Harefield Road. Allow for the long trip on the Metropolitan or Piccadilly line to Uxbridge and check the late return."
+    },
+    {
+      "id": "g20270122-huguesseznec",
+      "date": "2027-01-22",
+      "endDate": null,
+      "time": "20:30",
+      "title": "Modeste Hugues + Cory Seznec",
+      "artist": "Modeste Hugues + Cory Seznec",
+      "venue": "Green Note",
+      "area": "Camden, London",
+      "genres": [
+        "Afro-roots",
+        "folk"
+      ],
+      "cost": "£19.30",
+      "url": "https://wegottickets.com/f/32935",
+      "source": "Green Note / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "Fingerstyle guitar double bill. Hugues draws on traditional Malagasy rhythms and melodies. Seznec brings banjo and guitar with roots in American and West African blues. Doors at 19:00."
+    },
+    {
+      "id": "g20270123-mordenwassail",
+      "date": "2027-01-23",
+      "endDate": null,
+      "time": "13:30",
+      "title": "Orchard Wassail with Black Swan Border Morris",
+      "artist": "Black Swan Border Morris and wassail musicians",
+      "venue": "Morden Hall Park",
+      "area": "Morden, London",
+      "genres": [
+        "English folk",
+        "folk dance / ceilidh"
+      ],
+      "cost": "£13 adults / £8 children for the wassail. Morris display open to all.",
+      "url": "https://www.nationaltrust.org.uk/visit/london/morden-hall-park/events/658a0bc2-c790-435a-b1a9-2e4170f9be86",
+      "source": "National Trust – Morden Hall Park",
+      "confidence": "confirmed",
+      "note": "Live fiddle, accordion and singing on the orchard procession. Book ahead and meet at the Stableyard Exhibition Space. Visitors can also watch the Morris display in the Rose Garden at 15:00."
+    },
+    {
+      "id": "g20270123-gelatocranleigh",
+      "date": "2027-01-23",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Ray Gelato and The Giants",
+      "artist": "Ray Gelato & The Giants",
+      "venue": "Cranleigh Arts Centre",
+      "area": "Cranleigh, Surrey",
+      "genres": [
+        "swing",
+        "rhythm and blues"
+      ],
+      "cost": "£28",
+      "url": "https://cranleigharts.org/event/ray-gelato-and-the-giants/",
+      "source": "Cranleigh Arts / Ray Gelato",
+      "confidence": "confirmed",
+      "note": "Jump swing and rhythm and blues with Gelato on tenor sax and vocals. The venue gives 19:30. Train to Guildford, then bus to Cranleigh. Check the evening return before booking."
+    },
+    {
+      "id": "g20270124-alivagabonds",
+      "date": "2027-01-24",
+      "endDate": null,
+      "time": "20:30",
+      "title": "Ali & The Vagabonds – early swing and Burns songs",
+      "artist": "Ali & The Vagabonds",
+      "venue": "Green Note",
+      "area": "Camden, London",
+      "genres": [
+        "swing",
+        "Scottish folk",
+        "Irish trad"
+      ],
+      "cost": "£16.50",
+      "url": "https://wegottickets.com/f/34418",
+      "source": "Green Note / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "Songs of 1920s and 1930s jazz and blues singers alongside Burns and Scots and Irish tunes, with Matt Holborn on violin, John Kelly on guitar and Harry Evans on bass. Doors at 19:00."
+    },
+    {
+      "id": "g20270125-craigausten",
+      "date": "2027-01-25",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Moira Craig & Malcolm Austen",
+      "artist": "Moira Craig & Malcolm Austen",
+      "venue": "The Cellar Upstairs at The Alpaca",
+      "area": "Islington, London",
+      "genres": [
+        "Scottish folk"
+      ],
+      "cost": "£10 / £8 members, cash",
+      "url": "https://cellarupstairs.org.uk/",
+      "source": "The Cellar Upstairs",
+      "confidence": "confirmed",
+      "note": "Burns Night songs and Scots ballads from Craig alongside Austen’s comic repertoire. Upstairs at 84–86 Essex Road. Club runs to 22:45."
+    },
+    {
+      "id": "g20270128-jazzbandits",
+      "date": "2027-01-28",
+      "endDate": null,
+      "time": "20:30",
+      "title": "New Orleans Jazz Bandits at the 46 Club",
+      "artist": "New Orleans Jazz Bandits",
+      "venue": "46 Club",
+      "area": "Uxbridge, London",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£10",
+      "url": "https://www.thejazzguide.co.uk/gigs-and-events/gigs-concerts/listing/new-orleans-jazz-bandits",
+      "source": "The Jazz Guide / 46 Club",
+      "confidence": "confirmed",
+      "note": "New Orleans ensemble jazz at 46 Harefield Road. Allow for the long trip on the Metropolitan or Piccadilly line to Uxbridge and check the late return."
+    },
+    {
+      "id": "g20270129-rosejazz",
+      "date": "2027-01-29",
+      "endDate": null,
+      "time": "10:30",
+      "title": "Jazz Fridays with the Café Jazz Band",
+      "artist": "Café Jazz Band",
+      "venue": "Rose Café at Rose Theatre",
+      "area": "Kingston",
+      "genres": [
+        "roots jazz"
+      ],
+      "cost": "Free",
+      "url": "https://www.rosetheatre.org/whats-on/jazz-fridays-hdbz",
+      "source": "Rose Theatre Kingston",
+      "confidence": "confirmed",
+      "note": "Free morning set of Great American Songbook standards in the theatre café, with woodwinds, keys, bass and percussion. Drop in from 10:30."
+    },
+    {
+      "id": "g20270129-coppersshoreham",
+      "date": "2027-01-29",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Copper Family",
+      "artist": "The Copper Family",
+      "venue": "Ropetackle Arts Centre",
+      "area": "Shoreham-by-Sea, West Sussex",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "£23.50",
+      "url": "https://ropetacklecentre.co.uk/events/the-copper-family/",
+      "source": "Ropetackle Arts Centre / The Copper Family",
+      "confidence": "confirmed",
+      "note": "Traditional Sussex songs passed down in the Rottingdean family. The venue gives 20:00 for the concert. Travel via Clapham Junction to Shoreham-by-Sea and check the return after 22:00."
+    },
+    {
+      "id": "g20270129-gooseblues",
+      "date": "2027-01-29",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Goose Is Out! – Alan Glen & Dave Peabody, Fran McGillivray & Mike Burke, Simon Prager & Wendy Lanchin",
+      "artist": "Alan Glen & Dave Peabody, Fran McGillivray & Mike Burke, Simon Prager & Wendy Lanchin",
+      "venue": "The Ivy House",
+      "area": "Nunhead, London",
+      "genres": [
+        "blues",
+        "country blues"
+      ],
+      "cost": "£13.20 / £14 door",
+      "url": "https://wegottickets.com/f/29069",
+      "source": "The Goose Is Out! / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "Three blues duos, including Peabody’s acoustic guitar with Glen’s harmonica. Doors at 19:00, music at 20:00. Ages 18+."
+    },
+    {
+      "id": "g20270129-smallbeerceilidh",
+      "date": "2027-01-29",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Burns Night Ceilidh and Supper at Small Beer",
+      "artist": "Fiddle Paradiddle",
+      "venue": "Small Beer Brewery",
+      "area": "South Bermondsey, London",
+      "genres": [
+        "folk dance / ceilidh",
+        "Scottish folk"
+      ],
+      "cost": "£43.20 including supper",
+      "url": "https://popupceilidh.co.uk/dates/burns-night-small-beer-2027/",
+      "source": "Fiddle Paradiddle / DesignMyNight",
+      "confidence": "confirmed",
+      "note": "An evening of live ceilidh dancing with a piper for the haggis and a Burns supper. Meat, vegan and gluten-free options. Check-in from 19:30. Ages 18+. Take the train from London Bridge to South Bermondsey."
+    },
+    {
+      "id": "g20270201-nottsalliance",
+      "date": "2027-02-01",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Notts Alliance",
+      "artist": "Notts Alliance",
+      "venue": "The Cellar Upstairs at The Alpaca",
+      "area": "Islington, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "£10 / £8 members, cash",
+      "url": "https://cellarupstairs.org.uk/",
+      "source": "The Cellar Upstairs",
+      "confidence": "confirmed",
+      "note": "Three-part harmony and chorus songs from veterans of the Nottingham Traditional Music Club, mixing traditional and newer material. Upstairs at 84–86 Essex Road. Club runs to 22:45."
+    },
+    {
+      "id": "g20270202-jackmanbay",
+      "date": "2027-02-02",
+      "endDate": null,
+      "time": "12:30",
+      "title": "Paula Jackman’s Jazz Masters at Bay Jazz Club",
+      "artist": "Paula Jackman’s Jazz Masters",
+      "venue": "Botany Bay Cricket Club",
+      "area": "Enfield, London",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£15 / £12 members",
+      "url": "https://bayjazzclub.co.uk/index.html",
+      "source": "Bay Jazz Club / Paula Jackman",
+      "confidence": "confirmed",
+      "note": "Jackman’s diary confirms Mike Henry on cornet, Paul Taylor on trombone and Hugh Crozier on piano and vocals. Pay on the door. Music until 15:00. Allow time for the trip via Finsbury Park to Enfield Chase and onward transport to East Lodge Lane."
+    },
+    {
+      "id": "g20270203-frankieheartless",
+      "date": "2027-02-03",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Frankie Heartless & The Heartless Rogues aboard the Golden Hinde",
+      "artist": "Frankie Heartless & The Heartless Rogues",
+      "venue": "The Golden Hinde",
+      "area": "Bankside, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "£13",
+      "url": "https://www.goldenhinde.co.uk/whats-on/10-music/717-frankie-heartless-and-the-heartless-rogues-on-the-golden-hinde",
+      "source": "The Golden Hinde",
+      "confidence": "confirmed",
+      "note": "Sea shanties and jigs in harmony with octave mandolin, violin, banjo, harp, accordion and nyckelharpa. Doors at 19:00 near London Bridge."
+    },
+    {
+      "id": "g20270205-rosejazz",
+      "date": "2027-02-05",
+      "endDate": null,
+      "time": "10:30",
+      "title": "Jazz Fridays with the Café Jazz Band",
+      "artist": "Café Jazz Band",
+      "venue": "Rose Café at Rose Theatre",
+      "area": "Kingston",
+      "genres": [
+        "roots jazz"
+      ],
+      "cost": "Free",
+      "url": "https://www.rosetheatre.org/whats-on/jazz-fridays-hdbz",
+      "source": "Rose Theatre Kingston",
+      "confidence": "confirmed",
+      "note": "Free morning set of Great American Songbook standards in the theatre café, with woodwinds, keys, bass and percussion. Drop in from 10:30."
+    },
+    {
+      "id": "g20270205-smallbeerceilidh",
+      "date": "2027-02-05",
+      "endDate": null,
+      "time": "20:00",
+      "title": "A Wee Ceilidh at Small Beer",
+      "artist": "Fiddle Paradiddle",
+      "venue": "Small Beer Brewery",
+      "area": "South Bermondsey, London",
+      "genres": [
+        "folk dance / ceilidh",
+        "Scottish folk"
+      ],
+      "cost": "£20.35",
+      "url": "https://popupceilidh.co.uk/dates/a-wee-ceilidh-at-small-beer-2027-02-05/",
+      "source": "Fiddle Paradiddle / DesignMyNight",
+      "confidence": "confirmed",
+      "note": "A live ceilidh band and caller take over the taproom. Dancing runs from about 20:00 until 22:30. Check-in from 19:30. Ages 18+. Take the train from London Bridge to South Bermondsey."
+    },
+    {
+      "id": "g20270205-kadialy",
+      "date": "2027-02-05",
+      "endDate": null,
+      "time": "20:30",
+      "title": "Kadialy Kouyate",
+      "artist": "Kadialy Kouyate",
+      "venue": "Green Note",
+      "area": "Camden, London",
+      "genres": [
+        "Afro-roots"
+      ],
+      "cost": "£16.50",
+      "url": "https://wegottickets.com/f/34414",
+      "source": "Green Note / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "Kora and vocals rooted in the Mandinka griot tradition of southern Senegal. Doors at 19:00."
+    },
+    {
+      "id": "g20270207-lynettemorgan",
+      "date": "2027-02-07",
+      "endDate": null,
+      "time": "19:45",
+      "title": "Country Soul Sessions – Lynette Morgan and The Dustbowl Sinners",
+      "artist": "Lynette Morgan & the Blackwater Valley Boys + The Dustbowl Sinners",
+      "venue": "The Spice of Life",
+      "area": "Soho, London",
+      "genres": [
+        "western swing",
+        "old-school country",
+        "blues"
+      ],
+      "cost": "£16.50 including fee",
+      "url": "https://wegottickets.com/f/34094",
+      "source": "The Country Soul Sessions / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "Twin guitars, steel and fiddle behind Lynette Morgan’s western swing and cowboy songs. The Dustbowl Sinners share the bill. Doors at 19:00. Ages 18+."
+    },
+    {
+      "id": "g20270208-togfaire",
+      "date": "2027-02-08",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Tog Fàire",
+      "artist": "Tog Fàire",
+      "venue": "The Cellar Upstairs at The Alpaca",
+      "area": "Islington, London",
+      "genres": [
+        "Scottish folk",
+        "Irish trad"
+      ],
+      "cost": "£10 / £8 members, cash",
+      "url": "https://cellarupstairs.org.uk/",
+      "source": "The Cellar Upstairs",
+      "confidence": "confirmed",
+      "note": "Scottish and Irish reels, airs and Gaelic songs from Simon Stallard and Jake Tweddle on flute, whistles, guitar and voices. Upstairs at 84–86 Essex Road. Club runs to 22:45."
+    },
+    {
+      "id": "g20270209-harpnewman",
+      "date": "2027-02-09",
+      "endDate": null,
+      "time": "19:45",
+      "title": "Máire Ní Chathasaigh & Chris Newman",
+      "artist": "Máire Ní Chathasaigh & Chris Newman",
+      "venue": "the cornerHOUSE",
+      "area": "Surbiton",
+      "genres": [
+        "Irish trad"
+      ],
+      "cost": "£18 advance",
+      "url": "https://surbitonpartnership.co.uk/event/maire-ni-chathasaigh-chris-newman-live-on-stage/",
+      "source": "Surbiton Partnership / Folk at the cornerHOUSE",
+      "confidence": "confirmed",
+      "note": "Irish harp and acoustic guitar in the local folk club’s small theatre. Bar opens at 19:00 on Douglas Road."
+    },
+    {
+      "id": "g20270209-clockwinders",
+      "date": "2027-02-09",
+      "endDate": null,
+      "time": "21:00",
+      "title": "The Clock Winders at Boisdale",
+      "artist": "The Clock Winders",
+      "venue": "Boisdale of Belgravia (Macdonald Restaurant)",
+      "area": "Belgravia, London",
+      "genres": [
+        "swing",
+        "Americana"
+      ],
+      "cost": "£59 / £79 VIP with dinner, plus £3 fee",
+      "url": "https://boisdaletickets.co.uk/p/13450",
+      "source": "Boisdale box office",
+      "confidence": "confirmed",
+      "note": "Close vocal harmonies, upright bass and acoustic guitar blend vintage swing with country. Dinner reservations from 17:00. Music until midnight with breaks, near Victoria."
+    },
+    {
+      "id": "g20270214-swingcommanders",
+      "date": "2027-02-14",
+      "endDate": null,
+      "time": "19:30",
+      "title": "The Swing Commanders",
+      "artist": "The Swing Commanders",
+      "venue": "Bob Hope Theatre",
+      "area": "Eltham, London",
+      "genres": [
+        "western swing",
+        "swing"
+      ],
+      "cost": "£14–£15",
+      "url": "https://www.ticketsource.com/bob-hope-theatre/the-swing-commanders/2027-02-14/19:30/t-glzzkoz",
+      "source": "Bob Hope Theatre / TicketSource / Halibuts",
+      "confidence": "confirmed",
+      "note": "Western swing, country and vintage jazz with harmony vocals and frequent instrument swaps. Take the train from London Bridge to Eltham and allow time to reach Wythfield Road."
+    },
+    {
+      "id": "g20270215-carrivicks",
+      "date": "2027-02-15",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Carrivick Sisters",
+      "artist": "The Carrivick Sisters",
+      "venue": "The Cellar Upstairs at The Alpaca",
+      "area": "Islington, London",
+      "genres": [
+        "old-time",
+        "English folk"
+      ],
+      "cost": "£10 / £8 members, cash",
+      "url": "https://cellarupstairs.org.uk/",
+      "source": "The Cellar Upstairs",
+      "confidence": "confirmed",
+      "note": "Charlotte and Laura Carrivick draw on Appalachian old-time music, bluegrass and English folklore with fiddle, mandolin, dobro and banjo. Upstairs at 84–86 Essex Road. Club runs to 22:45."
+    },
+    {
+      "id": "g20270216-sunshinebay",
+      "date": "2027-02-16",
+      "endDate": null,
+      "time": "12:30",
+      "title": "Graham Hughes’ Sunshine Kings at Bay Jazz Club",
+      "artist": "Graham Hughes’ Sunshine Kings",
+      "venue": "Botany Bay Cricket Club",
+      "area": "Enfield, London",
+      "genres": [
+        "New Orleans / trad jazz",
+        "swing"
+      ],
+      "cost": "£15 / £12 members",
+      "url": "https://bayjazzclub.co.uk/index.html",
+      "source": "Bay Jazz Club",
+      "confidence": "confirmed",
+      "note": "Trombone-led New Orleans jazz, 1920s dance tunes and small-band swing. Pay on the door. Music until 15:00. Allow time for the trip via Finsbury Park to Enfield Chase and onward transport to East Lodge Lane."
+    },
+    {
+      "id": "g20270218-rudeforthsidcup",
+      "date": "2027-02-18",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Pete Rudeforth Jazz Band at Sidcup Jazz Club",
+      "artist": "Pete Rudeforth Jazz Band",
+      "venue": "Sidcup Social Club",
+      "area": "Sidcup, Greater London",
+      "genres": [
+        "New Orleans / trad jazz",
+        "swing"
+      ],
+      "cost": "£18 / £15 members",
+      "url": "https://www.sandyburnett.com/events/pete-rudeforth-jazz-band-at-sidcup-jazz-club-4",
+      "source": "Sandy Burnett diary / Sidcup Jazz Club via The Jazz Guide",
+      "confidence": "confirmed",
+      "note": "Trumpet-led Dixieland and swing until 22:00. The club announces a January move to 169 Main Road. Confirm the room before travelling via Waterloo East to Sidcup."
+    },
+    {
+      "id": "g20270218-foresthillwatford",
+      "date": "2027-02-18",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Forest Hill Owls at Pump House Jazz Club",
+      "artist": "Forest Hill Owls",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "hot jazz"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Hot jazz of the 1920s and early 1930s with reeds, banjo and bass sax. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270218-jakelegloughton",
+      "date": "2027-02-18",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Jake Leg Jug Band at Loughton Folk Club",
+      "artist": "The Jake Leg Jug Band",
+      "venue": "Loughton Club",
+      "area": "Loughton, Essex",
+      "genres": [
+        "jug band",
+        "ragtime",
+        "country blues"
+      ],
+      "cost": "Usually £8 cash, check guest price",
+      "url": "https://www.thejakelegjugband.com/upcoming-gigs",
+      "source": "The Jake Leg Jug Band / Loughton Folk Club",
+      "confidence": "confirmed",
+      "note": "Two 45-minute sets of pre-war jug band music. Doors at 19:30, floor spots from 20:00 before the guests. Take the Central line to Loughton and walk to 8 Station Road."
+    },
+    {
+      "id": "g20270219-vappiefrant",
+      "date": "2027-02-19",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Music in Frant – Don Vappie & Jazz Créole",
+      "artist": "Don Vappie & Jazz Créole",
+      "venue": "Frant Church",
+      "area": "Frant, East Sussex",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "",
+      "url": "https://lejazzetal.com/events/don-vappie-jazz-creole-4/",
+      "source": "Lejazzetal touring calendar",
+      "confidence": "confirmed",
+      "note": "New Orleans banjo and vocals with clarinet, rhythm guitar and double bass. Take the train via Waterloo East to Tunbridge Wells and arrange onward transport to Frant village, including the return after 22:00. The group also plays Chiswick on 25 February."
+    },
+    {
+      "id": "g20270219-blueharlem",
+      "date": "2027-02-19",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Blue Harlem",
+      "artist": "Blue Harlem",
+      "venue": "The Pheasantry",
+      "area": "Chelsea, London",
+      "genres": [
+        "swing",
+        "rhythm and blues"
+      ],
+      "cost": "From £25",
+      "url": "https://www.pizzaexpresslive.com/whats-on/blue-harlem-2",
+      "source": "PizzaExpress Live / Sandy Burnett diary / Jazzcat",
+      "confidence": "confirmed",
+      "note": "Al Nicholls leads the sax-driven swing and jump blues band. Doors at 18:30 on the King’s Road."
+    },
+    {
+      "id": "g20270219-ollymux",
+      "date": "2027-02-19",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Olly Mux Trio",
+      "artist": "The Olly Mux Trio",
+      "venue": "The Basement at Green Note",
+      "area": "Camden, London",
+      "genres": [
+        "swing"
+      ],
+      "cost": "£14.90",
+      "url": "https://wegottickets.com/f/33995",
+      "source": "Green Note / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "Swing standards, ballads and originals in the Nat King Cole Trio format. Mux sings and plays piano with Honey Boulton on guitar and Harry Evans on bass. Doors at 19:30."
+    },
+    {
+      "id": "g20270219-smallbeerceilidh",
+      "date": "2027-02-19",
+      "endDate": null,
+      "time": "20:00",
+      "title": "A Wee Ceilidh at Small Beer",
+      "artist": "Fiddle Paradiddle",
+      "venue": "Small Beer Brewery",
+      "area": "South Bermondsey, London",
+      "genres": [
+        "folk dance / ceilidh",
+        "Scottish folk"
+      ],
+      "cost": "£20.35",
+      "url": "https://popupceilidh.co.uk/dates/a-wee-ceilidh-at-small-beer-2027-02-19/",
+      "source": "Fiddle Paradiddle / DesignMyNight",
+      "confidence": "confirmed",
+      "note": "A live ceilidh band and caller take over the taproom. Dancing runs from about 20:00 until 22:30. Check-in from 19:30. Ages 18+. Take the train from London Bridge to South Bermondsey."
+    },
+    {
+      "id": "g20270221-sarahspencerriverhead",
+      "date": "2027-02-21",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Sarah Spencer’s Transatlantic Band at Riverhead Jazz Club",
+      "artist": "Sarah Spencer’s Transatlantic Band",
+      "venue": "Dunton Green Social Club",
+      "area": "Dunton Green, Kent",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£15 / £12 members",
+      "url": "https://www.riverheadjazz.org.uk/event-sarah_spencer__s_transatlantic_band3",
+      "source": "Riverhead Jazz Club",
+      "confidence": "confirmed",
+      "note": "Tenor sax and clarinet-led New Orleans revival jazz. Pay on entry. Check Sunday train connections via London Bridge to Dunton Green."
+    },
+    {
+      "id": "g20270222-beskydy",
+      "date": "2027-02-22",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Beskydy",
+      "artist": "Beskydy",
+      "venue": "The Cellar Upstairs at The Alpaca",
+      "area": "Islington, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "£10 / £8 members, cash",
+      "url": "https://cellarupstairs.org.uk/",
+      "source": "The Cellar Upstairs",
+      "confidence": "confirmed",
+      "note": "Klezmer and Balkan dance rhythms, with songs and tunes from the Hungarian plains to the Black Sea. Upstairs at 84–86 Essex Road. Club runs to 22:45."
+    },
+    {
+      "id": "g20270224-collierswood",
+      "date": "2027-02-24",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Colliers Wood Shanty Singers aboard the Golden Hinde",
+      "artist": "Colliers Wood Shanty Singers",
+      "venue": "The Golden Hinde",
+      "area": "Bankside, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "£10",
+      "url": "https://www.goldenhinde.co.uk/whats-on/10-music/667-shanty-singers-of-colliers-wood-this-february-2",
+      "source": "The Golden Hinde",
+      "confidence": "confirmed",
+      "note": "Three sets of sea songs aboard the ship. Borrow a chorus sheet to join in. Doors at 19:00, a short walk from London Bridge."
+    },
+    {
+      "id": "g20270225-trudgeonwatford",
+      "date": "2027-02-25",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Trudgeon’s Trad Jazz Troubadours at Pump House Jazz Club",
+      "artist": "Trudgeon’s Trad Jazz Troubadours",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Joseph Trudgeon’s multigenerational band plays early twentieth-century jazz. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270225-vappiechiswick",
+      "date": "2027-02-25",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Don Vappie & Jazz Créole at the George IV",
+      "artist": "Don Vappie & Jazz Créole",
+      "venue": "George IV (Boston Room)",
+      "area": "Chiswick, London",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "",
+      "url": "https://lejazzetal.com/events/don-vappie-jazz-creole-10/",
+      "source": "Lejazzetal touring calendar",
+      "confidence": "confirmed",
+      "note": "New Orleans Creole jazz on banjo and vocals with David Horniblow on clarinet, Dave Kelbie on guitar and Sébastien Girardot on bass. The agency lists 20:00 to 23:00 at 185 Chiswick High Road."
+    },
+    {
+      "id": "g20270226-andycutting",
+      "date": "2027-02-26",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Goose Is Out! – Andy Cutting",
+      "artist": "Andy Cutting",
+      "venue": "The Ivy House",
+      "area": "Nunhead, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "£17.60 / £18 door",
+      "url": "https://wegottickets.com/f/29064",
+      "source": "The Goose Is Out! / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "Solo melodeon from the Blowzabella player. Support from Aidan Crossey and Ian Kennedy & Sarah Lloyd. Doors at 19:00, music at 20:00. Ages 18+."
+    },
+    {
+      "id": "g20270228-waterchorus",
+      "date": "2027-02-28",
+      "endDate": null,
+      "time": "",
+      "title": "The Water Chorus with Cardboardistan",
+      "artist": "The Water Chorus with Cardboardistan",
+      "venue": "Walthamstow Folk Club (Ye Olde Rose & Crown)",
+      "area": "Walthamstow, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "£16.50 / £13.20 concessions",
+      "url": "https://wegottickets.com/f/32382",
+      "source": "Walthamstow Folk Club / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "Traditional songs from the band’s singaround and session repertoire in a joint show with a puppetry collective. Doors at 19:30. Allow for the Victoria line to Walthamstow Central."
+    },
+    {
+      "id": "g20270301-dodgebrothers",
+      "date": "2027-03-01",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Dodge Brothers at PizzaExpress Live",
+      "artist": "The Dodge Brothers",
+      "venue": "PizzaExpress Live Holborn",
+      "area": "Holborn, London",
+      "genres": [
+        "skiffle",
+        "jug band",
+        "blues"
+      ],
+      "cost": "£30",
+      "url": "https://www.pizzaexpresslive.com/whats-on/the-dodge-brothers",
+      "source": "PizzaExpress Live",
+      "confidence": "confirmed",
+      "note": "Original songs played in the style of early jug band blues and skiffle, with a dash of 1950s rock and roll. Doors at 18:30."
+    },
+    {
+      "id": "g20270301-pragerlanchin",
+      "date": "2027-03-01",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Simon Prager & Wendy Lanchin",
+      "artist": "Simon Prager & Wendy Lanchin",
+      "venue": "The Cellar Upstairs at The Alpaca",
+      "area": "Islington, London",
+      "genres": [
+        "country blues",
+        "ragtime",
+        "skiffle"
+      ],
+      "cost": "£10 / £8 members, cash",
+      "url": "https://cellarupstairs.org.uk/",
+      "source": "The Cellar Upstairs",
+      "confidence": "confirmed",
+      "note": "Acoustic country blues, rags and skiffle on guitar and two voices, plus swing and comic songs. Upstairs at 84–86 Essex Road. Club runs to 22:45."
+    },
+    {
+      "id": "g20270302-nickelsbay",
+      "date": "2027-03-02",
+      "endDate": null,
+      "time": "12:30",
+      "title": "Five Nickels at Bay Jazz Club",
+      "artist": "Five Nickels",
+      "venue": "Botany Bay Cricket Club",
+      "area": "Enfield, London",
+      "genres": [
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "£15 / £12 members",
+      "url": "https://bayjazzclub.co.uk/index.html",
+      "source": "Bay Jazz Club",
+      "confidence": "confirmed",
+      "note": "Jazz and popular song of the 1920s and 1930s from the Five Nickels. Pay on the door. Music until 15:00. Allow time for the trip via Finsbury Park to Enfield Chase and onward transport to East Lodge Lane."
+    },
+    {
+      "id": "g20270303-clockwinders",
+      "date": "2027-03-03",
+      "endDate": null,
+      "time": "21:00",
+      "title": "The Clock Winders at Boisdale",
+      "artist": "The Clock Winders",
+      "venue": "Boisdale of Belgravia (Macdonald Restaurant)",
+      "area": "Belgravia, London",
+      "genres": [
+        "swing",
+        "Americana"
+      ],
+      "cost": "£59 / £79 VIP with dinner, plus £3 fee",
+      "url": "https://boisdaletickets.co.uk/p/13451",
+      "source": "Boisdale box office",
+      "confidence": "confirmed",
+      "note": "Close vocal harmonies, upright bass and acoustic guitar blend vintage swing with country. Dinner reservations from 17:00. Music until midnight with breaks, near Victoria."
+    },
+    {
+      "id": "g20270304-strutterswatford",
+      "date": "2027-03-04",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Harry Strutters Hot Six with Marlene Hill at Pump House Jazz Club",
+      "artist": "Harry Strutters Hot Six with Marlene Hill",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Marlene Hill joins the six-piece band for vintage jazz and swing. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270305-smallbeerceilidh",
+      "date": "2027-03-05",
+      "endDate": null,
+      "time": "20:00",
+      "title": "A Wee Ceilidh at Small Beer",
+      "artist": "Fiddle Paradiddle",
+      "venue": "Small Beer Brewery",
+      "area": "South Bermondsey, London",
+      "genres": [
+        "folk dance / ceilidh",
+        "Scottish folk"
+      ],
+      "cost": "£20.35",
+      "url": "https://popupceilidh.co.uk/dates/a-wee-ceilidh-at-small-beer-2027-03-05/",
+      "source": "Fiddle Paradiddle / DesignMyNight",
+      "confidence": "confirmed",
+      "note": "A live ceilidh band and caller take over the taproom. Dancing runs from about 20:00 until 22:30. Check-in from 19:30. Ages 18+. Take the train from London Bridge to South Bermondsey."
+    },
+    {
+      "id": "g20270308-christianwisdom",
+      "date": "2027-03-08",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Mossy Christian & Megan Wisdom",
+      "artist": "Mossy Christian & Megan Wisdom",
+      "venue": "The Cellar Upstairs at The Alpaca",
+      "area": "Islington, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "£10 / £8 members, cash",
+      "url": "https://cellarupstairs.org.uk/",
+      "source": "The Cellar Upstairs",
+      "confidence": "confirmed",
+      "note": "Songs from East Anglian traditional singers including Sam Larner and Cyril Poacher, plus tunes on one-row melodeon and saxophone. Upstairs at 84–86 Essex Road. Club runs to 22:45."
+    },
+    {
+      "id": "g20270309-mcgoldrickcorner",
+      "date": "2027-03-09",
+      "endDate": null,
+      "time": "19:45",
+      "title": "McGoldrick, McCusker & Doyle",
+      "artist": "Michael McGoldrick, John McCusker & John Doyle",
+      "venue": "the cornerHOUSE",
+      "area": "Surbiton",
+      "genres": [
+        "Irish trad",
+        "Scottish folk"
+      ],
+      "cost": "£22.50 advance",
+      "url": "https://surbitonpartnership.co.uk/event/mcgoldrick-mccusker-doyle-live-on-stage/",
+      "source": "Surbiton Partnership / Folk at the cornerHOUSE",
+      "confidence": "confirmed",
+      "note": "A local stop for the touring trio, with flute, uilleann pipes, fiddle, guitar and song. Bar opens at 19:00 on Douglas Road."
+    },
+    {
+      "id": "g20270310-tonyjacobs",
+      "date": "2027-03-10",
+      "endDate": null,
+      "time": "19:30",
+      "title": "The Great British Gatsby Show",
+      "artist": "Tony Jacobs Orchestra & Singers with Nikki Santilli",
+      "venue": "Farnham Maltings (Great Hall)",
+      "area": "Farnham, Surrey",
+      "genres": [
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "£29 including fee",
+      "url": "https://farnhammaltings.com/events/the-great-british-gatsby-show",
+      "source": "Farnham Maltings",
+      "confidence": "confirmed",
+      "note": "Twelve-piece band playing 1920s and 1930s jazz with Charleston, Black Bottom and Lindy Hop by Nikki Santilli. Take the train via Woking to Farnham. Allow for a 140-minute show including the interval."
+    },
+    {
+      "id": "g20270311-sunshinewatford",
+      "date": "2027-03-11",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Graham Hughes’ Sunshine Kings at Pump House Jazz Club",
+      "artist": "Graham Hughes’ Sunshine Kings",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz",
+        "swing"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Trombone-led New Orleans jazz, 1920s dance tunes and small-group swing. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270312-rosejazz",
+      "date": "2027-03-12",
+      "endDate": null,
+      "time": "10:30",
+      "title": "Jazz Fridays with the Café Jazz Band",
+      "artist": "Café Jazz Band",
+      "venue": "Rose Café at Rose Theatre",
+      "area": "Kingston",
+      "genres": [
+        "roots jazz"
+      ],
+      "cost": "Free",
+      "url": "https://www.rosetheatre.org/whats-on/jazz-fridays-hdbz",
+      "source": "Rose Theatre Kingston",
+      "confidence": "confirmed",
+      "note": "Free morning set of Great American Songbook standards in the theatre café, with woodwinds, keys, bass and percussion. Drop in from 10:30."
+    },
+    {
+      "id": "g20270314-louiserogan",
+      "date": "2027-03-14",
+      "endDate": null,
+      "time": "",
+      "title": "Louise Rogan and Friends",
+      "artist": "Louise Rogan, Jimmy Patrick & Poppy Weatherall",
+      "venue": "Walthamstow Folk Club (Ye Olde Rose & Crown)",
+      "area": "Walthamstow, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "£13.20 / £11 concessions",
+      "url": "https://wegottickets.com/f/32385",
+      "source": "Walthamstow Folk Club / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "Rogan sings traditional songs in her own arrangements and original material with guitar and fiddle. Doors at 19:30. Allow for the Victoria line to Walthamstow Central."
+    },
+    {
+      "id": "g20270315-barclayyarwood",
+      "date": "2027-03-15",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Cathy Barclay & Sarah Yarwood",
+      "artist": "Cathy Barclay & Sarah Yarwood",
+      "venue": "The Cellar Upstairs at The Alpaca",
+      "area": "Islington, London",
+      "genres": [
+        "British folk"
+      ],
+      "cost": "£10 / £8 members, cash",
+      "url": "https://cellarupstairs.org.uk/",
+      "source": "The Cellar Upstairs",
+      "confidence": "confirmed",
+      "note": "Mother and daughter sing traditional songs in unaccompanied harmony, with dulcimer on some numbers. Upstairs at 84–86 Essex Road. Club runs to 22:45."
+    },
+    {
+      "id": "g20270316-maddocksbay",
+      "date": "2027-03-16",
+      "endDate": null,
+      "time": "12:30",
+      "title": "John Maddocks Jazzmen at Bay Jazz Club",
+      "artist": "John Maddocks Jazzmen",
+      "venue": "Botany Bay Cricket Club",
+      "area": "Enfield, London",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£15 / £12 members",
+      "url": "https://bayjazzclub.co.uk/index.html",
+      "source": "Bay Jazz Club",
+      "confidence": "confirmed",
+      "note": "Traditional jazz with the clarinet sound of early New Orleans. Pay on the door. Music until 15:00. Allow time for the trip via Finsbury Park to Enfield Chase and onward transport to East Lodge Lane."
+    },
+    {
+      "id": "g20270316-johnjonestrio",
+      "date": "2027-03-16",
+      "endDate": null,
+      "time": "19:45",
+      "title": "John Jones Trio at Folk at the cornerHOUSE",
+      "artist": "John Jones, Ray Cooper & Al Scott",
+      "venue": "the cornerHOUSE",
+      "area": "Surbiton",
+      "genres": [
+        "British folk"
+      ],
+      "cost": "£22.50 advance",
+      "url": "https://surbitonpartnership.co.uk/event/the-john-jones-trio-play-live/",
+      "source": "Surbiton Partnership / Folk at the cornerHOUSE",
+      "confidence": "confirmed",
+      "note": "Oysterband’s singer joins Ray Cooper and Al Scott for an acoustic trio programme mixing traditional numbers with their own songs. Bar opens at 19:00 on Douglas Road."
+    },
+    {
+      "id": "g20270317-ceilicoisabhann",
+      "date": "2027-03-17",
+      "endDate": null,
+      "time": "19:15",
+      "title": "St Patrick’s Day Céilí",
+      "artist": "Céilí Cois Abhann",
+      "venue": "Riverside Studios",
+      "area": "Hammersmith, London",
+      "genres": [
+        "Irish trad",
+        "folk dance / ceilidh"
+      ],
+      "cost": "",
+      "url": "https://riversidestudios.co.uk/whats-on/uRs-st-patricks-day-ceili/",
+      "source": "Riverside Studios",
+      "confidence": "confirmed",
+      "note": "Two hours of beginner-friendly Irish dancing to live music by the river. Spectators welcome. The studio confirms the March date."
+    },
+    {
+      "id": "g20270319-smallbeerceilidh",
+      "date": "2027-03-19",
+      "endDate": null,
+      "time": "20:00",
+      "title": "A Wee Ceilidh at Small Beer",
+      "artist": "Fiddle Paradiddle",
+      "venue": "Small Beer Brewery",
+      "area": "South Bermondsey, London",
+      "genres": [
+        "folk dance / ceilidh",
+        "Scottish folk"
+      ],
+      "cost": "£20.35",
+      "url": "https://popupceilidh.co.uk/dates/a-wee-ceilidh-at-small-beer-2027-03-19/",
+      "source": "Fiddle Paradiddle / DesignMyNight",
+      "confidence": "confirmed",
+      "note": "A live ceilidh band and caller take over the taproom. Dancing runs from about 20:00 until 22:30. Check-in from 19:30. Ages 18+. Take the train from London Bridge to South Bermondsey."
+    },
+    {
+      "id": "g20270321-incomparableswalton",
+      "date": "2027-03-21",
+      "endDate": null,
+      "time": "12:15",
+      "title": "Jazz & Beer with Hugh Crozier’s Incomparables",
+      "artist": "Hugh Crozier’s Incomparables",
+      "venue": "Riverhouse Barn",
+      "area": "Walton-on-Thames, Surrey",
+      "genres": [
+        "hot jazz",
+        "New Orleans / trad jazz",
+        "ragtime"
+      ],
+      "cost": "£15",
+      "url": "https://www.riverhousebarn.co.uk/events/189300",
+      "source": "Riverhouse Barn",
+      "confidence": "confirmed",
+      "note": "Sunday lunchtime quintet playing Jelly Roll Morton, Louis Armstrong’s Hot Five and early rags. Ends at 14:15. Allow time to reach the riverside from Walton-on-Thames station."
+    },
+    {
+      "id": "g20270321-rudeforthriverhead",
+      "date": "2027-03-21",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Pete Rudeforth’s Jazz Band at Riverhead Jazz Club",
+      "artist": "Pete Rudeforth’s Jazz Band",
+      "venue": "Dunton Green Social Club",
+      "area": "Dunton Green, Kent",
+      "genres": [
+        "New Orleans / trad jazz",
+        "swing"
+      ],
+      "cost": "£15 / £12 members",
+      "url": "https://www.riverheadjazz.org.uk/event-pete_rudeforth__s_jazz_band",
+      "source": "Riverhead Jazz Club",
+      "confidence": "confirmed",
+      "note": "Trumpet-led British Dixieland and swing in a Sunday afternoon club setting. Pay on entry. Check Sunday train connections via London Bridge to Dunton Green."
+    },
+    {
+      "id": "g20270325-louisianawatford",
+      "date": "2027-03-25",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Louisiana Rhythm Kings at Pump House Jazz Club",
+      "artist": "Louisiana Rhythm Kings",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "hot jazz",
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "1920s and 1930s jazz from New Orleans, Chicago and New York. Confirmed by the band’s own diary too. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270331-fidlunbas",
+      "date": "2027-03-31",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Fidl un Bas – klezmer duo",
+      "artist": "Fidl un Bas",
+      "venue": "The Basement at Green Note",
+      "area": "Camden, London",
+      "genres": [
+        "Balkan / klezmer"
+      ],
+      "cost": "£16.50",
+      "url": "https://wegottickets.com/f/34441",
+      "source": "Green Note / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "Ilana Cravitz on violin and Francesca Ter-Berg on cello draw on the Eastern European Jewish tradition of playing klezmer on bowed strings. Doors at 19:30."
+    },
+    {
+      "id": "g20270401-tricitywiltons",
+      "date": "2027-04-01",
+      "endDate": null,
+      "time": "19:00",
+      "title": "Tricity Vogue’s All Girl Swing Band",
+      "artist": "Tricity Vogue’s All Girl Swing Band",
+      "venue": "Wilton’s Music Hall",
+      "area": "Whitechapel, London",
+      "genres": [
+        "swing"
+      ],
+      "cost": "£12.50–£26 / £10–£23.50 concessions",
+      "url": "https://wiltons.org.uk/whats-on/tricity-vogues-all-girl-swing-band-4/",
+      "source": "Wilton’s Music Hall",
+      "confidence": "confirmed",
+      "note": "Eight-piece swing band with ukulele, close harmonies and 1920s-style cabaret. Two hours including the interval. Walk from Tower Hill or Aldgate East."
+    },
+    {
+      "id": "g20270401-louisianasidcup",
+      "date": "2027-04-01",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Louisiana Rhythm Kings at Sidcup Jazz Club",
+      "artist": "Louisiana Rhythm Kings",
+      "venue": "Sidcup Social Club",
+      "area": "Sidcup, Greater London",
+      "genres": [
+        "hot jazz",
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£18 / £15 members",
+      "url": "https://www.louisianarhythmkings.co.uk/gig/sidcup-jazz-club/",
+      "source": "Louisiana Rhythm Kings / Sidcup Jazz Club via The Jazz Guide",
+      "confidence": "confirmed",
+      "note": "Hot jazz of the 1920s and 1930s until 22:00. The club announces a move to 169 Main Road on 14 January. The band still lists Footscray, so check the hall before travelling via Waterloo East to Sidcup."
+    },
+    {
+      "id": "g20270401-hotclubwatford",
+      "date": "2027-04-01",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Hot Club de Londres with Louise Messenger at Pump House Jazz Club",
+      "artist": "Hot Club de Londres with Louise Messenger",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "gypsy jazz",
+        "swing"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Guest vocals from Louise Messenger with the Parisian Hot Club and Django repertoire. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270406-clockwinders",
+      "date": "2027-04-06",
+      "endDate": null,
+      "time": "21:00",
+      "title": "The Clock Winders at Boisdale",
+      "artist": "The Clock Winders",
+      "venue": "Boisdale of Belgravia (Macdonald Restaurant)",
+      "area": "Belgravia, London",
+      "genres": [
+        "swing",
+        "Americana"
+      ],
+      "cost": "£59 / £79 VIP with dinner, plus £3 fee",
+      "url": "https://boisdaletickets.co.uk/p/13452",
+      "source": "Boisdale box office",
+      "confidence": "confirmed",
+      "note": "Close vocal harmonies, upright bass and acoustic guitar blend vintage swing with country. Dinner reservations from 17:00. Music until midnight with breaks, near Victoria."
+    },
+    {
+      "id": "g20270409-rosejazz",
+      "date": "2027-04-09",
+      "endDate": null,
+      "time": "10:30",
+      "title": "Jazz Fridays with the Café Jazz Band",
+      "artist": "Café Jazz Band",
+      "venue": "Rose Café at Rose Theatre",
+      "area": "Kingston",
+      "genres": [
+        "roots jazz"
+      ],
+      "cost": "Free",
+      "url": "https://www.rosetheatre.org/whats-on/jazz-fridays-hdbz",
+      "source": "Rose Theatre Kingston",
+      "confidence": "confirmed",
+      "note": "Free morning set of Great American Songbook standards in the theatre café, with woodwinds, keys, bass and percussion. Drop in from 10:30."
+    },
+    {
+      "id": "g20270409-smallbeerceilidh",
+      "date": "2027-04-09",
+      "endDate": null,
+      "time": "20:00",
+      "title": "A Wee Ceilidh at Small Beer",
+      "artist": "Fiddle Paradiddle",
+      "venue": "Small Beer Brewery",
+      "area": "South Bermondsey, London",
+      "genres": [
+        "folk dance / ceilidh",
+        "Scottish folk"
+      ],
+      "cost": "£20.35",
+      "url": "https://popupceilidh.co.uk/dates/a-wee-ceilidh-at-small-beer-2027-04-09/",
+      "source": "Fiddle Paradiddle / DesignMyNight",
+      "confidence": "confirmed",
+      "note": "A live ceilidh band and caller take over the taproom. Dancing runs from about 20:00 until 22:30. Check-in from 19:30. Ages 18+. Take the train from London Bridge to South Bermondsey."
+    },
+    {
+      "id": "g20270410-whippoorwills",
+      "date": "2027-04-10",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Whippoorwills",
+      "artist": "The Whippoorwills",
+      "venue": "The Basement at Green Note",
+      "area": "Camden, London",
+      "genres": [
+        "New Orleans / trad jazz",
+        "blues"
+      ],
+      "cost": "£14.90",
+      "url": "https://wegottickets.com/f/34693",
+      "source": "Green Note / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "French Quarter jazz and blues with Titch Walker on cornet, Christian Miller on guitar and banjo, and Heather Birt on sousaphone. Doors at 19:30."
+    },
+    {
+      "id": "g20270413-innocent",
+      "date": "2027-04-13",
+      "endDate": null,
+      "time": "19:45",
+      "title": "The Innocent – A Tale of Injustice in Words and Music",
+      "artist": "Mick Ryan and Steven Faux’s folk opera",
+      "venue": "the cornerHOUSE",
+      "area": "Surbiton",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "£20 advance",
+      "url": "https://surbitonpartnership.co.uk/event/the-innocent-performed-live-on-stage/",
+      "source": "Surbiton Partnership / Folk at the cornerHOUSE",
+      "confidence": "confirmed",
+      "note": "Traditional folk music, song and narration tell the story of Thomas Helliker and the Wiltshire wool trade in 1803. Bar opens at 19:00 on Douglas Road."
+    },
+    {
+      "id": "g20270415-nickelswatford",
+      "date": "2027-04-15",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Five Nickels at Pump House Jazz Club",
+      "artist": "The Five Nickels",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Small-band jazz and songs from the era of Waller, Armstrong and Beiderbecke. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270417-jakelegsouthend",
+      "date": "2027-04-17",
+      "endDate": null,
+      "time": "14:00",
+      "title": "The Jake Leg Jug Band at The Jazz Centre UK",
+      "artist": "The Jake Leg Jug Band",
+      "venue": "The Jazz Centre UK, Beecroft Art Gallery",
+      "area": "Southend-on-Sea, Essex",
+      "genres": [
+        "jug band",
+        "ragtime",
+        "country blues"
+      ],
+      "cost": "",
+      "url": "https://www.thejakelegjugband.com/upcoming-gigs",
+      "source": "The Jake Leg Jug Band tour diary",
+      "confidence": "confirmed",
+      "note": "Saturday matinee with two 45-minute sets of blues, rags and early American songs. Travel via Liverpool Street to Southend Victoria. Check the 2027 box office as older tickets show previous visits."
+    },
+    {
+      "id": "g20270418-jackmanriverhead",
+      "date": "2027-04-18",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Paula Jackman’s Jazz Masters at Riverhead Jazz Club",
+      "artist": "Paula Jackman’s Jazz Masters",
+      "venue": "Dunton Green Social Club",
+      "area": "Dunton Green, Kent",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£15 / £12 members",
+      "url": "https://www.riverheadjazz.org.uk/event-paula_jackman__s_jazz_masters2",
+      "source": "Riverhead Jazz Club",
+      "confidence": "confirmed",
+      "note": "Reed-led traditional jazz from Paula Jackman’s band. Pay on entry. Check Sunday train connections via London Bridge to Dunton Green."
+    },
+    {
+      "id": "g20270420-rudeforthbay",
+      "date": "2027-04-20",
+      "endDate": null,
+      "time": "12:30",
+      "title": "Pete Rudeforth Jazz Band at Bay Jazz Club",
+      "artist": "Pete Rudeforth Jazz Band",
+      "venue": "Botany Bay Cricket Club",
+      "area": "Enfield, London",
+      "genres": [
+        "New Orleans / trad jazz",
+        "swing"
+      ],
+      "cost": "£15 / £12 members",
+      "url": "https://bayjazzclub.co.uk/index.html",
+      "source": "Bay Jazz Club",
+      "confidence": "confirmed",
+      "note": "Trumpet-led Dixieland and swing in the British trad tradition. Pay on the door. Music until 15:00. Allow time for the trip via Finsbury Park to Enfield Chase and onward transport to East Lodge Lane."
+    },
+    {
+      "id": "g20270422-marrowbones",
+      "date": "2027-04-22",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Marrow Bones",
+      "artist": "Cohen Braithwaite-Kilcoyne, Nick Dow, Patakas, Alice Jones and Bryony Griffith",
+      "venue": "Cecil Sharp House",
+      "area": "Camden, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "£20.75 / £12.75 under 30",
+      "url": "https://www.folkengland.org/whats-on/26-gigs/16410-marrow-bones-2027",
+      "source": "Folk England / Cecil Sharp House",
+      "confidence": "confirmed",
+      "note": "Five acts share an evening of English traditional song. Doors at 19:00 and concert until 21:30. Prices include the building levy."
+    },
+    {
+      "id": "g20270422-maddockswatford",
+      "date": "2027-04-22",
+      "endDate": null,
+      "time": "20:00",
+      "title": "John Maddocks Jazzmen at Pump House Jazz Club",
+      "artist": "John Maddocks Jazzmen",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Clarinet-led traditional jazz with a strong Johnny Dodds influence. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270423-lindamoylan",
+      "date": "2027-04-23",
+      "endDate": null,
+      "time": "20:00",
+      "title": "We Built a Home – album launch",
+      "artist": "Linda Moylan",
+      "venue": "Irish Cultural Centre",
+      "area": "Hammersmith, London",
+      "genres": [
+        "Irish trad",
+        "folk"
+      ],
+      "cost": "£15 / £12.50",
+      "url": "https://irishculturalcentre.co.uk/ga/event/linda-moylan-album-launch-we-built-a-home/",
+      "source": "Irish Cultural Centre",
+      "confidence": "confirmed",
+      "note": "Moylan pairs her versions of traditional Irish songs with new material written for the album. Doors at 19:30."
+    },
+    {
+      "id": "g20270423-smallbeerceilidh",
+      "date": "2027-04-23",
+      "endDate": null,
+      "time": "20:00",
+      "title": "A Wee Ceilidh at Small Beer",
+      "artist": "Fiddle Paradiddle",
+      "venue": "Small Beer Brewery",
+      "area": "South Bermondsey, London",
+      "genres": [
+        "folk dance / ceilidh",
+        "Scottish folk"
+      ],
+      "cost": "£20.35",
+      "url": "https://popupceilidh.co.uk/dates/a-wee-ceilidh-at-small-beer-2027-04-23/",
+      "source": "Fiddle Paradiddle / DesignMyNight",
+      "confidence": "confirmed",
+      "note": "A live ceilidh band and caller take over the taproom. Dancing runs from about 20:00 until 22:30. Check-in from 19:30. Ages 18+. Take the train from London Bridge to South Bermondsey."
+    },
+    {
+      "id": "g20270424-oldspot",
+      "date": "2027-04-24",
+      "endDate": null,
+      "time": "13:00",
+      "title": "Shared Threads – Old Spot",
+      "artist": "Old Spot",
+      "venue": "Kings Place (St Pancras Room)",
+      "area": "King’s Cross, London",
+      "genres": [
+        "old-time"
+      ],
+      "cost": "£15 + booking fee",
+      "url": "https://www.kingsplace.co.uk/whats-on/folk/old-spot/",
+      "source": "Kings Place / Shared Threads",
+      "confidence": "confirmed",
+      "note": "An hour of old-time fiddle, viola, banjo and close harmonies from Rowan Piggott and Joe Danks. Doors at 12:30. The morning workshop has its own ticket."
+    },
+    {
+      "id": "g20270424-cutashinefamily",
+      "date": "2027-04-24",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Shared Threads – Family Barn Dance",
+      "artist": "Cut A Shine",
+      "venue": "Kings Place (Hall Two)",
+      "area": "King’s Cross, London",
+      "genres": [
+        "folk dance / ceilidh"
+      ],
+      "cost": "£8–£14 + booking fee",
+      "url": "https://www.kingsplace.co.uk/whats-on/family/family-barn-dance-with-cut-a-shine/",
+      "source": "Kings Place / Shared Threads",
+      "confidence": "confirmed",
+      "note": "A live band and caller teach simple dances chosen for families with young children. Doors at 13:30. The evening hoedown has a separate ticket."
+    },
+    {
+      "id": "g20270424-petuniavipers",
+      "date": "2027-04-24",
+      "endDate": null,
+      "time": "14:30",
+      "title": "Shared Threads – Petunia & The Vipers",
+      "artist": "Petunia & The Vipers",
+      "venue": "Kings Place (Hall One)",
+      "area": "King’s Cross, London",
+      "genres": [
+        "western swing",
+        "country blues",
+        "Americana"
+      ],
+      "cost": "£22 + booking fee",
+      "url": "https://www.kingsplace.co.uk/whats-on/folk/petunia-the-vipers/",
+      "source": "Kings Place / Shared Threads",
+      "confidence": "confirmed",
+      "note": "Vancouver band playing western swing and country blues. Doors at 14:00 for a 90-minute afternoon show. Overlaps the family barn dance in Hall Two."
+    },
+    {
+      "id": "g20270424-amythystkiah",
+      "date": "2027-04-24",
+      "endDate": null,
+      "time": "19:00",
+      "title": "Shared Threads – Amythyst Kiah with Germa Adan",
+      "artist": "Amythyst Kiah + Germa Adan",
+      "venue": "Kings Place (Hall One)",
+      "area": "King’s Cross, London",
+      "genres": [
+        "Americana",
+        "folk"
+      ],
+      "cost": "£22–£26 + booking fee",
+      "url": "https://www.kingsplace.co.uk/whats-on/folk/amythyst-kiah/",
+      "source": "Kings Place / Shared Threads",
+      "confidence": "confirmed",
+      "note": "Rare London appearance by Kiah with clawhammer banjo and fingerstyle guitar. Germa Adan opens with Haitian folk songs and strings. Doors at 18:30. Overlaps the hoedown in Hall Two."
+    },
+    {
+      "id": "g20270424-interstateexpress",
+      "date": "2027-04-24",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Shared Threads – Hoedown Night",
+      "artist": "Interstate Express + Cut A Shine",
+      "venue": "Kings Place (Hall Two)",
+      "area": "King’s Cross, London",
+      "genres": [
+        "old-time",
+        "folk dance / ceilidh"
+      ],
+      "cost": "£20 + booking fee",
+      "url": "https://www.kingsplace.co.uk/whats-on/folk/hoedown-night-with-cut-a-shine-interstate-express/",
+      "source": "Kings Place / Shared Threads",
+      "confidence": "confirmed",
+      "note": "Fiddler Craig Judelman leads Interstate Express through American ballads, blues and banjo tunes. Cut A Shine follow with a 90-minute called barn dance. Doors at 19:00."
+    },
+    {
+      "id": "g20270429-eliserothwatford",
+      "date": "2027-04-29",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Elise Roth & Her High Standards at Pump House Jazz Club",
+      "artist": "Elise Roth & Her High Standards",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Roth’s 1920s and 1930s hot jazz group, with repertoire familiar to swing and Balboa dancers. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270430-rosejazz",
+      "date": "2027-04-30",
+      "endDate": null,
+      "time": "10:30",
+      "title": "Jazz Fridays with the Café Jazz Band",
+      "artist": "Café Jazz Band",
+      "venue": "Rose Café at Rose Theatre",
+      "area": "Kingston",
+      "genres": [
+        "roots jazz"
+      ],
+      "cost": "Free",
+      "url": "https://www.rosetheatre.org/whats-on/jazz-fridays-hdbz",
+      "source": "Rose Theatre Kingston",
+      "confidence": "confirmed",
+      "note": "Free morning set of Great American Songbook standards in the theatre café, with woodwinds, keys, bass and percussion. Drop in from 10:30."
+    },
+    {
+      "id": "g20270430-sansomecrawford",
+      "date": "2027-04-30",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Goose Is Out! – George Sansome & Sophie Crawford",
+      "artist": "George Sansome & Sophie Crawford",
+      "venue": "The Ivy House",
+      "area": "Nunhead, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "£16.50 / £17 door",
+      "url": "https://wegottickets.com/f/29088",
+      "source": "The Goose Is Out! / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "Traditional song with voice and guitar from two collectors of queer folk repertoire. Siwan Catrin and Kate Owen support. Doors at 19:00, music at 20:00. Ages 18+."
+    },
+    {
+      "id": "g20270509-louisianabookham",
+      "date": "2027-05-09",
+      "endDate": null,
+      "time": "13:00",
+      "title": "Louisiana Rhythm Kings at Old Barn Jazz Club",
+      "artist": "Louisiana Rhythm Kings",
+      "venue": "Old Barn Hall",
+      "area": "Great Bookham, Surrey",
+      "genres": [
+        "hot jazz",
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£15 usual cash admission",
+      "url": "https://www.louisianarhythmkings.co.uk/gig/old-barn-hall-jazz-club/",
+      "source": "Louisiana Rhythm Kings / The Jazz Guide",
+      "confidence": "confirmed",
+      "note": "New Orleans and Chicago repertoire of the 1920s and 1930s. The band lists 13:00 to 15:30. Check for club discounts. Allow time from Bookham station to Church Road."
+    },
+    {
+      "id": "g20270513-windycitywatford",
+      "date": "2027-05-13",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Windy City Weatherbirds at Pump House Jazz Club",
+      "artist": "Windy City Weatherbirds",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "hot jazz",
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Chicago small-band jazz, Dixieland and early swing. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270514-rosejazz",
+      "date": "2027-05-14",
+      "endDate": null,
+      "time": "10:30",
+      "title": "Jazz Fridays with the Café Jazz Band",
+      "artist": "Café Jazz Band",
+      "venue": "Rose Café at Rose Theatre",
+      "area": "Kingston",
+      "genres": [
+        "roots jazz"
+      ],
+      "cost": "Free",
+      "url": "https://www.rosetheatre.org/whats-on/jazz-fridays-hdbz",
+      "source": "Rose Theatre Kingston",
+      "confidence": "confirmed",
+      "note": "Free morning set of Great American Songbook standards in the theatre café, with woodwinds, keys, bass and percussion. Drop in from 10:30."
+    },
+    {
+      "id": "g20270514-smallbeerceilidh",
+      "date": "2027-05-14",
+      "endDate": null,
+      "time": "20:00",
+      "title": "A Wee Ceilidh at Small Beer",
+      "artist": "Fiddle Paradiddle",
+      "venue": "Small Beer Brewery",
+      "area": "South Bermondsey, London",
+      "genres": [
+        "folk dance / ceilidh",
+        "Scottish folk"
+      ],
+      "cost": "£20.35",
+      "url": "https://popupceilidh.co.uk/dates/a-wee-ceilidh-at-small-beer-2027-05-14/",
+      "source": "Fiddle Paradiddle / DesignMyNight",
+      "confidence": "confirmed",
+      "note": "A live ceilidh band and caller take over the taproom. Dancing runs from about 20:00 until 22:30. Check-in from 19:30. Ages 18+. Take the train from London Bridge to South Bermondsey."
+    },
+    {
+      "id": "g20270516-foresthillriverhead",
+      "date": "2027-05-16",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Forest Hill Owls at Riverhead Jazz Club",
+      "artist": "Forest Hill Owls",
+      "venue": "Dunton Green Social Club",
+      "area": "Dunton Green, Kent",
+      "genres": [
+        "hot jazz"
+      ],
+      "cost": "£15 / £12 members",
+      "url": "https://www.riverheadjazz.org.uk/event-forest_hill_owls",
+      "source": "Riverhead Jazz Club",
+      "confidence": "confirmed",
+      "note": "Small-band arrangements from the 1920s and early 1930s with reeds and banjo. Pay on entry. Check Sunday train connections via London Bridge to Dunton Green."
+    },
+    {
+      "id": "g20270527-spencerwatford",
+      "date": "2027-05-27",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Sarah Spencer’s Transatlantic Jazz Band at Pump House Jazz Club",
+      "artist": "Sarah Spencer’s Transatlantic Jazz Band",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "New Orleans revival jazz with Spencer’s tenor sax and clarinet. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270528-rosejazz",
+      "date": "2027-05-28",
+      "endDate": null,
+      "time": "10:30",
+      "title": "Jazz Fridays with the Café Jazz Band",
+      "artist": "Café Jazz Band",
+      "venue": "Rose Café at Rose Theatre",
+      "area": "Kingston",
+      "genres": [
+        "roots jazz"
+      ],
+      "cost": "Free",
+      "url": "https://www.rosetheatre.org/whats-on/jazz-fridays-hdbz",
+      "source": "Rose Theatre Kingston",
+      "confidence": "confirmed",
+      "note": "Free morning set of Great American Songbook standards in the theatre café, with woodwinds, keys, bass and percussion. Drop in from 10:30."
+    },
+    {
+      "id": "g20270528-copperfamilyivy",
+      "date": "2027-05-28",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Goose Is Out! – The Copper Family",
+      "artist": "The Copper Family",
+      "venue": "The Ivy House",
+      "area": "Nunhead, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "£16.50 / £17 door",
+      "url": "https://wegottickets.com/f/32988",
+      "source": "The Goose Is Out! / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "Unaccompanied Sussex family harmonies. Creeping Jane and Rowan Wilson support. The box office specifies adult admission despite the family diary’s all-ages tag. Doors at 19:00, music at 20:00. Ages 18+."
+    },
+    {
+      "id": "g20270528-smallbeerceilidh",
+      "date": "2027-05-28",
+      "endDate": null,
+      "time": "20:00",
+      "title": "A Wee Ceilidh at Small Beer",
+      "artist": "Fiddle Paradiddle",
+      "venue": "Small Beer Brewery",
+      "area": "South Bermondsey, London",
+      "genres": [
+        "folk dance / ceilidh",
+        "Scottish folk"
+      ],
+      "cost": "£20.35",
+      "url": "https://popupceilidh.co.uk/dates/a-wee-ceilidh-at-small-beer-2027-05-28/",
+      "source": "Fiddle Paradiddle / DesignMyNight",
+      "confidence": "confirmed",
+      "note": "A live ceilidh band and caller take over the taproom. Dancing runs from about 20:00 until 22:30. Check-in from 19:30. Ages 18+. Take the train from London Bridge to South Bermondsey."
+    },
+    {
+      "id": "g20270603-jazzcatswatford",
+      "date": "2027-06-03",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Dave Browning’s Jazz Cats at Pump House Jazz Club",
+      "artist": "Dave Browning’s Jazz Cats",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz",
+        "swing"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Harlem stride piano and the small-band sound of Chicago Dixieland. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270608-honeybear",
+      "date": "2027-06-08",
+      "endDate": null,
+      "time": "19:45",
+      "title": "Honey & The Bear",
+      "artist": "Lucy & Jon Hart",
+      "venue": "the cornerHOUSE",
+      "area": "Surbiton",
+      "genres": [
+        "English folk",
+        "folk"
+      ],
+      "cost": "£18 advance",
+      "url": "https://surbitonpartnership.co.uk/event/honey-the-bear-play-live/",
+      "source": "Surbiton Partnership / Folk at the cornerHOUSE",
+      "confidence": "confirmed",
+      "note": "The Suffolk duo play several instruments and tell stories in song about their community and family. Bar opens at 19:00 on Douglas Road."
+    },
+    {
+      "id": "g20270609-fiddleparadiddle-bedford",
+      "date": "2027-06-09",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Fiddle Paradiddle – Pop-up Ceilidh at The Bedford",
+      "artist": "Fiddle Paradiddle",
+      "venue": "The Bedford Ballroom",
+      "area": "Balham, London",
+      "genres": [
+        "folk dance / ceilidh",
+        "Scottish folk"
+      ],
+      "cost": "£20.35",
+      "url": "https://popupceilidh.co.uk/dates/pop-up-ceilidh-the-bedford-3-2027-02-03-2027-03-03-2027-04-07-2027-05-05-2027-06-09/",
+      "source": "Fiddle Paradiddle / DesignMyNight",
+      "confidence": "confirmed",
+      "note": "Live band and caller teach the dances. Doors at 19:00, first dance around 19:30, last dance about 22:00. Ages 18+. Change at Clapham Junction for Balham."
+    },
+    {
+      "id": "g20270611-rosejazz",
+      "date": "2027-06-11",
+      "endDate": null,
+      "time": "10:30",
+      "title": "Jazz Fridays with the Café Jazz Band",
+      "artist": "Café Jazz Band",
+      "venue": "Rose Café at Rose Theatre",
+      "area": "Kingston",
+      "genres": [
+        "roots jazz"
+      ],
+      "cost": "Free",
+      "url": "https://www.rosetheatre.org/whats-on/jazz-fridays-hdbz",
+      "source": "Rose Theatre Kingston",
+      "confidence": "confirmed",
+      "note": "Free morning set of Great American Songbook standards in the theatre café, with woodwinds, keys, bass and percussion. Drop in from 10:30."
+    },
+    {
+      "id": "g20270611-smallbeerceilidh",
+      "date": "2027-06-11",
+      "endDate": null,
+      "time": "20:00",
+      "title": "A Wee Ceilidh at Small Beer",
+      "artist": "Fiddle Paradiddle",
+      "venue": "Small Beer Brewery",
+      "area": "South Bermondsey, London",
+      "genres": [
+        "folk dance / ceilidh",
+        "Scottish folk"
+      ],
+      "cost": "£20.35",
+      "url": "https://popupceilidh.co.uk/dates/a-wee-ceilidh-at-small-beer-2027-06-11/",
+      "source": "Fiddle Paradiddle / DesignMyNight",
+      "confidence": "confirmed",
+      "note": "A live ceilidh band and caller take over the taproom. Dancing runs from about 20:00 until 22:30. Check-in from 19:30. Ages 18+. Take the train from London Bridge to South Bermondsey."
+    },
+    {
+      "id": "g20270615-hollycarter",
+      "date": "2027-06-15",
+      "endDate": null,
+      "time": "20:30",
+      "title": "Holly Carter – acoustic band show",
+      "artist": "Holly Carter",
+      "venue": "Green Note",
+      "area": "Camden, London",
+      "genres": [
+        "Americana"
+      ],
+      "cost": "£16.50",
+      "url": "https://wegottickets.com/f/33948",
+      "source": "Green Note / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "One of a short run of acoustic band dates. Carter’s fingerpicking draws on Chet Atkins and John Fahey, with Joe Wilkins on guitar, John Parker on double bass and Matt Stockham Brown on drums. Doors at 19:00."
+    },
+    {
+      "id": "g20270617-incomparableswatford",
+      "date": "2027-06-17",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Hugh Crozier’s Incomparables at Pump House Jazz Club",
+      "artist": "Hugh Crozier’s Incomparables",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz",
+        "ragtime"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Piano-led New Orleans jazz and ragtime. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270618-rosejazz",
+      "date": "2027-06-18",
+      "endDate": null,
+      "time": "10:30",
+      "title": "Jazz Fridays with the Café Jazz Band",
+      "artist": "Café Jazz Band",
+      "venue": "Rose Café at Rose Theatre",
+      "area": "Kingston",
+      "genres": [
+        "roots jazz"
+      ],
+      "cost": "Free",
+      "url": "https://www.rosetheatre.org/whats-on/jazz-fridays-hdbz",
+      "source": "Rose Theatre Kingston",
+      "confidence": "confirmed",
+      "note": "Free morning set of Great American Songbook standards in the theatre café, with woodwinds, keys, bass and percussion. Drop in from 10:30."
+    },
+    {
+      "id": "g20270620-johnmaddocksriverhead",
+      "date": "2027-06-20",
+      "endDate": null,
+      "time": "15:00",
+      "title": "John Maddocks Jazzmen at Riverhead Jazz Club",
+      "artist": "John Maddocks Jazzmen",
+      "venue": "Dunton Green Social Club",
+      "area": "Dunton Green, Kent",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£15 / £12 members",
+      "url": "https://www.riverheadjazz.org.uk/event-john_maddocks_jazzmen",
+      "source": "Riverhead Jazz Club",
+      "confidence": "confirmed",
+      "note": "A clarinet-led afternoon in the New Orleans tradition of Johnny Dodds. Pay on entry. Check Sunday train connections via London Bridge to Dunton Green."
+    },
+    {
+      "id": "g20270624-melodianswatford",
+      "date": "2027-06-24",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Michael McQuaid’s Melodians at Pump House Jazz Club",
+      "artist": "Michael McQuaid’s Melodians",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "hot jazz",
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Rarely heard 1920s ensemble music from the New Orleans Owls and Halfway House Orchestra. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270625-johnkirkpatrick",
+      "date": "2027-06-25",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Goose Is Out! – John Kirkpatrick",
+      "artist": "John Kirkpatrick",
+      "venue": "The Ivy House",
+      "area": "Nunhead, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "£17.60 / £18 door",
+      "url": "https://wegottickets.com/f/29091",
+      "source": "The Goose Is Out! / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "English songs, Morris tunes and squeezeboxes. Jonet Dunmore and The Poor Sho’Od open the evening. Doors at 19:00, music at 20:00. Ages 18+."
+    },
+    {
+      "id": "g20270701-footwarmerswatford",
+      "date": "2027-07-01",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Paula Jackman’s New Orleans Footwarmers at Pump House Jazz Club",
+      "artist": "Paula Jackman’s New Orleans Footwarmers",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Jackman’s reed-led band plays a programme of early New Orleans music associated with Johnny Dodds. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270702-rosejazz",
+      "date": "2027-07-02",
+      "endDate": null,
+      "time": "10:30",
+      "title": "Jazz Fridays with the Café Jazz Band",
+      "artist": "Café Jazz Band",
+      "venue": "Rose Café at Rose Theatre",
+      "area": "Kingston",
+      "genres": [
+        "roots jazz"
+      ],
+      "cost": "Free",
+      "url": "https://www.rosetheatre.org/whats-on/jazz-fridays-hdbz",
+      "source": "Rose Theatre Kingston",
+      "confidence": "confirmed",
+      "note": "Free morning set of Great American Songbook standards in the theatre café, with woodwinds, keys, bass and percussion. Drop in from 10:30."
+    },
+    {
+      "id": "g20270707-fiddleparadiddle-bedford",
+      "date": "2027-07-07",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Fiddle Paradiddle – Pop-up Ceilidh at The Bedford",
+      "artist": "Fiddle Paradiddle",
+      "venue": "The Bedford Ballroom",
+      "area": "Balham, London",
+      "genres": [
+        "folk dance / ceilidh",
+        "Scottish folk"
+      ],
+      "cost": "£20.35",
+      "url": "https://popupceilidh.co.uk/dates/pop-up-ceilidh-the-bedford-3-2027-02-03-2027-03-03-2027-04-07-2027-05-05-2027-06-09-2027-07-07/",
+      "source": "Fiddle Paradiddle / DesignMyNight",
+      "confidence": "confirmed",
+      "note": "Live band and caller teach the dances. Doors at 19:00, first dance around 19:30, last dance about 22:00. Ages 18+. Change at Clapham Junction for Balham."
+    },
+    {
+      "id": "g20270709-rosejazz",
+      "date": "2027-07-09",
+      "endDate": null,
+      "time": "10:30",
+      "title": "Jazz Fridays with the Café Jazz Band",
+      "artist": "Café Jazz Band",
+      "venue": "Rose Café at Rose Theatre",
+      "area": "Kingston",
+      "genres": [
+        "roots jazz"
+      ],
+      "cost": "Free",
+      "url": "https://www.rosetheatre.org/whats-on/jazz-fridays-hdbz",
+      "source": "Rose Theatre Kingston",
+      "confidence": "confirmed",
+      "note": "Free morning set of Great American Songbook standards in the theatre café, with woodwinds, keys, bass and percussion. Drop in from 10:30."
+    },
+    {
+      "id": "g20270718-louisianariverhead",
+      "date": "2027-07-18",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Louisiana Rhythm Kings at Riverhead Jazz Club",
+      "artist": "Louisiana Rhythm Kings",
+      "venue": "Dunton Green Social Club",
+      "area": "Dunton Green, Kent",
+      "genres": [
+        "hot jazz",
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£15 / £12 members",
+      "url": "https://www.riverheadjazz.org.uk/event-louisiana_rhythm_kings",
+      "source": "Riverhead Jazz Club",
+      "confidence": "confirmed",
+      "note": "1920s and 1930s New Orleans and Chicago jazz. The band’s own diary gives a 17:30 finish. Pay on entry. Check Sunday train connections via London Bridge to Dunton Green."
+    },
+    {
+      "id": "g20270720-wemavericks",
+      "date": "2027-07-20",
+      "endDate": null,
+      "time": "19:45",
+      "title": "We Mavericks at Folk at the cornerHOUSE",
+      "artist": "Lindsay Martin & Victoria Vigenser",
+      "venue": "the cornerHOUSE",
+      "area": "Surbiton",
+      "genres": [
+        "folk",
+        "Americana"
+      ],
+      "cost": "£18 advance",
+      "url": "https://surbitonpartnership.co.uk/event/we-mavericks-play-live-on-stage/",
+      "source": "Surbiton Partnership / Folk at the cornerHOUSE",
+      "confidence": "confirmed",
+      "note": "An Australian and New Zealand duo with strings, close vocals and an acoustic set drawing on Americana and Celtic traditions. Bar opens at 19:00 on Douglas Road."
+    },
+    {
+      "id": "g20270722-scrivenwatford",
+      "date": "2027-07-22",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Tony Scriven’s Sunshine Band at Pump House Jazz Club",
+      "artist": "Tony Scriven’s Sunshine Band",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "New Orleans revival band led by drummer and washboard player Tony Scriven. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270729-tjjohnsonwatford",
+      "date": "2027-07-29",
+      "endDate": null,
+      "time": "20:00",
+      "title": "TJ Johnson’s Dixieland Five at Pump House Jazz Club",
+      "artist": "TJ Johnson’s Dixieland Five",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz",
+        "swing"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Johnson on piano and vocals with his small Dixieland group. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270810-sherburnbartley",
+      "date": "2027-08-10",
+      "endDate": null,
+      "time": "19:45",
+      "title": "Sherburn Bartley Sanders",
+      "artist": "Chris Sherburn, Denny Bartley & Emily Sanders",
+      "venue": "the cornerHOUSE",
+      "area": "Surbiton",
+      "genres": [
+        "British folk",
+        "Irish trad"
+      ],
+      "cost": "£18 advance",
+      "url": "https://surbitonpartnership.co.uk/event/sherburn-bartley-sanders-play-live-on-stage/",
+      "source": "Surbiton Partnership / Folk at the cornerHOUSE",
+      "confidence": "confirmed",
+      "note": "Concertina, guitar, fiddle and harmony singing from the trio formed by two members of Last Night’s Fun and Emily Sanders. Bar opens at 19:00 on Douglas Road."
+    },
+    {
+      "id": "g20270812-alvarwatford",
+      "date": "2027-08-12",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Alvar Tree Frogs at Pump House Jazz Club",
+      "artist": "The Alvar Tree Frogs",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Dance tunes from the streets of New Orleans in the 1920s and 1930s. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270819-leachwatford",
+      "date": "2027-08-19",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Richard Leach’s Street Band at Pump House Jazz Club",
+      "artist": "Richard Leach’s Street Band",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Two-beat street jazz with a sousaphone in the rhythm section. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270902-melodianswatford",
+      "date": "2027-09-02",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Michael McQuaid’s Melodians at Pump House Jazz Club",
+      "artist": "Michael McQuaid’s Melodians",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "hot jazz",
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Rarely heard 1920s ensemble music from the New Orleans Owls and Halfway House Orchestra. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270909-foresthillwatford",
+      "date": "2027-09-09",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Forest Hill Owls at Pump House Jazz Club",
+      "artist": "Forest Hill Owls",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "hot jazz"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Hot jazz of the 1920s and early 1930s with reeds, banjo and bass sax. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270914-bobfox",
+      "date": "2027-09-14",
+      "endDate": null,
+      "time": "19:45",
+      "title": "Bob Fox at Folk at the cornerHOUSE",
+      "artist": "Bob Fox",
+      "venue": "the cornerHOUSE",
+      "area": "Surbiton",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "£16 advance",
+      "url": "https://surbitonpartnership.co.uk/event/bob-fox-plays-live-at-folk-at-the-cornerhouse/",
+      "source": "Surbiton Partnership / Folk at the cornerHOUSE",
+      "confidence": "confirmed",
+      "note": "North East folk songs and stories with acoustic guitar from a veteran of the English folk revival. Bar opens at 19:00 on Douglas Road."
+    },
+    {
+      "id": "g20270916-rudeforthwatford",
+      "date": "2027-09-16",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Pete Rudeforth Jazz Band at Pump House Jazz Club",
+      "artist": "Pete Rudeforth Jazz Band",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz",
+        "swing"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Hot trumpet-led Dixieland and swing from Rudeforth’s London band. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20270919-jakelegriverhead",
+      "date": "2027-09-19",
+      "endDate": null,
+      "time": "15:00",
+      "title": "The Jake Leg Jug Band at Riverhead Jazz Club",
+      "artist": "The Jake Leg Jug Band",
+      "venue": "Dunton Green Social Club",
+      "area": "Dunton Green, Kent",
+      "genres": [
+        "jug band",
+        "country blues",
+        "ragtime"
+      ],
+      "cost": "£15 / £12 members",
+      "url": "https://www.riverheadjazz.org.uk/event-jake_leg_jug_band",
+      "source": "Riverhead Jazz Club",
+      "confidence": "confirmed",
+      "note": "The band confirms two hour-long sets of pre-war American blues, rags and jug band songs. Pay on entry. Check Sunday train connections via London Bridge to Dunton Green."
+    },
+    {
+      "id": "g20270923-storyvillewatford",
+      "date": "2027-09-23",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Storyville Jassband at Pump House Jazz Club",
+      "artist": "The Storyville Jassband",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Dutch traditional jazz band on its autumn UK tour. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20271007-maddockswatford",
+      "date": "2027-10-07",
+      "endDate": null,
+      "time": "20:00",
+      "title": "John Maddocks Jazzmen at Pump House Jazz Club",
+      "artist": "John Maddocks Jazzmen",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Clarinet-led traditional jazz with a strong Johnny Dodds influence. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20271017-louisianabookham",
+      "date": "2027-10-17",
+      "endDate": null,
+      "time": "13:00",
+      "title": "Louisiana Rhythm Kings at Old Barn Jazz Club",
+      "artist": "Louisiana Rhythm Kings",
+      "venue": "Old Barn Hall",
+      "area": "Great Bookham, Surrey",
+      "genres": [
+        "hot jazz",
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£15 usual cash admission",
+      "url": "https://www.louisianarhythmkings.co.uk/gig/old-barn-hall-jazz-club-2/",
+      "source": "Louisiana Rhythm Kings / The Jazz Guide",
+      "confidence": "confirmed",
+      "note": "New Orleans and Chicago repertoire of the 1920s and 1930s. The band lists 13:00 to 15:30. Check for club discounts. Allow time from Bookham station to Church Road."
+    },
+    {
+      "id": "g20271017-mcquaidriverhead",
+      "date": "2027-10-17",
+      "endDate": null,
+      "time": "15:00",
+      "title": "Michael McQuaid’s Melodians at Riverhead Jazz Club",
+      "artist": "Michael McQuaid’s Melodians",
+      "venue": "Dunton Green Social Club",
+      "area": "Dunton Green, Kent",
+      "genres": [
+        "hot jazz",
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£15 / £12 members",
+      "url": "https://www.riverheadjazz.org.uk/event-michael_mcquaide__s_melodians",
+      "source": "Riverhead Jazz Club",
+      "confidence": "confirmed",
+      "note": "1920s repertoire including music by the New Orleans Owls and Halfway House Orchestra. Pay on entry. Check Sunday train connections via London Bridge to Dunton Green."
+    },
+    {
+      "id": "g20271021-louisianasidcup",
+      "date": "2027-10-21",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Louisiana Rhythm Kings at Sidcup Jazz Club",
+      "artist": "Louisiana Rhythm Kings",
+      "venue": "Sidcup Social Club",
+      "area": "Sidcup, Greater London",
+      "genres": [
+        "hot jazz",
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£18 / £15 members",
+      "url": "https://www.louisianarhythmkings.co.uk/gig/sidcup-jazz-club-2/",
+      "source": "Louisiana Rhythm Kings / Sidcup Jazz Club via The Jazz Guide",
+      "confidence": "confirmed",
+      "note": "Hot jazz of the 1920s and 1930s until 22:00. The club announces a move to 169 Main Road on 14 January. The band still lists Footscray, so check the hall before travelling via Waterloo East to Sidcup."
+    },
+    {
+      "id": "g20271028-jazzcatswatford",
+      "date": "2027-10-28",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Dave Browning’s Jazz Cats at Pump House Jazz Club",
+      "artist": "Dave Browning’s Jazz Cats",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz",
+        "swing"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Harlem stride piano and the small-band sound of Chicago Dixieland. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20271029-rileybaugus",
+      "date": "2027-10-29",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Goose Is Out! – Riley Baugus",
+      "artist": "Riley Baugus",
+      "venue": "The Ivy House",
+      "area": "Nunhead, London",
+      "genres": [
+        "old-time"
+      ],
+      "cost": "£17.60 / £18 door",
+      "url": "https://wegottickets.com/f/29094",
+      "source": "The Goose Is Out! / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "Appalachian songs and clawhammer banjo from North Carolina. Support from Alastair Gordon and Alfie Jones & Evern Rowland. Doors at 19:00, music at 20:00. Ages 18+."
+    },
+    {
+      "id": "g20271111-spencerwatford",
+      "date": "2027-11-11",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Sarah Spencer’s Transatlantic Jazz Band at Pump House Jazz Club",
+      "artist": "Sarah Spencer’s Transatlantic Jazz Band",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "New Orleans revival jazz with Spencer’s tenor sax and clarinet. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20271118-jackmanwatford",
+      "date": "2027-11-18",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Paula Jackman’s Jazz Masters at Pump House Jazz Club",
+      "artist": "Paula Jackman’s Jazz Masters",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Reeds and brass in the British New Orleans revival tradition. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20271119-jakelegcaterham",
+      "date": "2027-11-19",
+      "endDate": null,
+      "time": "20:40",
+      "title": "The Jake Leg Jug Band at Surrey & South London Rhythm & Blues Club",
+      "artist": "The Jake Leg Jug Band",
+      "venue": "Soper Hall",
+      "area": "Caterham, Surrey",
+      "genres": [
+        "jug band",
+        "country blues",
+        "ragtime"
+      ],
+      "cost": "",
+      "url": "https://www.thejakelegjugband.com/upcoming-gigs",
+      "source": "The Jake Leg Jug Band / Surrey & South London Rhythm & Blues Club",
+      "confidence": "confirmed",
+      "note": "Two 45-minute sets of 1920s and 1930s American roots music. The band gives 20:40. Allow for the train via East Croydon to Caterham and check the late return."
+    },
+    {
+      "id": "g20271125-tjjohnsonwatford",
+      "date": "2027-11-25",
+      "endDate": null,
+      "time": "20:00",
+      "title": "TJ Johnson’s Dixieland Five at Pump House Jazz Club",
+      "artist": "TJ Johnson’s Dixieland Five",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "New Orleans / trad jazz",
+        "swing"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Johnson on piano and vocals with his small Dixieland group. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20271126-furrowcollective",
+      "date": "2027-11-26",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Goose Is Out! – The Furrow Collective",
+      "artist": "The Furrow Collective",
+      "venue": "The Ivy House",
+      "area": "Nunhead, London",
+      "genres": [
+        "English folk",
+        "Scottish folk"
+      ],
+      "cost": "£22",
+      "url": "https://wegottickets.com/f/29097",
+      "source": "The Goose Is Out! / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "Lucy Farrell, Emily Portman and Alasdair Roberts sing traditional ballads from England and Scotland. Eve Noirault and Matt Milton support. Doors at 19:00, music at 20:00. Ages 18+."
+    },
+    {
+      "id": "g20271202-dodgewinchester",
+      "date": "2027-12-02",
+      "endDate": null,
+      "time": "19:30",
+      "title": "The Dodge Brothers at The Arc",
+      "artist": "The Dodge Brothers",
+      "venue": "The Arc",
+      "area": "Winchester, Hampshire",
+      "genres": [
+        "skiffle",
+        "jug band",
+        "blues"
+      ],
+      "cost": "£24.50 advance / £26.50 door",
+      "url": "https://www.arcwinchester.org.uk/event/dodge-brothers-2027",
+      "source": "The Arc Winchester",
+      "confidence": "confirmed",
+      "note": "Jug band blues and skiffle with a rockabilly edge. Bar from 18:30, ages 14+. Take the train via Woking and walk from Winchester station to Jewry Street. Check the late connection back to Surbiton."
+    },
+    {
+      "id": "g20271202-windycitywatford",
+      "date": "2027-12-02",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Windy City Weatherbirds at Pump House Jazz Club",
+      "artist": "Windy City Weatherbirds",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "hot jazz",
+        "New Orleans / trad jazz"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Chicago small-band jazz, Dixieland and early swing. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20271209-bronxvillewatford",
+      "date": "2027-12-09",
+      "endDate": null,
+      "time": "20:00",
+      "title": "David Horniblow’s Bronxville Babes at Pump House Jazz Club",
+      "artist": "David Horniblow’s Bronxville Babes",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Horniblow’s 1920s hot jazz and Chicago swing repertoire. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
+    },
+    {
+      "id": "g20271216-nickelswatford",
+      "date": "2027-12-16",
+      "endDate": null,
+      "time": "20:00",
+      "title": "The Five Nickels at Pump House Jazz Club",
+      "artist": "The Five Nickels",
+      "venue": "Pump House Jazz Club (Colne River Room)",
+      "area": "Watford, Hertfordshire",
+      "genres": [
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "£13 on the door",
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "source": "Watford Pump House",
+      "confidence": "confirmed",
+      "note": "Small-band jazz and songs from the era of Waller, Armstrong and Beiderbecke. Take the Overground to Watford High Street via Willesden Junction or Euston. Check the return after 22:30."
     }
   ],
   "watchlist": [
@@ -9241,7 +11722,7 @@
       "name": "The Lamb — weekly roots/folk/jazz",
       "venue": "Surbiton",
       "url": "https://www.lambsurbiton.co.uk/live-music-surbiton",
-      "note": "The latest Lamb Facebook card lists The Pins plus guitar at 18:30 on 21 December 2026 (https://www.facebook.com/events/1882682626062040/). The trio sings holiday songs in close harmony. Check for a swing set. Christmas Eve carols (https://www.facebook.com/events/1203038385497836/) invite children to sing from 18:00 to 19:00 and adults around 20:00. Live accompaniment remains unclear."
+      "note": "The Lamb’s Facebook feed marks the 21 December Pins show cancelled. The Christmas Eve card invites children to sing from 18:00 to 19:00 and adults around 20:00 in the covered garden. Live accompaniment remains unclear. Kaspar and Mia are booked for 16:30 on 27 December. https://www.facebook.com/events/1203038385497836/"
     },
     {
       "name": "The Fighting Cocks — roots/trad one-offs only",
@@ -9319,13 +11800,13 @@
       "name": "Old Barn Hall Sunday-lunch trad jazz (weekly)",
       "venue": "Old Barn Hall, Great Bookham, Surrey",
       "url": "https://www.thejazzguide.co.uk/venues/listing/old-barn-hall",
-      "note": "7 November 2026: live forward listing now reaches 20 December. Added December 6/13/20 to the held November programme. Sunday 13:00–15:30, £15 cash. Individual detail endpoints return 403; use the venue listing and seek the next full-year club programme before extending into 2027. 22 November update: the club listing advertises £10 cash admission for December."
+      "note": "The Jazz Guide’s forward programme has thinned out. Golden Eagle, Jake Leg and Louisiana Rhythm Kings list individual 2027 Sundays. Check the club for more dates and any discounts on the usual £15 cash charge. The December 2026 special needs fresh confirmation for 2027."
     },
     {
       "name": "Suburban trad-jazz clubs via The Jazz Guide",
       "venue": "Pump House Jazz Club (Watford, Thu) & Amersham Jazz Club (Wycombe Marsh, Wed)",
-      "url": "https://www.thejazzguide.co.uk/",
-      "note": "Weekly trad clubs, dated diaries in rolling ~4–7 week windows — Jul–Aug core-genre bookings all on the main list this run. Correction: NO Bump (29 Jul), Louisiana Rhythm Kings (12 Aug) and NO Wanderers (19 Aug) are AMERSHAM Wednesdays, not Pump House. Skipped as off-brief: Saxorama 30 Jul (sax ensemble), Jazz Revisited 15 Jul (mainstream). Re-scrape monthly; Sep+ lands late August."
+      "url": "https://pumphouse.info/events/pump-house-jazz-club-2027/",
+      "note": "For Watford the Pump House’s own 2027 season names acts through 16 December in the Colne River Room. Check that programme before The Jazz Guide’s shorter listings. Keep Amersham’s separate Wednesday bookings distinct and screen out tribute and mainstream bills."
     },
     {
       "name": "Ronnie Scott's Jazz Orchestra Sunday big-band residency",
@@ -9352,16 +11833,16 @@
       "note": "Listed by SwingdanceUK as a future event with no date yet."
     },
     {
-      "name": "46 Club weekly Thursday NO residency",
+      "name": "New Orleans Jazz Bandits at the 46 Club",
       "venue": "46 Club, Uxbridge",
       "url": "https://www.thejazzguide.co.uk/venues/listing/46-club-uxbridge",
-      "note": "New venue find (this run): New Orleans Jazz Bandits every Thursday 20:00 — standing weekly fixture (16 Jul on the main list); far NW from Surbiton but reliable."
+      "note": "No shows on 24 or 31 December 2026. Individual listings confirm four January Thursdays at 20:30. Check for fresh dated cards before extending the run."
     },
     {
       "name": "Riverhead Jazz Club Sunday afternoons",
-      "venue": "Sevenoaks, Kent",
-      "url": "https://www.thejazzguide.co.uk/venues/listing/riverhead-jazz-club",
-      "note": "Newly mined trad club (~35 min from Charing Cross) — Hugh Crozier 19 Jul on the main list; check the diary each run."
+      "venue": "Dunton Green Social Club, Kent",
+      "url": "https://www.riverheadjazz.org.uk/cal-upcoming_events",
+      "note": "The full 2027 calendar links to one page per Sunday at Dunton Green Social Club. The club lists £15 for visitors, £12 for members, payable on entry. Check for changes and additional dates."
     },
     {
       "name": "Vout-O-Reenee's",
@@ -9556,12 +12037,6 @@
       "note": "Artist confirms 28 November 2026 at 20:00, Patcham Memorial Hall, 3 Old London Road BN1 8XR. French/Breton dance. Longer late-evening journey and admission/return-travel details need checking before main-list promotion; never borrow the price from older dates on this diary."
     },
     {
-      "name": "Clive Boutle's Marrow Bones Concert - 2027-04-22",
-      "venue": "Cecil Sharp House, Camden",
-      "url": "https://sales.efdss.org/efdss/api/v3/events/136001AHBTCQRKJMMSTPVJNKDLDQDTTBG/instances",
-      "note": "Checked 13 November 2026: public Spektrix instance is on sale and not cancelled, starting 19:30 on 2027-04-22. No accessible artist/repertoire description yet; keep as a lead pending a full public programme."
-    },
-    {
       "name": "Plygain — January 2027 date pending",
       "venue": "The Borough Welsh Chapel, Southwark, London",
       "url": "https://boroughwelshchapel.com/",
@@ -9594,8 +12069,8 @@
     {
       "name": "Afternoon Show: TJ Johnson's Peak of the Week (2026-12-23)",
       "venue": "Jamboree",
-      "url": "https://www.jamboreevenue.co.uk/events/live-afternoon-jazz-in-london-96/",
-      "note": "The current programme omits this session. The venue confirms it is closed from 22 to 30 December 2026. Only list a replacement if the venue publishes a new date. https://www.jamboreevenue.co.uk/events/closed-for-the-festive-break/"
+      "url": "https://www.jamboreevenue.co.uk/events/closed-for-the-festive-break/",
+      "note": "Jamboree is closed from 22 to 30 December 2026. The old ticket link now describes 3 February 2027, already listed separately."
     },
     {
       "name": "Louise Messenger and the Christmas bandit",
@@ -9628,10 +12103,40 @@
       "note": "All Saints and TicketSource confirm 23 January 2027 at 19:30. The church mentions a caller, dancing and a buffet. Check whether live musicians will accompany the reels."
     },
     {
-      "name": "Clay Bottom Jug Busters – Bristol Music Agency showcase",
-      "venue": "The Croft, Bristol",
-      "url": "https://www.instagram.com/freeforallfestival/p/DhFfthnDL2e/",
-      "note": "Free For All’s 18 December post announces Wednesday 13 January 2027, pay what you can via Headfirst. Bristol is outside the usual London and South-East range for a midweek gig. Check the ticket, set time and return travel before planning a trip."
+      "name": "Clay Bottom Jug Busters – Bath, 30 January 2027",
+      "venue": "The Royal Oak, Lower Bristol Road, Bath",
+      "url": "https://happeningnext.com/event/the-clay-bottom-jug-busters-eid3a0egcglvw",
+      "note": "An event mirror gives Saturday 30 January at 21:00. Look for a matching venue or band listing before planning a late trip to Bath Spa."
+    },
+    {
+      "name": "Jo Carley – conflicting main room bills, 13 March 2027",
+      "venue": "Green Note, Camden",
+      "url": "https://wegottickets.com/f/32884",
+      "note": "Two live tickets give the same 20:30 start. One names the Old Dry Skulls and the other Carley’s Wreck and Ruin with the Terraplanes Blues Band Duo. Check which bill the venue confirms before listing. https://wegottickets.com/f/34428"
+    },
+    {
+      "name": "Andy Irvine – 21 March 2027 returns",
+      "venue": "Walthamstow Folk Club, Ye Olde Rose & Crown",
+      "url": "https://wegottickets.com/f/32386",
+      "note": "Both ticket types show a waiting list. Check for returns before travelling. The 20 March show at the Irish Cultural Centre is separate."
+    },
+    {
+      "name": "Bay Jazz Club – extra date on 23 February 2027",
+      "venue": "Botany Bay Cricket Club, Enfield",
+      "url": "https://bayjazzclub.co.uk/index.html",
+      "note": "The club lists “Don Vapper & Creole Kings” on an extra Tuesday. Lejazzetal confirms Don Vappie in Britain around then, including Chiswick on 25 February. Check the Enfield line-up and time before listing."
+    },
+    {
+      "name": "Louisiana Rhythm Kings – RNLI jazz evening, 4 June 2027",
+      "venue": "Papercourt Sailing Club, Ripley, Surrey",
+      "url": "https://www.louisianarhythmkings.co.uk/gig/rnli-jazz-evening-at-papercourt/",
+      "note": "The band lists 19:00 to 22:30. Check for public admission and tickets from the sailing club or the local lifeboat fundraisers."
+    },
+    {
+      "name": "Ray Gelato & The Giants – 20 February 2027",
+      "venue": "Soul Mama, London",
+      "url": "https://raygelato.com/event/6782913/785278048/ray-gelato-giants",
+      "note": "The artist lists Soul Mama London at 19:00. Listings disagree over Islington and Stratford, and some show a 20:00 performance. Confirm the branch and show time at the venue before adding."
     }
   ]
 }
