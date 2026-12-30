@@ -1792,6 +1792,203 @@
       "checkFor": [
         "Compare the year, dates and hours against the main event. Check the activity timetable for the barn dance, street theatre and circus before publishing their times."
       ]
+    },
+    {
+      "name": "Irvin Leisure local funfairs",
+      "url": "https://irvinleisure.co.uk/upcoming-funfairs/",
+      "checkFor": [
+        "Read each day’s opening table for Hampton Court Green and Fairfield Park in Kingston. Check closed weekdays, Friday hours and special token days."
+      ]
+    },
+    {
+      "name": "JiveSwing Jazz Festival at Cassiobury Park",
+      "url": "https://jiveswing.com/jiveswing-festival/",
+      "checkFor": [
+        "Check this year’s stage times, bands and children’s activities against the organiser’s date. Photos and performer names from previous years can remain on the page."
+      ]
+    },
+    {
+      "name": "Little Lyric at the Lyric Hammersmith",
+      "url": "https://lyric.co.uk/seasons/little-lyric/",
+      "checkFor": [
+        "Look for shows that explicitly admit under-fives, especially live music, puppetry and short ballets. Compare the dates and access performances with each show’s Book Now list."
+      ]
+    },
+    {
+      "name": "Candelabra Concerts afternoon quartets",
+      "url": "https://candelabraconcerts.com/collections/upcoming-concerts",
+      "checkFor": [
+        "Check Kingston dates, afternoon admission for all ages and the prices for each ticket release. Evening age limits are different."
+      ]
+    },
+    {
+      "name": "SurbitonSwing socials and Sunday tea dances",
+      "url": "https://www.thecornerhouse.org/event-details/lindy-hop-classes-and-socials-with-surbitonswing-2027-01-23-19-30",
+      "checkFor": [
+        "Read the Socials and Sunday Teadances lists in the event body. Distinguish these from practice classes and verify times, cost and access for children."
+      ]
+    },
+    {
+      "name": "Kingston Museum on TryBooking",
+      "url": "https://www.kingstonheritage.org.uk/whats",
+      "checkFor": [
+        "Follow the Saturday Snappity link to TryBooking and search TryBooking separately. Kingston Heritage can still link to an older session. Confirm each under-fives date before adding."
+      ]
+    },
+    {
+      "name": "The National Archives family activities on Eventbrite",
+      "url": "https://www.eventbrite.com/cc/family-activities-2375089/",
+      "checkFor": [
+        "Read each performance’s dated ticket rather than the overall series span. Match Time Travel Tots music and messy play to ages 2–5 and skip the 0–2 group."
+      ]
+    },
+    {
+      "name": "Mayor of London festivals in Trafalgar Square",
+      "url": "https://www.london.gov.uk/events",
+      "checkFor": [
+        "Use the linked City Hall events calendar to check each year’s free festivals, parade routes, stage timetables, family workshops and access details."
+      ]
+    },
+    {
+      "name": "HKUK Kingston Community Centre",
+      "url": "https://hk.uk/events/269",
+      "checkFor": [
+        "Check the dated Hong Kong community markets, children’s activities and busking. Confirm holiday changes separately from the regular Friday market."
+      ]
+    },
+    {
+      "name": "Kingston Chamber Orchestra at All Saints",
+      "url": "https://www.kcomusic.org/concerts",
+      "checkFor": [
+        "Read Future Performances below the headline concert and check WeGotTickets for each new start time, soloist and ticket release."
+      ]
+    },
+    {
+      "name": "Surbiton & District Caledonian Society",
+      "url": "https://www.surbitoncaledonian.co.uk/calendar",
+      "checkFor": [
+        "Look for ticketed Burns suppers and public Scottish dances with live music. Check the dance list, venue and guest access, skipping the routine practice nights."
+      ]
+    },
+    {
+      "name": "Greensleeves Morris Men public dance diary",
+      "url": "https://greensleevesmorris.org.uk/where-to-see-us/",
+      "checkFor": [
+        "Check Wimbledon Common May Day and Boxing Day, the December mummers and each Bankside or City stop on Lord Mayor’s Show day."
+      ]
+    },
+    {
+      "name": "Surrey Country Craft & Food Show at Loseley Park",
+      "url": "https://www.thecraftshows.co.uk/surrey-country-craft-food-show/",
+      "checkFor": [
+        "Check the dated show page, then compare daily entertainment, children’s rides, food demonstrations and separate house access. Older pages can survive a year change."
+      ]
+    },
+    {
+      "name": "St Columba’s Dancers live band nights",
+      "url": "https://www.stcolumbasdancers.org/band-nights",
+      "checkFor": [
+        "Read the named band dates separately from the weekly dance diary. Check guest admission, prices and conflicting years before adding."
+      ]
+    },
+    {
+      "name": "San Jacinto Stompers bookings",
+      "url": "https://www.sjstompers.com/bookings",
+      "checkFor": [
+        "Look for Sunday afternoon New Orleans jazz at Old Barn Hall in Great Bookham. Confirm the finish and door policy with the club."
+      ]
+    },
+    {
+      "name": "1901 Arts Club, Waterloo",
+      "url": "https://www.1901artsclub.com/whats-on.html",
+      "checkFor": [
+        "Look for free concerts, Saturday lunchtime recitals and chamber music in the salon. Check the performance date in the page body against the club diary and TicketSource."
+      ]
+    },
+    {
+      "name": "Kids at The Cockpit",
+      "url": "https://www.thecockpit.org.uk/kidsshows",
+      "checkFor": [
+        "Check separate public Saturday matinees and explicit guidance for under-fives. Skip schools-only performances and workshops for older children."
+      ]
+    },
+    {
+      "name": "East Molesey Methodist Church diary",
+      "url": "https://emmc.org.uk/EMMCEvents.htm",
+      "checkFor": [
+        "Read each dated diary entry for Tiny Crafters, August Thursdays and public concerts. Check Our Children and the posters’ alternative text for ages, hours and fees. Keep school holiday gaps."
+      ]
+    },
+    {
+      "name": "Your Elmbridge local events diary",
+      "url": "https://yourelmbridge.co.uk/whats-on-in-elmbridge/",
+      "checkFor": [
+        "Find nearby family matinees, Sunday jazz at Imber Court and church or hall concerts around the Dittons, Molesey, Claygate and Walton. Check the edition months against individual venue listings."
+      ]
+    },
+    {
+      "name": "UK Jazz News dated gig listings",
+      "url": "https://ukjazznews.com/newsletter-continued-sitemap.xml",
+      "checkFor": [
+        "Open the newest weekly entry in the newsletter sitemap and find Imber Court, midday jazz and traditional bands. Confirm dates across the year end and check admission locally."
+      ]
+    },
+    {
+      "name": "SwingdanceUK at the 100 Club",
+      "url": "https://swingdanceuk.com/socials/stompin/",
+      "checkFor": [
+        "Look for dates with a named live swing or big band. Cross-check Cademy, keeping lessons, doors and live sets separate."
+      ]
+    },
+    {
+      "name": "Kingston Vegan Festival at Tolworth Recreation Centre",
+      "url": "https://www.veganeventsuk.co.uk/cus-events/london-vegan-festival-kingston",
+      "checkFor": [
+        "Check the organiser’s next Tolworth date, kitchen demonstrations and food traders. Separate the public opening hours from provisional talk slots."
+      ]
+    },
+    {
+      "name": "St Mary’s East Molesey toddler diary",
+      "url": "https://www.smem.org.uk/calendar",
+      "checkFor": [
+        "Read the embedded ChurchSuite calendar month by month and follow the public links for Little Moles at 09:30. Skip the separate 11:00 babies session.",
+        "Check holiday gaps, the £2 suggested donation and any booking changes against the church’s Little Moles page."
+      ]
+    },
+    {
+      "name": "Cornerstone Kingston’s Monday Tots",
+      "url": "https://cornerstonechurchkingston.org/activities/monday-tots/",
+      "checkFor": [
+        "Match the dates and ticket release times on ChurchSuite with the two one-hour groups on the church’s page. Don’t assume every term-time Monday is open."
+      ]
+    },
+    {
+      "name": "Cornerstone Kingston Saturday play for dads",
+      "url": "https://cornerstonechurchkingston.org/activities/men-behaving-dadly/",
+      "checkFor": [
+        "Check each Men Behaving Dadly ticket for the public date and adult-only booking instructions. Children attend with their dads."
+      ]
+    },
+    {
+      "name": "Polesden Lacey family events",
+      "url": "https://www.nationaltrust.org.uk/visit/surrey/polesden-lacey/events",
+      "checkFor": [
+        "Compare Tiny Explorers, trails and house entry times on the separate National Trust event pages. Check daily closures, preschool suitability and charges per trail sheet."
+      ]
+    },
+    {
+      "name": "Near Here family listings around Surbiton",
+      "url": "https://nearhere.events/uk/greater-london/surbiton?category=children-family",
+      "checkFor": [
+        "Follow each listing to the venue’s own diary or booking page. Check waiting lists, holidays and ages before adding."
+      ]
+    },
+    {
+      "name": "Hatchlands Park family trails and theatre",
+      "url": "https://www.nationaltrust.org.uk/visit/surrey/hatchlands-park/events",
+      "checkFor": [
+        "Check the daily calendar for school holiday trails or outdoor theatre. Compare timed house visits with last trail starts and verify any extra charge."
+      ]
     }
   ],
   "searchQueries": [
@@ -2039,6 +2236,37 @@
     "\"Carshalton Village Ceilidh\" 2027 Sunday children Beddington Village Hall Wandle band",
     "site:ceilidhclub.com/event \"London Scottish House\" 2027 Westminster ceilidh tickets live band",
     "site:hrp.org.uk \"The Big Bahooey\" 2027 Great Fountain Garden programme times barn dance FAQ",
-    "site:hrp.org.uk/hampton-court-palace/whats-on/ \"Home Park\" 2027 theatre concerts performance dates"
+    "site:hrp.org.uk/hampton-court-palace/whats-on/ \"Home Park\" 2027 theatre concerts performance dates",
+    "site:irvinleisure.co.uk \"Kingston\" \"Fairfield\" 2027 funfair open times closed dates",
+    "site:irvinleisure.co.uk \"Hampton Court Palace Green\" Easter 2027 carousel token days opening",
+    "site:jiveswing.com \"Cassiobury Park\" 2027 jazz festival children bandstand set times",
+    "site:lyric.co.uk/shows/ \"Little Lyric\" 2027 Saturday \"Age guidance\" 3+ music puppets performance times",
+    "site:candelabraconcerts.com Kingston upon Thames 2027 \"Afternoon performances\" all ages St John string quartet",
+    "site:thecornerhouse.org/event-details \"SurbitonSwing\" \"Sunday Teadances\" 2027 socials Lindy Hop",
+    "site:trybooking.com/uk \"Saturday Snappity\" \"Kingston Museum\" 2027",
+    "\"Time Travel Tots\" \"2027\" Kew musical storytelling messy play site:ianvisits.co.uk",
+    "site:eventbrite.co.uk \"Time Travel Tots\" \"2-5s\" Kew 2027",
+    "site:london.gov.uk/events 2027 Trafalgar Square free family workshops parade live music",
+    "HKUK Kingston 夜繽紛 2027 Hong Kong market children busking Kingston Ashdown",
+    "\"Kingston Chamber Orchestra\" \"2027\" concerts All Saints site:kcomusic.org OR site:wegottickets.com",
+    "\"Surbiton\" \"Caledonian\" Burns supper public dance Claygate 2027",
+    "site:greensleevesmorris.org.uk 2027 Wimbledon Boxing Day Bankside dance stops",
+    "site:thecraftshows.co.uk Surrey Country Craft Food Show 2027 Loseley Park rides times",
+    "site:stcolumbasdancers.org \"Band Nights\" live Scottish dancing 2027",
+    "\"San Jacinto Stompers\" 2027 Great Bookham Old Barn Hall Sunday jazz",
+    "site:1901artsclub.com Waterloo 2027 chamber \"Free\" OR \"1pm\" OR \"Hattori\"",
+    "site:thecockpit.org.uk Family Shakespeare 2027 younger children matinee The Cockpit",
+    "site:emmc.org.uk \"Tiny Crafters\" \"2027\" East Molesey dates",
+    "site:emmc.org.uk \"August Thursdays\" children East Molesey crafts 2027",
+    "site:yourelmbridge.co.uk \"2027\" \"Imber Court\" jazz Molesey children concerts",
+    "site:ukjazznews.com/newsletter-continued/ \"Imber Court\" \"East Molesey\" 2027 jazz",
+    "site:swingdanceuk.com/socials/stompin/ Denmark Street Big Band 2027 swing nights 100 Club",
+    "site:veganeventsuk.co.uk Tolworth Recreation Centre London festival September 2027 street food 60 stalls prices Kingston ticket times",
+    "site:smem.org.uk East Molesey \"Little Moles\" 2027 Tuesday toddlers church story songs 9.30 January February Surrey parents",
+    "site:cornerstonechurchkingston.org/activities/ \"Monday Tots\" \"Kingston\" stay and play booking preschool early sessions January 2027",
+    "site:cornerstonechurchkingston.org/activities \"Men Behaving Dadly\" Kingston under 5 Saturdays 2027 sessions upcoming book",
+    "site:nationaltrust.org.uk/visit/surrey/polesden-lacey/events/ \"Tiny Explorers\" Polesden Lacey toddler family trail 2027 January prices prize song Christmas",
+    "site:nearhere.events \"Little Moles\" \"2027\" Kingston East Molesey St Marys 9.30 toddler public session bookings family child",
+    "site:nationaltrust.org.uk/visit/surrey/hatchlands-park/events 2027 family trail parkland children theatre picnic half term Christmas"
   ]
 }

@@ -94,6 +94,36 @@
       "priority": "highest",
       "enabled": true,
       "note": "Always-include London/South-East artist source. Posts are leads for public future Clay Bottom Jug Busters gigs and strong jug-band/hokum comparators."
+    },
+    {
+      "handle": "therealtubaskinny",
+      "name": "Tuba Skinny",
+      "venue": "various",
+      "area": "New Orleans / UK",
+      "calendarTargets": ["gig-radar"],
+      "priority": "high",
+      "enabled": true,
+      "note": "Use the official band feed for UK appearances and tour posters. Check dates against the band schedule and the venue."
+    },
+    {
+      "handle": "shirttailstomper",
+      "name": "The Shirt Tail Stompers",
+      "venue": "various",
+      "area": "London",
+      "calendarTargets": ["gig-radar"],
+      "priority": "high",
+      "enabled": true,
+      "note": "The band links to this singular handle. Look for public London swing dances with a live band and named festivals. Exclude private work."
+    },
+    {
+      "handle": "domglynnmusic",
+      "name": "Dom Glynn & His Sunday Best",
+      "venue": "various",
+      "area": "London",
+      "calendarTargets": ["gig-radar"],
+      "priority": "high",
+      "enabled": true,
+      "note": "Watch the band’s touring bills, country residencies and support slots. Confirm the performance date and line-up with the venue."
     }
   ]
 }
