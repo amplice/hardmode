@@ -3,7 +3,7 @@
     "title": "Gig Radar",
     "description": "Curated radar of traditional jazz, folk, Americana and related roots music around London and reachable from Surbiton.",
     "timezone": "Europe/London",
-    "updated": "2026-12-28",
+    "updated": "2026-12-31",
     "scope": "Greater London plus places easily reached by train from Surbiton (SW London hub + central London via Waterloo); occasional day-trips flagged with travel notes.",
     "genresTracked": [
       "hot jazz",
@@ -37,30 +37,12 @@
       "balfolk",
       "roots jazz"
     ],
-    "dateBasis": "2026-12-28",
+    "dateBasis": "2026-12-31",
     "counts": {
-      "upcoming": 669
+      "upcoming": 693
     }
   },
   "gigs": [
-    {
-      "id": "g20261229-cadogan",
-      "date": "2026-12-29",
-      "endDate": null,
-      "time": "19:00",
-      "title": "Swing Into Christmas — Down for the Count Swing Orchestra",
-      "artist": "Down for the Count Swing Orchestra",
-      "venue": "Cadogan Hall",
-      "area": "Sloane Square, SW London",
-      "genres": [
-        "swing"
-      ],
-      "cost": "£29.50–£54.50 including transaction fee",
-      "url": "https://cadoganhall.com/whats-on/swing-into-christmas-with-the-down-for-the-count-swing-orchestra-2026/",
-      "source": "cadoganhall.com",
-      "confidence": "confirmed",
-      "note": "Evening performance of the big-band Christmas show. A separate matinee starts at 14:00."
-    },
     {
       "id": "g20270110-agsconnolly",
       "date": "2027-01-10",
@@ -512,28 +494,6 @@
       "source": "TwickFolk official WeGotTickets organiser and event",
       "confidence": "confirmed",
       "note": "English-trad instrumental trio on cittern, concertina, fiddle and accordion; includes newly composed material. Doors 19:45; music start 20:00 explicitly confirmed by the current organiser ticket inventory."
-    },
-    {
-      "id": "g20261228-hughcrozier-spice",
-      "date": "2026-12-28",
-      "endDate": null,
-      "time": "12:30",
-      "title": "Hugh Crozier's Incomparables at The Spice of Life",
-      "artist": "Hugh Crozier's Incomparables",
-      "venue": "The Spice of Life",
-      "area": "Soho, London",
-      "genres": [
-        "New Orleans / trad jazz",
-        "hot jazz",
-        "swing",
-        "blues",
-        "ragtime"
-      ],
-      "cost": "£10 / £9 students and MU members",
-      "url": "https://www.thejazzguide.co.uk/gigs-and-events/gigs-concerts/listing/hugh-croziers-incomparables/",
-      "source": "The Jazz Guide / The Spice of Life",
-      "confidence": "confirmed",
-      "note": "Classic ragtime, blues, stomping swing and New Orleans jazz in the Monday lunchtime programme."
     },
     {
       "id": "g20261231-brownboots-nye-cecilsharp",
@@ -3192,24 +3152,6 @@
       "note": "Andrew Swaine calls the contra dances to live music from Box of Frogs, 20:00–23:00."
     },
     {
-      "id": "g20261228-mosiconde",
-      "date": "2026-12-28",
-      "endDate": null,
-      "time": "19:30",
-      "title": "Mosi Conde",
-      "artist": "Mosi Conde",
-      "venue": "The Magic Garden",
-      "area": "Battersea, London",
-      "genres": [
-        "Afro-roots"
-      ],
-      "cost": "Free",
-      "url": "https://magicgardenpub.com/event/world-music-method-presents-mosi-conde-guinea-the-magic-garden/",
-      "source": "The Magic Garden / World Music Method",
-      "confidence": "confirmed",
-      "note": "Guinean singer and guitarist playing West African roots music. Venue event starts at 19:30."
-    },
-    {
       "id": "g20270109-copperfamily-lewes",
       "date": "2027-01-09",
       "endDate": null,
@@ -3498,62 +3440,6 @@
       "source": "Irish Cultural Centre",
       "confidence": "confirmed",
       "note": "Ulster songs and tunes arranged for voice, fiddle, harmonium and cello. Doors 19:30."
-    },
-    {
-      "id": "g20261228-johndrain-boheme",
-      "date": "2026-12-28",
-      "endDate": null,
-      "time": "16:00",
-      "title": "John Drain",
-      "artist": "John Drain",
-      "venue": "Café Bohème",
-      "area": "Soho, London",
-      "genres": [
-        "blues",
-        "swing"
-      ],
-      "cost": "",
-      "url": "https://www.cafeboheme.co.uk/live-music",
-      "source": "Café Bohème December 2026 programme",
-      "confidence": "confirmed",
-      "note": "Chicago blues and Delta swing."
-    },
-    {
-      "id": "g20261229-laurencecorns-boheme",
-      "date": "2026-12-29",
-      "endDate": null,
-      "time": "16:00",
-      "title": "Laurence Corns",
-      "artist": "Laurence Corns",
-      "venue": "Café Bohème",
-      "area": "Soho, London",
-      "genres": [
-        "hot jazz",
-        "swing"
-      ],
-      "cost": "",
-      "url": "https://www.cafeboheme.co.uk/live-music",
-      "source": "Café Bohème December 2026 programme",
-      "confidence": "confirmed",
-      "note": "A set of Prohibition-era swing."
-    },
-    {
-      "id": "g20261230-celebratingdjango-boheme",
-      "date": "2026-12-30",
-      "endDate": null,
-      "time": "16:00",
-      "title": "Celebrating Django",
-      "artist": "",
-      "venue": "Café Bohème",
-      "area": "Soho, London",
-      "genres": [
-        "gypsy jazz"
-      ],
-      "cost": "",
-      "url": "https://www.cafeboheme.co.uk/live-music",
-      "source": "Café Bohème December 2026 programme",
-      "confidence": "confirmed",
-      "note": "Django Reinhardt repertoire in the style of 1930s Paris. Players unannounced."
     },
     {
       "id": "g20261231-fifilamer-boheme",
@@ -5103,98 +4989,6 @@
       "note": "Free afternoon New Orleans jazz. The pub welcomes accompanied children until 20:00."
     },
     {
-      "id": "g20261228-dftccadogan",
-      "date": "2026-12-28",
-      "endDate": null,
-      "time": "17:00",
-      "title": "Swing Into Christmas – Down for the Count Swing Orchestra",
-      "artist": "Down for the Count Swing Orchestra",
-      "venue": "Cadogan Hall",
-      "area": "Sloane Square, SW London",
-      "genres": [
-        "swing"
-      ],
-      "cost": "£29.50–£54.50 including transaction fee",
-      "url": "https://cadoganhall.com/whats-on/swing-into-christmas-with-the-down-for-the-count-swing-orchestra-2026/",
-      "source": "Cadogan Hall",
-      "confidence": "confirmed",
-      "note": "Vintage swing arrangements and Christmas songs in the early evening. Further performances on 29 December."
-    },
-    {
-      "id": "g20261229-dftccadogan",
-      "date": "2026-12-29",
-      "endDate": null,
-      "time": "14:00",
-      "title": "Swing Into Christmas – Down for the Count Swing Orchestra",
-      "artist": "Down for the Count Swing Orchestra",
-      "venue": "Cadogan Hall",
-      "area": "Sloane Square, SW London",
-      "genres": [
-        "swing"
-      ],
-      "cost": "£29.50–£54.50 including transaction fee",
-      "url": "https://cadoganhall.com/whats-on/swing-into-christmas-with-the-down-for-the-count-swing-orchestra-2026/",
-      "source": "Cadogan Hall",
-      "confidence": "confirmed",
-      "note": "Afternoon performance of the Christmas big-band show. A separate evening performance starts at 19:00."
-    },
-    {
-      "id": "g20261229-tj100club",
-      "date": "2026-12-29",
-      "endDate": null,
-      "time": "19:30",
-      "title": "TJ Johnson’s Pre-NYE Bash",
-      "artist": "TJ Johnson and his band",
-      "venue": "The 100 Club",
-      "area": "Oxford Street, London",
-      "genres": [
-        "swing",
-        "blues"
-      ],
-      "cost": "£19.80 including booking fee",
-      "url": "https://wegottickets.com/f/25973",
-      "source": "WeGotTickets / TJ Johnson",
-      "confidence": "confirmed",
-      "note": "Annual swing dance with the first live set around 20:20 and Baroness Jo Jo between sets. Over 18s. Ends at 23:00."
-    },
-    {
-      "id": "g20261230-longlostfrets",
-      "date": "2026-12-30",
-      "endDate": null,
-      "time": "12:30",
-      "title": "Jazz Lunch with Long Lost Frets and Hetty Loxston",
-      "artist": "Long Lost Frets with Hetty Loxston",
-      "venue": "Boisdale of Belgravia",
-      "area": "Belgravia, London",
-      "genres": [
-        "gypsy jazz",
-        "swing"
-      ],
-      "cost": "£89.50 VIP with lunch, standard sold out",
-      "url": "https://boisdaletickets.co.uk/p/12967",
-      "source": "Boisdale Tickets",
-      "confidence": "confirmed",
-      "note": "Acoustic swing with vocals by Hetty Loxston in the Macdonald Restaurant. Lunch bookings from noon, live music 12:30 to 15:30."
-    },
-    {
-      "id": "g20261230-ranzonioriole",
-      "date": "2026-12-30",
-      "endDate": null,
-      "time": "20:00",
-      "title": "Eric Ranzoni",
-      "artist": "Eric Ranzoni",
-      "venue": "Oriole Bar",
-      "area": "Covent Garden, London",
-      "genres": [
-        "blues"
-      ],
-      "cost": "£6 music cover",
-      "url": "https://www.oriolebar.com/oriole-music/eric-ranzoni-solo",
-      "source": "Oriole Bar",
-      "confidence": "confirmed",
-      "note": "Solo blues piano and vocals from the pianist who plays with Mud Morganfield."
-    },
-    {
       "id": "g20261231-devilsdoorbell",
       "date": "2026-12-31",
       "endDate": null,
@@ -5285,9 +5079,9 @@
       ],
       "cost": "£10 on the door",
       "url": "https://www.thejazzguide.co.uk/gigs-and-events/gigs-concerts/listing/the-lamb-and-flag-band/",
-      "source": "The Jazz Guide – Spice of Life Jazz Club",
+      "source": "The Jazz Guide / The Spice of Life",
       "confidence": "confirmed",
-      "note": "Ewan Bleach plays reeds alongside Enrico Tomasso, Malcolm Earle Smith and David Horniblow. The lunchtime set runs until 14:30."
+      "note": "Ewan Bleach plays reeds alongside Enrico Tomasso, Malcolm Earle Smith and David Horniblow. The lunchtime set runs until 14:30. The venue poster gives 11:30 doors."
     },
     {
       "id": "g20270110-tamise",
@@ -5325,9 +5119,9 @@
       ],
       "cost": "£10",
       "url": "https://www.thejazzguide.co.uk/gigs-and-events/gigs-concerts/listing/charlie-judkins-with-his-soho-rhythm-makers/",
-      "source": "The Jazz Guide – Spice of Life Jazz Club",
+      "source": "The Jazz Guide / The Spice of Life",
       "confidence": "confirmed",
-      "note": "New York stride pianist with Lewis Taylor on trumpet, Michael McQuaid on reeds and Alistair Allen on trombone. Doors at noon."
+      "note": "New York stride pianist with Lewis Taylor on trumpet, Michael McQuaid on reeds and Alistair Allen on trombone. The venue poster gives 11:30 doors."
     },
     {
       "id": "g20270114-ranzonioriole",
@@ -5609,9 +5403,9 @@
       ],
       "cost": "£10 on the door",
       "url": "https://www.thejazzguide.co.uk/gigs-and-events/gigs-concerts/listing/ali-afflecks-rhythm-rascals/",
-      "source": "The Jazz Guide – Spice of Life Jazz Club",
+      "source": "The Jazz Guide / The Spice of Life",
       "confidence": "confirmed",
-      "note": "Ali Affleck sings with Enrico Tomasso, Martin Litton, Richard Pite and Nick Ball. Doors at noon for the Monday jazz lunch."
+      "note": "Ali Affleck sings with Enrico Tomasso, Martin Litton, Richard Pite and Nick Ball. The venue poster gives 11:30 doors."
     },
     {
       "id": "g20270125-johnlangan",
@@ -6879,45 +6673,6 @@
       "source": "Nightjar official calendar feed",
       "confidence": "confirmed",
       "note": "Swing standards and lesser-known American songbook pieces from Louise Messenger’s duo. The venue now lists Louise Balkwill for a separate vocal jazz set at 23:30 (£6)."
-    },
-    {
-      "id": "g20261228-benmartyn",
-      "date": "2026-12-28",
-      "endDate": null,
-      "time": "21:00",
-      "title": "Ben Martyn at Nightjar",
-      "artist": "Ben Martyn",
-      "venue": "Nightjar",
-      "area": "Shoreditch, London",
-      "genres": [
-        "rhythm and blues",
-        "blues"
-      ],
-      "cost": "£6 cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/ben-martyn-solo-blues-piano-ng7zk",
-      "source": "Nightjar official Shoreditch calendar",
-      "confidence": "confirmed",
-      "note": "Louisiana piano drawing on Fats Domino and Professor Longhair."
-    },
-    {
-      "id": "g20261230-tjjohnson",
-      "date": "2026-12-30",
-      "endDate": null,
-      "time": "21:00",
-      "title": "TJ Johnson at Nightjar",
-      "artist": "TJ Johnson",
-      "venue": "Nightjar",
-      "area": "Shoreditch, London",
-      "genres": [
-        "swing",
-        "blues",
-        "gospel"
-      ],
-      "cost": "£6 cover",
-      "url": "https://www.barnightjar.com/shoreditch-listings/tj-johnson-duo",
-      "source": "Nightjar official Shoreditch calendar",
-      "confidence": "confirmed",
-      "note": "Backroom swing and blues, with country and gospel in the repertoire."
     },
     {
       "id": "g20270106-ranzoni",
@@ -12517,6 +12272,685 @@
       "source": "SwingdanceUK",
       "confidence": "verify",
       "note": "The organiser lists a 17-piece band with sets at 20:30 and 21:45. Doors 19:00, Lindy Hop classes 19:30. The ticket page still marks the timetable as provisional. Check again when booking opens."
+    },
+    {
+      "id": "g20270102-plaqueminefour",
+      "date": "2027-01-02",
+      "endDate": null,
+      "time": "20:30",
+      "title": "Jack Jules & the Plaquemine Four",
+      "artist": "Jack Jules & the Plaquemine Four",
+      "venue": "Plaquemine Lock",
+      "area": "Angel, Islington, London",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "Check dining arrangements",
+      "url": "https://plaqlock.com/live-music-islington/",
+      "source": "Plaquemine Lock live music programme",
+      "confidence": "confirmed",
+      "note": "Jack Jules leads a changing line-up through New Orleans standards with visiting players. Dinner music starts around 20:30. Check the sitting when booking."
+    },
+    {
+      "id": "g20270115-londondjango",
+      "date": "2027-01-15",
+      "endDate": null,
+      "time": "20:00",
+      "title": "London Django Collective – The Django Story",
+      "artist": "London Django Collective",
+      "venue": "PizzaExpress Live Holborn",
+      "area": "Holborn, London",
+      "genres": [
+        "gypsy jazz"
+      ],
+      "cost": "£25",
+      "url": "https://www.pizzaexpresslive.com/whats-on/london-django-collective-2",
+      "source": "PizzaExpress Live",
+      "confidence": "confirmed",
+      "note": "The programme follows Django Reinhardt from the 1930s Hot Club recordings into his later bebop years. The box office confirms Holborn. Doors 18:30."
+    },
+    {
+      "id": "g20270115-pricedunn",
+      "date": "2027-01-15",
+      "endDate": null,
+      "time": "20:30",
+      "title": "Dai Price & Al Dunn",
+      "artist": "Dai Price & Al Dunn",
+      "venue": "Plaquemine Lock",
+      "area": "Angel, Islington, London",
+      "genres": [
+        "roots jazz",
+        "rhythm and blues"
+      ],
+      "cost": "Check dining arrangements",
+      "url": "https://plaqlock.com/live-music-islington/",
+      "source": "Plaquemine Lock live music programme",
+      "confidence": "confirmed",
+      "note": "Stripped-down New Orleans songs with Price on double bass and vocals and Dunn on piano. Dinner music starts around 20:30. Check the sitting when booking."
+    },
+    {
+      "id": "g20270116-harrisonsing",
+      "date": "2027-01-16",
+      "endDate": null,
+      "time": "13:00",
+      "title": "Saturday singaround at The Harrison",
+      "artist": "Harrison singaround participants",
+      "venue": "The Harrison",
+      "area": "King’s Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Free",
+      "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
+      "source": "The Harrison events calendar",
+      "confidence": "confirmed",
+      "note": "Bring a folk song, shanty or blues number to the basement, join in on the choruses or just listen. Instruments welcome."
+    },
+    {
+      "id": "g20270116-plaqueminefour",
+      "date": "2027-01-16",
+      "endDate": null,
+      "time": "20:30",
+      "title": "Jack Jules & the Plaquemine Four",
+      "artist": "Jack Jules & the Plaquemine Four",
+      "venue": "Plaquemine Lock",
+      "area": "Angel, Islington, London",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "Check dining arrangements",
+      "url": "https://plaqlock.com/live-music-islington/",
+      "source": "Plaquemine Lock live music programme",
+      "confidence": "confirmed",
+      "note": "Jack Jules leads a changing line-up through New Orleans standards with visiting players. Dinner music starts around 20:30. Check the sitting when booking."
+    },
+    {
+      "id": "g20270129-tenbells",
+      "date": "2027-01-29",
+      "endDate": null,
+      "time": "20:30",
+      "title": "Ten Bells Rag Band",
+      "artist": "Ten Bells Rag Band",
+      "venue": "Plaquemine Lock",
+      "area": "Angel, Islington, London",
+      "genres": [
+        "New Orleans / trad jazz",
+        "hot jazz"
+      ],
+      "cost": "Check dining arrangements",
+      "url": "https://plaqlock.com/live-music-islington/",
+      "source": "Plaquemine Lock live music programme",
+      "confidence": "confirmed",
+      "note": "New Orleans brass and second-line rhythms at the canalside pub. Dinner music starts around 20:30. Check the sitting when booking."
+    },
+    {
+      "id": "g20270130-plaqueminefour",
+      "date": "2027-01-30",
+      "endDate": null,
+      "time": "20:30",
+      "title": "Jack Jules & the Plaquemine Four",
+      "artist": "Jack Jules & the Plaquemine Four",
+      "venue": "Plaquemine Lock",
+      "area": "Angel, Islington, London",
+      "genres": [
+        "New Orleans / trad jazz"
+      ],
+      "cost": "Check dining arrangements",
+      "url": "https://plaqlock.com/live-music-islington/",
+      "source": "Plaquemine Lock live music programme",
+      "confidence": "confirmed",
+      "note": "Jack Jules leads a changing line-up through New Orleans standards with visiting players. Dinner music starts around 20:30. Check the sitting when booking."
+    },
+    {
+      "id": "g20270206-harrisontunes",
+      "date": "2027-02-06",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Mid-speed English tune session",
+      "artist": "Harrison session musicians",
+      "venue": "The Harrison",
+      "area": "King’s Cross, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "Free",
+      "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
+      "source": "The Harrison events calendar",
+      "confidence": "confirmed",
+      "note": "Play traditional English tunes at a moderate pace, with slower rounds for newcomers. The pub welcomes musicians of all ages."
+    },
+    {
+      "id": "g20270207-westweston",
+      "date": "2027-02-07",
+      "endDate": null,
+      "time": "19:30",
+      "title": "West Weston’s Bluesonics",
+      "artist": "West Weston’s Bluesonics",
+      "venue": "Bromley Little Theatre",
+      "area": "Bromley, London",
+      "genres": [
+        "blues"
+      ],
+      "cost": "Check theatre box office",
+      "url": "https://bromleylittletheatre.org/mevents/west-westons-bluesonics/",
+      "source": "Bromley Blues Club / Bromley Little Theatre",
+      "confidence": "confirmed",
+      "note": "Steve Weston leads the band on harmonica and vocals, drawing on Chicago and West Coast blues. Allow extra time for the Sunday journey via Victoria to Bromley South."
+    },
+    {
+      "id": "g20270212-waters",
+      "date": "2027-02-12",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Ben & Tom Waters with James Larter",
+      "artist": "Ben & Tom Waters with James Larter",
+      "venue": "Landmark Arts Centre",
+      "area": "Teddington, SW London",
+      "genres": [
+        "blues",
+        "rhythm and blues"
+      ],
+      "cost": "Check venue booking page",
+      "url": "https://www.landmarkartscentre.org/shows/ben-tom-waters-award-winning-father-son-duo/",
+      "source": "Landmark Arts Centre",
+      "confidence": "confirmed",
+      "note": "Boogie-woogie piano from Ben Waters, saxophone from Tom and percussion from James Larter. Doors 19:15."
+    },
+    {
+      "id": "g20270213-elizacarthy",
+      "date": "2027-02-13",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Eliza Carthy & The Restitution",
+      "artist": "Eliza Carthy & The Restitution",
+      "venue": "Landmark Arts Centre",
+      "area": "Teddington, SW London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "Check venue booking page",
+      "url": "https://www.landmarkartscentre.org/shows/eliza-carthy-the-restitution/",
+      "source": "Landmark Arts Centre",
+      "confidence": "confirmed",
+      "note": "Carthy sings and plays fiddle with her full band, including Dave Delarre on guitar and Phil Alexander on piano. Doors 18:45."
+    },
+    {
+      "id": "g20270220-harrisonsing",
+      "date": "2027-02-20",
+      "endDate": null,
+      "time": "13:00",
+      "title": "Saturday singaround at The Harrison",
+      "artist": "Harrison singaround participants",
+      "venue": "The Harrison",
+      "area": "King’s Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Free",
+      "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
+      "source": "The Harrison events calendar",
+      "confidence": "confirmed",
+      "note": "Bring a folk song, shanty or blues number to the basement, join in on the choruses or just listen. Instruments welcome."
+    },
+    {
+      "id": "g20270301-fivenickels",
+      "date": "2027-03-01",
+      "endDate": null,
+      "time": "12:30",
+      "title": "Monday jazz lunch with The Five Nickels",
+      "artist": "The Five Nickels",
+      "venue": "The Spice of Life",
+      "area": "Soho, London",
+      "genres": [
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "£10 on the door",
+      "url": "https://www.spiceoflifesoho.com/events/",
+      "source": "Spice of Life posters / The Jazz Guide",
+      "confidence": "verify",
+      "note": "Small-band jazz and popular songs of the 1920s and 1930s. The venue poster gives 11:30 doors. The club’s usual music slot is 12:30–14:30. Check the start before travelling."
+    },
+    {
+      "id": "g20270301-kinglystreet",
+      "date": "2027-03-01",
+      "endDate": null,
+      "time": "20:30",
+      "title": "The Kingly Street String Band",
+      "artist": "The Kingly Street String Band",
+      "venue": "Green Note",
+      "area": "Camden, London",
+      "genres": [
+        "country blues",
+        "ragtime",
+        "hot jazz"
+      ],
+      "cost": "£15.40 including fee",
+      "url": "https://wegottickets.com/f/35096",
+      "source": "Folk and Roots / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "Acoustic 1930s jazz and blues with Elsie Franklin, Adam Franklin, Roni Reeds and Chris Corcoran. Expect resonator guitar, washboard and mandolin. All ages, doors 19:00."
+    },
+    {
+      "id": "g20270306-harrisontunes",
+      "date": "2027-03-06",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Mid-speed English tune session",
+      "artist": "Harrison session musicians",
+      "venue": "The Harrison",
+      "area": "King’s Cross, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "Free",
+      "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
+      "source": "The Harrison events calendar",
+      "confidence": "confirmed",
+      "note": "Play traditional English tunes at a moderate pace, with slower rounds for newcomers. The pub welcomes musicians of all ages."
+    },
+    {
+      "id": "g20270315-eliseroth",
+      "date": "2027-03-15",
+      "endDate": null,
+      "time": "12:30",
+      "title": "Monday jazz lunch with Elise Roth and Her High Standards",
+      "artist": "Elise Roth and Her High Standards",
+      "venue": "The Spice of Life",
+      "area": "Soho, London",
+      "genres": [
+        "hot jazz",
+        "swing"
+      ],
+      "cost": "£10 on the door",
+      "url": "https://www.spiceoflifesoho.com/events/",
+      "source": "Spice of Life posters / The Jazz Guide",
+      "confidence": "verify",
+      "note": "Roth sings hot jazz and dance-band numbers from the 1920s and 1930s. The venue poster gives 11:30 doors. The club’s usual music slot is 12:30–14:30. Check the start before travelling."
+    },
+    {
+      "id": "g20270320-harrisonsing",
+      "date": "2027-03-20",
+      "endDate": null,
+      "time": "13:00",
+      "title": "Saturday singaround at The Harrison",
+      "artist": "Harrison singaround participants",
+      "venue": "The Harrison",
+      "area": "King’s Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Free",
+      "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
+      "source": "The Harrison events calendar",
+      "confidence": "confirmed",
+      "note": "Bring a folk song, shanty or blues number to the basement, join in on the choruses or just listen. Instruments welcome."
+    },
+    {
+      "id": "g20270329-benholder",
+      "date": "2027-03-29",
+      "endDate": null,
+      "time": "12:30",
+      "title": "Monday jazz lunch with Ben Holder Quartet",
+      "artist": "Ben Holder Quartet",
+      "venue": "The Spice of Life",
+      "area": "Soho, London",
+      "genres": [
+        "swing"
+      ],
+      "cost": "£10 on the door",
+      "url": "https://www.spiceoflifesoho.com/events/",
+      "source": "Spice of Life posters / The Jazz Guide",
+      "confidence": "verify",
+      "note": "Swing violin and vocals with a quartet whose repertoire includes Louis Prima tunes. The venue poster gives 11:30 doors. The club’s usual music slot is 12:30–14:30. Check the start before travelling."
+    },
+    {
+      "id": "g20270331-gigspanner",
+      "date": "2027-03-31",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Gigspanner Big Band with Maddy Prior",
+      "artist": "Gigspanner Big Band with Maddy Prior",
+      "venue": "Landmark Arts Centre",
+      "area": "Teddington, SW London",
+      "genres": [
+        "British folk",
+        "English folk"
+      ],
+      "cost": "Check venue booking page",
+      "url": "https://www.landmarkartscentre.org/shows/gigspanner/",
+      "source": "Landmark Arts Centre",
+      "confidence": "confirmed",
+      "note": "Maddy Prior joins Peter Knight in his 80th birthday year. The expanded band includes John Spiers on melodeon and the duo Edgelarks. Doors 18:45."
+    },
+    {
+      "id": "g20270403-harrisontunes",
+      "date": "2027-04-03",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Mid-speed English tune session",
+      "artist": "Harrison session musicians",
+      "venue": "The Harrison",
+      "area": "King’s Cross, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "Free",
+      "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
+      "source": "The Harrison events calendar",
+      "confidence": "confirmed",
+      "note": "Play traditional English tunes at a moderate pace, with slower rounds for newcomers. The pub welcomes musicians of all ages."
+    },
+    {
+      "id": "g20270403-aed",
+      "date": "2027-04-03",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Áed with Anna Murphy – tenth anniversary tour",
+      "artist": "Áed with Anna Murphy",
+      "venue": "Landmark Arts Centre",
+      "area": "Teddington, SW London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Check venue booking page",
+      "url": "https://www.landmarkartscentre.org/shows/aed/",
+      "source": "Landmark Arts Centre",
+      "confidence": "confirmed",
+      "note": "First UK tour for the Swiss chamber folk group. Celtic fiddle, cittern and hurdy-gurdy accompany songs of myth and memory. Doors 18:45."
+    },
+    {
+      "id": "g20270414-ponsaelius",
+      "date": "2027-04-14",
+      "endDate": null,
+      "time": "20:15",
+      "title": "Pons Aelius",
+      "artist": "Pons Aelius",
+      "venue": "The Waiting Room",
+      "area": "Stoke Newington, London",
+      "genres": [
+        "British folk"
+      ],
+      "cost": "£16.50 including fee",
+      "url": "https://wegottickets.com/f/34847",
+      "source": "Folk and Roots / WeGotTickets",
+      "confidence": "confirmed",
+      "note": "Six instrumentalists from the Newcastle folk scene, including Heather Ferrier on accordion, play arrangements of traditional tunes and new material. Doors 19:30. Ages 18+, limited basement access."
+    },
+    {
+      "id": "g20270415-magpies",
+      "date": "2027-04-15",
+      "endDate": null,
+      "time": "19:30",
+      "title": "The Magpies and special guests",
+      "artist": "The Magpies and special guests",
+      "venue": "Cecil Sharp House",
+      "area": "Camden, London",
+      "genres": [
+        "folk",
+        "Americana"
+      ],
+      "cost": "£18.50 / £12.50 under 30",
+      "url": "https://www.folkengland.org/whats-on/26-gigs/16206-the-magpies-2027",
+      "source": "Folk England / Cecil Sharp House",
+      "confidence": "confirmed",
+      "note": "Celtic and Appalachian influences alongside bluegrass, with Bella Gaffney and Holly Brandon joined by Kate Griffin on banjo and dobro and Cathy Ife on bass. Ends 21:30."
+    },
+    {
+      "id": "g20270417-harrisonsing",
+      "date": "2027-04-17",
+      "endDate": null,
+      "time": "13:00",
+      "title": "Saturday singaround at The Harrison",
+      "artist": "Harrison singaround participants",
+      "venue": "The Harrison",
+      "area": "King’s Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Free",
+      "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
+      "source": "The Harrison events calendar",
+      "confidence": "confirmed",
+      "note": "Bring a folk song, shanty or blues number to the basement, join in on the choruses or just listen. Instruments welcome."
+    },
+    {
+      "id": "g20270501-harrisontunes",
+      "date": "2027-05-01",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Mid-speed English tune session",
+      "artist": "Harrison session musicians",
+      "venue": "The Harrison",
+      "area": "King’s Cross, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "Free",
+      "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
+      "source": "The Harrison events calendar",
+      "confidence": "confirmed",
+      "note": "Play traditional English tunes at a moderate pace, with slower rounds for newcomers. The pub welcomes musicians of all ages."
+    },
+    {
+      "id": "g20270515-harrisonsing",
+      "date": "2027-05-15",
+      "endDate": null,
+      "time": "13:00",
+      "title": "Saturday singaround at The Harrison",
+      "artist": "Harrison singaround participants",
+      "venue": "The Harrison",
+      "area": "King’s Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Free",
+      "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
+      "source": "The Harrison events calendar",
+      "confidence": "confirmed",
+      "note": "Bring a folk song, shanty or blues number to the basement, join in on the choruses or just listen. Instruments welcome."
+    },
+    {
+      "id": "g20270529-landmarkfolk",
+      "date": "2027-05-29",
+      "endDate": null,
+      "time": "14:30",
+      "title": "Landmark Folk Festival – afternoon session",
+      "artist": "Ríoghnach Connolly, Josienne Clarke and Jon Wilks",
+      "venue": "Landmark Arts Centre",
+      "area": "Teddington, SW London",
+      "genres": [
+        "Irish trad",
+        "English folk",
+        "folk"
+      ],
+      "cost": "£29.50 afternoon / £49.50 all day including fees",
+      "url": "https://www.landmarkartscentre.org/shows/folk-festival/",
+      "source": "Landmark Arts Centre",
+      "confidence": "confirmed",
+      "note": "Connolly headlines the afternoon with Irish song and flute. Jon Wilks brings traditional English songs and fingerstyle guitar. Doors 14:00. The evening has a different line-up."
+    },
+    {
+      "id": "g20270605-harrisontunes",
+      "date": "2027-06-05",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Mid-speed English tune session",
+      "artist": "Harrison session musicians",
+      "venue": "The Harrison",
+      "area": "King’s Cross, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "Free",
+      "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
+      "source": "The Harrison events calendar",
+      "confidence": "confirmed",
+      "note": "Play traditional English tunes at a moderate pace, with slower rounds for newcomers. The pub welcomes musicians of all ages."
+    },
+    {
+      "id": "g20270619-harrisonsing",
+      "date": "2027-06-19",
+      "endDate": null,
+      "time": "13:00",
+      "title": "Saturday singaround at The Harrison",
+      "artist": "Harrison singaround participants",
+      "venue": "The Harrison",
+      "area": "King’s Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Free",
+      "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
+      "source": "The Harrison events calendar",
+      "confidence": "confirmed",
+      "note": "Bring a folk song, shanty or blues number to the basement, join in on the choruses or just listen. Instruments welcome."
+    },
+    {
+      "id": "g20270703-harrisontunes",
+      "date": "2027-07-03",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Mid-speed English tune session",
+      "artist": "Harrison session musicians",
+      "venue": "The Harrison",
+      "area": "King’s Cross, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "Free",
+      "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
+      "source": "The Harrison events calendar",
+      "confidence": "confirmed",
+      "note": "Play traditional English tunes at a moderate pace, with slower rounds for newcomers. The pub welcomes musicians of all ages."
+    },
+    {
+      "id": "g20270717-harrisonsing",
+      "date": "2027-07-17",
+      "endDate": null,
+      "time": "13:00",
+      "title": "Saturday singaround at The Harrison",
+      "artist": "Harrison singaround participants",
+      "venue": "The Harrison",
+      "area": "King’s Cross, London",
+      "genres": [
+        "folk"
+      ],
+      "cost": "Free",
+      "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
+      "source": "The Harrison events calendar",
+      "confidence": "confirmed",
+      "note": "Bring a folk song, shanty or blues number to the basement, join in on the choruses or just listen. Instruments welcome."
+    },
+    {
+      "id": "g20270807-harrisontunes",
+      "date": "2027-08-07",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Mid-speed English tune session",
+      "artist": "Harrison session musicians",
+      "venue": "The Harrison",
+      "area": "King’s Cross, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "Free",
+      "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
+      "source": "The Harrison events calendar",
+      "confidence": "confirmed",
+      "note": "Play traditional English tunes at a moderate pace, with slower rounds for newcomers. The pub welcomes musicians of all ages."
+    },
+    {
+      "id": "g20270904-harrisontunes",
+      "date": "2027-09-04",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Mid-speed English tune session",
+      "artist": "Harrison session musicians",
+      "venue": "The Harrison",
+      "area": "King’s Cross, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "Free",
+      "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
+      "source": "The Harrison events calendar",
+      "confidence": "confirmed",
+      "note": "Play traditional English tunes at a moderate pace, with slower rounds for newcomers. The pub welcomes musicians of all ages."
+    },
+    {
+      "id": "g20271002-harrisontunes",
+      "date": "2027-10-02",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Mid-speed English tune session",
+      "artist": "Harrison session musicians",
+      "venue": "The Harrison",
+      "area": "King’s Cross, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "Free",
+      "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
+      "source": "The Harrison events calendar",
+      "confidence": "confirmed",
+      "note": "Play traditional English tunes at a moderate pace, with slower rounds for newcomers. The pub welcomes musicians of all ages."
+    },
+    {
+      "id": "g20271002-simpson",
+      "date": "2027-10-02",
+      "endDate": null,
+      "time": "19:30",
+      "title": "Martin Simpson",
+      "artist": "Martin Simpson",
+      "venue": "Landmark Arts Centre",
+      "area": "Teddington, SW London",
+      "genres": [
+        "English folk",
+        "blues"
+      ],
+      "cost": "£25 guide price from VisitRichmond",
+      "url": "https://www.landmarkartscentre.org/shows/martin-simpson/",
+      "source": "Landmark Arts Centre",
+      "confidence": "confirmed",
+      "note": "Traditional songs with solo acoustic and slide guitar. Doors 18:45. This is separate from the May TwickFolk show."
+    },
+    {
+      "id": "g20271022-trackdogs",
+      "date": "2027-10-22",
+      "endDate": null,
+      "time": "20:00",
+      "title": "Track Dogs",
+      "artist": "Track Dogs",
+      "venue": "Landmark Arts Centre",
+      "area": "Teddington, SW London",
+      "genres": [
+        "Americana",
+        "folk"
+      ],
+      "cost": "Check venue booking page",
+      "url": "https://www.landmarkartscentre.org/shows/track-dogs/",
+      "source": "Landmark Arts Centre",
+      "confidence": "confirmed",
+      "note": "Acoustic quartet from Madrid with four-part harmonies and brass, mixing Americana and country songs with Latin rhythms. Doors 19:15."
+    },
+    {
+      "id": "g20271106-harrisontunes",
+      "date": "2027-11-06",
+      "endDate": null,
+      "time": "14:00",
+      "title": "Mid-speed English tune session",
+      "artist": "Harrison session musicians",
+      "venue": "The Harrison",
+      "area": "King’s Cross, London",
+      "genres": [
+        "English folk"
+      ],
+      "cost": "Free",
+      "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
+      "source": "The Harrison events calendar",
+      "confidence": "confirmed",
+      "note": "Play traditional English tunes at a moderate pace, with slower rounds for newcomers. The pub welcomes musicians of all ages."
     }
   ],
   "watchlist": [
@@ -12566,7 +13000,7 @@
       "name": "London Django Collective",
       "venue": "Pizza Express Soho / Vortex / Green Note",
       "url": "https://londondjangocollective.com/",
-      "note": "Site's gigs page is contact-info only (no dates); last confirmed show May 2025, album planned later in 2026. Watch Instagram @londondjangocollective."
+      "note": "PizzaExpress Live confirms Holborn on 15 January 2027 despite the Soho address in Sol Grimshaw’s diary. Look for further dates in the venue’s live ticket table and check the branch before listing."
     },
     {
       "name": "Trio Manouche",
@@ -12674,7 +13108,7 @@
       "name": "Plaquemine Lock (Louisiana pub)",
       "venue": "Islington, London",
       "url": "https://plaqlock.com/live-music-islington",
-      "note": "The December roster lists Ewan Bleach and Jack Jules on 19 December, Al Dunn on 20 December and Ten Bells Rag Band on New Year’s Eve. Check for named January dates after the New Year’s Day closure."
+      "note": "The roster revised 29 December names dinner sets through 30 January 2027. Check the repertoire for Bob Loveday and Geraint Watkins on 8, 22 and 23 January and Martin Klute on 9 January. Watch for February musicians and any return of brunch sets."
     },
     {
       "name": "FOAOTMAD old-time session",
@@ -13053,6 +13487,12 @@
       "venue": "South Mill Arts, Bishop’s Stortford",
       "url": "https://www.martinlitton.com/gig-diary-2",
       "note": "The pianist and an indexed ticket page list the Saturday performance, but the theatre’s show page now returns 404 and its current listings omit it. Check for a restored ticket page before travelling."
+    },
+    {
+      "name": "TJ Johnson – Outlaw Jazz evenings",
+      "venue": "The Shaftesbury Tavern, Archway and Jamboree, King’s Cross",
+      "url": "https://www.tjjohnson.co.uk/gigs",
+      "note": "The artist lists 13 January at The Shaftesbury Tavern, 19:00–22:00, and a full band at Jamboree on 19 March with details to follow. Check for year-stamped evening listings. The 13 January afternoon at Jamboree is separate."
     }
   ]
 }

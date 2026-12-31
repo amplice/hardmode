@@ -315,7 +315,7 @@
         "The Harrison Kings Cross Instagram folk roots gigs",
         "site:instagram.com/p harrisonpub folk gig Harrison"
       ],
-      "crawlRule": "Check the venue listings and Instagram every run; do not limit this to the dormant cajun jam note. Reconcile cancellations and replacements against live HTML and linked LIVE IT tickets; cached detail pages can retain previous-year dates. Music time may differ from the venue calendar doors time.",
+      "crawlRule": "Check the venue listings and Instagram every run; do not limit this to the dormant cajun jam note. Reconcile cancellations and replacements against live HTML and linked LIVE IT tickets; cached detail pages can retain previous-year dates. Music time may differ from the venue calendar doors time. Read each dated singaround and Saturday English tune session on the calendar. The shared detail pages show only one occurrence.",
       "includeRule": "Medium threshold: include trad/folk/roots, cajun/old-time/singarounds and unusually good date-night folk bookings; skip comedy-only and ordinary singer-songwriter nights."
     },
     {
@@ -358,7 +358,7 @@
         "Spice of Life Soho Instagram jazz lunch",
         "Spice of Life Monday jazz lunch Soho"
       ],
-      "crawlRule": "Check the official events page and the Jazz Guide lunch programme. Open each dated record for the full line-up, entry price and music time. Check especially for Ewan Bleach as a sideman.",
+      "crawlRule": "Check the official events page and the Jazz Guide lunch programme. Open each dated record for the full line-up, entry price and music time. Check especially for Ewan Bleach as a sideman. Check the individual Monday lunch posters in the image data-src links for door changes. Compare the music start with The Jazz Guide.",
       "includeRule": "Low threshold for daytime jazz plus clearly relevant Americana, roots, country, folk, skiffle, jug-band, swing and trad/New Orleans bills. Skip comedy, indie, generic open jams and modern/fusion nights without a strong requested-genre connection."
     },
     {
@@ -1512,6 +1512,33 @@
         "https://bayjazzclub.co.uk/contact.html"
       ],
       "note": "Check the year and every named Tuesday on the club summary, including any extra dates. The usual 12:30 lunchtime hours only cover first and third Tuesdays. Use a specific tour or ticket page for extra performances and check transport to East Lodge Lane."
+    },
+    {
+      "name": "Landmark Arts Centre",
+      "area": "Teddington, SW London",
+      "genres": [
+        "English folk",
+        "British folk",
+        "Irish trad",
+        "Americana",
+        "blues"
+      ],
+      "url": "https://www.landmarkartscentre.org/shows-and-events/?_genre=Music",
+      "secondaryUrls": [
+        "https://www.landmarkartscentre.org/shows-sitemap.xml",
+        "https://www.visitrichmond.co.uk/events/music-events/folk"
+      ],
+      "note": "Follow the current shows sitemap beyond the first twelve music cards. Check each show page for the printed year, doors and start time. Read festival sessions separately and check Ticketbooth for prices. Skip the archived shows sitemap."
+    },
+    {
+      "name": "Bromley Blues Club at Bromley Little Theatre",
+      "area": "Bromley, London",
+      "genres": [
+        "country blues",
+        "blues"
+      ],
+      "url": "https://bromleylittletheatre.org/music-nights/",
+      "note": "Look for acoustic double bills and strong traditional blues harmonica acts. Check the dated theatre page for the start time and compare Rockin Roots tickets. Filter blues-rock strictly for this longer journey."
     }
   ],
   "closedOrDefunct": [
@@ -2022,6 +2049,12 @@
     "\"Martin Litton\" \"2027\" Surrey ragtime hot jazz piano dates",
     "site:ongarjazzclub.co.uk \"2027\" jazz hot fingers ragtime",
     "site:lejazzetal.com \"2027\" London jazz banjo swing",
-    "site:ticketmaster.co.uk \"Soul Mama Islington\" swing jazz 2027"
+    "site:ticketmaster.co.uk \"Soul Mama Islington\" swing jazz 2027",
+    "site:visitrichmond.co.uk/events Teddington Landmark folk festival afternoon traditional song",
+    "site:landmarkartscentre.org/shows/ 2027 traditional folk fiddle slide guitar",
+    "site:bromleylittletheatre.org/mevents \"Bromley Blues Club\" harmonica acoustic blues",
+    "site:harrisonvenuelondon.com \"Singaround\" \"Mid-speed English Tune Session\" 2027",
+    "site:wegottickets.com \"Kingly Street String Band\" acoustic 1930s London",
+    "site:spiceoflifesoho.com/events \"Monday Lunchtime Jazz\" swing 2027"
   ]
 }
