@@ -1989,6 +1989,41 @@
       "checkFor": [
         "Check the daily calendar for school holiday trails or outdoor theatre. Compare timed house visits with last trail starts and verify any extra charge."
       ]
+    },
+    {
+      "name": "Kingston Dragon Boat Festival at Canbury Gardens",
+      "url": "https://www.dragonboatevents.com/kingston-dragon-boat-festival",
+      "checkFor": [
+        "Check public race times, the funfair, the stalls on the main path and spectator access independently from crew registration."
+      ]
+    },
+    {
+      "name": "The Harrison Saturday folk sessions",
+      "url": "https://harrisonvenuelondon.com/harrison-venue-events-gigs-kings-cross/",
+      "checkFor": [
+        "Read the full diary for each free Saturday singaround and English tune session. Use the detail pages for participation and age guidance."
+      ]
+    },
+    {
+      "name": "Rose Café concerts by Different People",
+      "url": "https://www.rosetheatre.org/whats-on/different-people-qxkt",
+      "checkFor": [
+        "Use the individual dates and times in the body for free local lunchtime music."
+      ]
+    },
+    {
+      "name": "Clore Ballroom at Southbank Centre",
+      "url": "https://www.southbankcentre.co.uk/venues/clore-ballroom/",
+      "checkFor": [
+        "Check Simmer Down, early years music and dance parties separately from preceding workshops. Confirm the room on each event page."
+      ]
+    },
+    {
+      "name": "Spice of Life lunchtime jazz posters",
+      "url": "https://www.spiceoflifesoho.com/events/",
+      "checkFor": [
+        "Check each dated Monday poster for traditional jazz, swing, price and doors. Verify music times separately with the club."
+      ]
     }
   ],
   "searchQueries": [
@@ -2267,6 +2302,11 @@
     "site:cornerstonechurchkingston.org/activities \"Men Behaving Dadly\" Kingston under 5 Saturdays 2027 sessions upcoming book",
     "site:nationaltrust.org.uk/visit/surrey/polesden-lacey/events/ \"Tiny Explorers\" Polesden Lacey toddler family trail 2027 January prices prize song Christmas",
     "site:nearhere.events \"Little Moles\" \"2027\" Kingston East Molesey St Marys 9.30 toddler public session bookings family child",
-    "site:nationaltrust.org.uk/visit/surrey/hatchlands-park/events 2027 family trail parkland children theatre picnic half term Christmas"
+    "site:nationaltrust.org.uk/visit/surrey/hatchlands-park/events 2027 family trail parkland children theatre picnic half term Christmas",
+    "\"2027\" \"Kingston upon Thames\" festival dragon boat river carnival programme music dates",
+    "site:harrisonvenuelondon.com 2027 \"singaround\" \"mid-speed\" English tunes Saturday times",
+    "site:rosetheatre.org/whats-on/ \"Different People\" 2027 Rose Café dates",
+    "site:southbankcentre.co.uk \"2027\" \"The Clore Ballroom\" free dancing live bands Sunday social January February March 2027",
+    "site:spiceoflifesoho.com 2027 March \"jazz\" lunch Five Nickels 29 March Ben Holder"
   ]
 }

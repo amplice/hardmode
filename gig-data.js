@@ -38,13 +38,13 @@ window.GIG_DATA = {
       "balfolk",
       "roots jazz"
     ],
-    "dateBasis": "2026-12-31",
+    "dateBasis": "2027-01-02",
     "counts": {
       "total": 693,
-      "upcoming": 693,
+      "upcoming": 681,
       "watchlist": 90
     },
-    "generated": "2026-12-31T06:57:43.977Z",
+    "generated": "2027-01-02T07:28:16.697Z",
     "genres": [
       "Afro-roots",
       "Americana",
@@ -107,7 +107,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-31 15:00",
       "travel": "Central London",
       "genresLabel": "gypsy jazz",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -134,7 +134,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-31 19:00",
       "travel": "Local (SW London)",
       "genresLabel": "blues",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -161,7 +161,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-31 20:00",
       "travel": "Central London",
       "genresLabel": "swing",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": true
     },
     {
@@ -189,7 +189,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-31 20:30",
       "travel": "Central London",
       "genresLabel": "English folk · folk dance / ceilidh",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -217,7 +217,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-31 20:30",
       "travel": "Central London",
       "genresLabel": "New Orleans / trad jazz · hot jazz",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -245,7 +245,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-31 21:00",
       "travel": "Central London",
       "genresLabel": "swing · rhythm and blues",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -273,7 +273,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-31 21:30",
       "travel": "Central London",
       "genresLabel": "folk dance / ceilidh · Scottish folk",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": true
     },
     {
@@ -301,7 +301,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-31 21:30",
       "travel": "Central London",
       "genresLabel": "skiffle · hot jazz",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -330,7 +330,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-31 21:30",
       "travel": "Central London",
       "genresLabel": "swing · roots jazz · blues",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": true
     },
     {
@@ -358,7 +358,7 @@ window.GIG_DATA = {
       "sortKey": "2026-12-31 22:00",
       "travel": "Central London",
       "genresLabel": "blues · swing",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -385,7 +385,7 @@ window.GIG_DATA = {
       "sortKey": "2027-01-01 13:00",
       "travel": "Central London",
       "genresLabel": "folk dance / ceilidh",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
@@ -412,7 +412,7 @@ window.GIG_DATA = {
       "sortKey": "2027-01-01 17:30",
       "travel": "Central London",
       "genresLabel": "Irish trad",
-      "isPast": false,
+      "isPast": true,
       "isMultiDay": false
     },
     {
